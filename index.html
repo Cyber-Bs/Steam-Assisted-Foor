@@ -2,13 +2,13 @@
 <html lang="ru">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#101522">
   <title>Steam Deals — скидки на игры</title>
+
   <style>
-    * {
-      box-sizing: border-box;
-    }
+    * { box-sizing: border-box; }
+
     body {
       margin: 0;
       min-height: 100vh;
@@ -16,34 +16,40 @@
       color: #f1f5f9;
       font-family: Arial, Helvetica, sans-serif;
     }
+
     header {
-      padding: 28px 20px;
+      padding: 30px 18px;
       text-align: center;
       background: linear-gradient(135deg, #171f32, #123b52);
       border-bottom: 1px solid #29384d;
     }
+
     header h1 {
       margin: 0;
-      font-size: clamp(28px, 5vw, 42px);
       color: #66c0f4;
+      font-size: clamp(28px, 5vw, 42px);
     }
+
     header p {
       margin: 10px 0 0;
       color: #bdc9d8;
     }
+
     main {
       width: min(1200px, 94%);
       margin: 24px auto 50px;
     }
+
     .controls {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
       gap: 12px;
       margin-bottom: 18px;
     }
+
     input, select, button {
       width: 100%;
-      min-height: 44px;
+      min-height: 45px;
       padding: 11px 13px;
       border: 1px solid #34445c;
       border-radius: 9px;
@@ -51,9 +57,9 @@
       color: #f1f5f9;
       font-size: 15px;
     }
-    input::placeholder {
-      color: #94a3b8;
-    }
+
+    input::placeholder { color: #94a3b8; }
+
     button {
       cursor: pointer;
       border: 0;
@@ -61,16 +67,11 @@
       font-weight: bold;
       transition: background .2s, transform .2s;
     }
-    button:hover {
-      background: #2196df;
-    }
-    button:active {
-      transform: scale(.98);
-    }
-    button:disabled {
-      cursor: not-allowed;
-      opacity: .55;
-    }
+
+    button:hover { background: #2196df; }
+    button:active { transform: scale(.98); }
+    button:disabled { cursor: not-allowed; opacity: .55; }
+
     .toolbar {
       display: flex;
       flex-wrap: wrap;
@@ -79,13 +80,17 @@
       gap: 12px;
       margin: 18px 0;
     }
+
     #status {
       color: #a9bdd2;
       font-size: 14px;
       line-height: 1.5;
     }
+
     #error {
       display: none;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
       margin: 16px 0;
       padding: 14px;
       border: 1px solid #a83e4b;
@@ -93,13 +98,14 @@
       background: #401d2a;
       color: #ffd5dc;
       line-height: 1.5;
-      overflow-wrap: anywhere;
     }
+
     .grid {
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
       gap: 18px;
     }
+
     .game {
       min-width: 0;
       overflow: hidden;
@@ -110,10 +116,12 @@
       background: #1a2638;
       transition: transform .2s, border-color .2s;
     }
+
     .game:hover {
       transform: translateY(-3px);
       border-color: #4a9acb;
     }
+
     .game img {
       display: block;
       width: 100%;
@@ -121,37 +129,42 @@
       object-fit: cover;
       background: #0c1420;
     }
+
     .game-content {
       display: flex;
       flex: 1;
       flex-direction: column;
-      padding: 13px;
       gap: 10px;
+      padding: 13px;
     }
+
     .game h3 {
       min-height: 40px;
       margin: 0;
       font-size: 17px;
       line-height: 1.3;
     }
+
     .prices {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       gap: 9px;
     }
+
     .old-price {
       color: #9aa8b8;
       text-decoration: line-through;
       font-size: 14px;
     }
+
     .new-price {
       color: #a4d007;
       font-size: 20px;
       font-weight: bold;
     }
+
     .discount {
-      display: inline-block;
       width: fit-content;
       padding: 5px 8px;
       border-radius: 6px;
@@ -159,6 +172,16 @@
       color: #d7f58b;
       font-weight: bold;
     }
+
+    .no-discount {
+      width: fit-content;
+      padding: 5px 8px;
+      border-radius: 6px;
+      background: #34445c;
+      color: #cbd5e1;
+      font-size: 13px;
+    }
+
     .game a {
       display: block;
       margin-top: auto;
@@ -170,61 +193,56 @@
       text-decoration: none;
       font-weight: bold;
     }
-    .game a:hover {
-      background: #326b91;
-    }
+
+    .game a:hover { background: #326b91; }
+
     .empty {
       grid-column: 1 / -1;
       padding: 35px 15px;
       color: #a9bdd2;
       text-align: center;
     }
+
     .more-wrap {
-      margin: 26px auto 0;
       max-width: 300px;
+      margin: 26px auto 0;
     }
-    .more-wrap button {
-      min-height: 50px;
-    }
+
+    .more-wrap button { min-height: 50px; }
+
     footer {
       padding: 22px;
       color: #718096;
       text-align: center;
       font-size: 13px;
     }
+
     @media (max-width: 520px) {
-      main {
-        width: 92%;
-      }
+      main { width: 92%; }
+
       .grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 10px;
       }
-      .game-content {
-        padding: 10px;
-      }
-      .game h3 {
-        font-size: 14px;
-      }
-      .new-price {
-        font-size: 17px;
-      }
-      .game a {
-        font-size: 13px;
-      }
+
+      .game-content { padding: 10px; }
+      .game h3 { font-size: 14px; }
+      .new-price { font-size: 17px; }
+      .game a { font-size: 13px; }
     }
+
     @media (max-width: 350px) {
-      .grid {
-        grid-template-columns: 1fr;
-      }
+      .grid { grid-template-columns: 1fr; }
     }
   </style>
 </head>
+
 <body>
   <header>
     <h1>🎮 Steam Deals</h1>
     <p>Находи игры со скидками в разных регионах Steam</p>
   </header>
+
   <main>
     <div class="controls">
       <input
@@ -233,6 +251,7 @@
         placeholder="🔎 Поиск игры..."
         autocomplete="off"
       >
+
       <select id="region" aria-label="Регион Steam">
         <option value="us">США — USD</option>
         <option value="gb">Великобритания — GBP</option>
@@ -255,47 +274,63 @@
         <option value="es">Испания — EUR</option>
         <option value="it">Италия — EUR</option>
       </select>
+
       <select id="sort" aria-label="Сортировка">
         <option value="discount">Сначала большая скидка</option>
         <option value="price">Сначала дешёвые</option>
         <option value="name">По названию</option>
       </select>
-      <button id="reload" type="button">↻ Загрузить скидки заново</button>
+
+      <button id="reload" type="button">
+        ↻ Загрузить скидки заново
+      </button>
     </div>
+
     <div class="toolbar">
       <div id="status">Подготовка к загрузке...</div>
     </div>
+
     <div id="error" role="alert"></div>
+
     <section id="games" class="grid" aria-live="polite">
       <div class="empty">Загрузка игр...</div>
     </section>
+
     <div class="more-wrap">
       <button id="more" type="button" disabled>
         Показать ещё
       </button>
     </div>
   </main>
+
   <footer>
     Steam Deals — независимый каталог предложений Steam.
     Цены и доступность определяются магазином Steam.
   </footer>
+
   <script>
     "use strict";
+
     const PAGE_SIZE = 50;
+
+    // Прокси используются по очереди, если предыдущий не сработал.
     const PROXIES = [
       target => "https://proxy.cors.dev/" + target,
       target => "https://corsproxy.io/?" + encodeURIComponent(target),
       target => "https://api.allorigins.win/raw?url=" + encodeURIComponent(target)
     ];
+
     const state = {
       region: "us",
       start: 0,
+      total: null,
       games: [],
       loading: false,
       hasMore: true,
       requestId: 0
     };
-    const elements = {
+
+    const el = {
       search: document.getElementById("search"),
       region: document.getElementById("region"),
       sort: document.getElementById("sort"),
@@ -305,29 +340,36 @@
       status: document.getElementById("status"),
       error: document.getElementById("error")
     };
+
     function showError(message) {
-      elements.error.style.display = "block";
-      elements.error.textContent = message;
+      el.error.textContent = message;
+      el.error.style.display = "block";
     }
+
     function hideError() {
-      elements.error.style.display = "none";
-      elements.error.textContent = "";
+      el.error.textContent = "";
+      el.error.style.display = "none";
     }
+
     function setStatus(message) {
-      elements.status.textContent = message;
+      el.status.textContent = message;
     }
+
     function updateButtons() {
-      elements.reload.disabled = state.loading;
-      elements.more.disabled = state.loading || !state.hasMore;
-      elements.more.textContent = state.loading
+      el.reload.disabled = state.loading;
+      el.more.disabled = state.loading || !state.hasMore;
+
+      el.more.textContent = state.loading
         ? "Загрузка..."
         : state.hasMore
           ? "Показать ещё"
           : "Больше предложений нет";
     }
+
     async function fetchWithTimeout(url, timeout = 20000) {
       const controller = new AbortController();
       const timer = setTimeout(() => controller.abort(), timeout);
+
       try {
         return await fetch(url, {
           method: "GET",
@@ -339,162 +381,291 @@
         clearTimeout(timer);
       }
     }
-    async function getJSON(target) {
+
+    // Получаем именно текст HTML, а не ожидаем JSON.
+    async function getHTML(target) {
       const errors = [];
+
       for (let i = 0; i < PROXIES.length; i++) {
         try {
-          const proxyUrl = PROXIES[i](target);
-          const response = await fetchWithTimeout(proxyUrl);
+          const proxyURL = PROXIES[i](target);
+          const response = await fetchWithTimeout(proxyURL);
+
           if (!response.ok) {
             throw new Error("HTTP " + response.status);
           }
+
           const text = await response.text();
+
           if (!text || !text.trim()) {
             throw new Error("Пустой ответ");
           }
-          let data;
-          try {
-            data = JSON.parse(text);
-          } catch {
+
+          // Если прокси вернул JSON-ошибку, не принимаем её за HTML.
+          const trimmed = text.trim();
+
+          if (
+            trimmed.startsWith("{") ||
+            trimmed.startsWith("[")
+          ) {
+            let data;
+
+            try {
+              data = JSON.parse(trimmed);
+            } catch {
+              throw new Error("Получен некорректный JSON");
+            }
+
+            // Новый/старый упрощённый формат Steam:
+            // он не содержит достоверных цен и скидок.
+            if (data && Array.isArray(data.items)) {
+              throw new Error(
+                "Steam вернул упрощённый список items без HTML с ценами"
+              );
+            }
+
+            if (data && typeof data.results_html === "string") {
+              return data.results_html;
+            }
+
             throw new Error(
-              "Ответ не является JSON. Начало ответа: " +
-              text.slice(0, 120)
+              "Вместо HTML получен JSON: " +
+              Object.keys(data || {}).join(", ")
             );
           }
-          if (typeof data === "string") {
-            try {
-              data = JSON.parse(data);
-            } catch {
-              throw new Error("В ответе находится текст вместо JSON");
-            }
+
+          if (
+            !text.includes("search_result_row") &&
+            !text.includes("search_results")
+          ) {
+            throw new Error(
+              "Ответ не похож на страницу поиска Steam"
+            );
           }
-          return data;
+
+          return text;
+
         } catch (error) {
           errors.push(
-            "Прокси " + (i + 1) + ": " +
+            "Источник " + (i + 1) + ": " +
             (error.message || "неизвестная ошибка")
           );
         }
       }
+
       throw new Error(
-        "Не удалось получить ответ от Steam.\n" +
+        "Не удалось получить страницу поиска Steam.\n" +
         errors.join("\n")
       );
     }
+
+    // Запрашиваем обычную HTML-страницу Steam Search.
     async function getPage(start, region) {
       const params = new URLSearchParams({
         query: "",
         start: String(start),
         count: String(PAGE_SIZE),
+        category1: "998",
         specials: "1",
+        sort_by: "Discount_DESC",
         cc: region,
-        l: "russian",
-        json: "1"
+        l: "russian"
       });
+
       const target =
-        "https://store.steampowered.com/search/results/?" +
+        "https://store.steampowered.com/search/?" +
         params.toString();
-      const data = await getJSON(target);
-      if (!data || typeof data !== "object") {
-        throw new Error("Steam вернул неправильный ответ");
-      }
-      // Иногда сервисы-посредники оборачивают ответ в data или response.
-      const result =
-        typeof data.results_html === "string" ? data :
-        typeof data.data?.results_html === "string" ? data.data :
-        typeof data.response?.results_html === "string" ? data.response :
-        null;
-      if (!result) {
-        const keys = Object.keys(data).join(", ") || "нет полей";
-        throw new Error(
-          "Steam вернул неожиданный формат ответа. " +
-          "Найденные поля: " + keys
-        );
-      }
-      return result;
+
+      const html = await getHTML(target);
+
+      return {
+        html,
+        total: getTotalCount(html)
+      };
     }
-    function parseGames(html) {
-      const parser = new DOMParser();
-      const doc = parser.parseFromString(html, "text/html");
-      const rows = doc.querySelectorAll(".search_result_row");
-      const result = [];
-      rows.forEach(row => {
-        const title =
-          row.querySelector(".title")?.textContent?.trim() || "";
-        const href = row.getAttribute("href") || "";
-        const appMatch = href.match(/\/app\/(\d+)/);
-        if (!title || !appMatch) return;
-        const appId = appMatch[1];
-        const image =
-          row.querySelector(".search_capsule img")?.getAttribute("src") ||
-          row.querySelector("img")?.getAttribute("src") ||
-          "";
-        const discountText =
-          row.querySelector(".search_discount span")?.textContent?.trim() ||
-          "0%";
-        const discount = Math.abs(
-          parseInt(discountText.replace(/[^\d-]/g, ""), 10) || 0
-        );
-        const priceBlock = row.querySelector(".search_price");
-        let oldPrice = "";
-        let newPrice = "";
-        if (priceBlock) {
-          const oldElement = priceBlock.querySelector("strike");
-          oldPrice = oldElement?.textContent?.trim() || "";
-          const priceText = priceBlock.textContent
-            .replace(/\s+/g, " ")
-            .trim();
-          if (oldPrice) {
-            newPrice = priceText.replace(oldPrice, "").trim();
-          } else {
-            newPrice = priceText;
-          }
+
+    function getTotalCount(html) {
+      const doc = new DOMParser().parseFromString(html, "text/html");
+
+      const element = doc.querySelector(".search_results_count");
+
+      if (!element) return null;
+
+      const digits = element.textContent.replace(/[^\d]/g, "");
+
+      if (!digits) return null;
+
+      const value = Number(digits);
+
+      return Number.isFinite(value) ? value : null;
+    }
+
+    function getImage(row) {
+      const img = row.querySelector(
+        ".search_capsule img, img"
+      );
+
+      if (!img) return "";
+
+      let src =
+        img.getAttribute("src") ||
+        img.getAttribute("data-src") ||
+        "";
+
+      if (src.startsWith("//")) {
+        src = "https:" + src;
+      }
+
+      if (!src.startsWith("https://")) {
+        return "";
+      }
+
+      return src;
+    }
+
+    function getPrice(row) {
+      const block = row.querySelector(".search_price");
+
+      if (!block) {
+        return {
+          oldPrice: "",
+          newPrice: "",
+          numericPrice: Infinity
+        };
+      }
+
+      const oldElement = block.querySelector("strike");
+
+      const oldPrice = oldElement
+        ? oldElement.textContent.trim()
+        : "";
+
+      let newPrice = "";
+
+      // Сначала пытаемся найти отдельный элемент новой цены.
+      const priceElements = block.querySelectorAll(
+        ".discount_final_price, .search_price_discount_combined"
+      );
+
+      if (priceElements.length) {
+        newPrice = priceElements[priceElements.length - 1]
+          .textContent.trim();
+      }
+
+      // Если отдельного элемента нет, удаляем старую цену из текста.
+      if (!newPrice) {
+        newPrice = block.textContent
+          .replace(/\s+/g, " ")
+          .trim();
+
+        if (oldPrice) {
+          newPrice = newPrice.replace(oldPrice, "").trim();
         }
-        const currencyPrice = parsePrice(newPrice);
-        result.push({
-          id: appId,
-          title,
-          url: "https://store.steampowered.com/app/" + appId + "/",
-          image,
-          discount,
-          oldPrice,
-          newPrice,
-          numericPrice: currencyPrice
-        });
-      });
-      return result;
+      }
+
+      const priceAttribute =
+        block.getAttribute("data-price-final") ||
+        row.getAttribute("data-price-final");
+
+      let numericPrice = priceAttribute
+        ? Number(priceAttribute) / 100
+        : parsePrice(newPrice);
+
+      if (!Number.isFinite(numericPrice)) {
+        numericPrice = Infinity;
+      }
+
+      return {
+        oldPrice,
+        newPrice,
+        numericPrice
+      };
     }
+
     function parsePrice(value) {
-      if (!value) return Number.POSITIVE_INFINITY;
-      const cleaned = value
+      if (!value) return Infinity;
+
+      let cleaned = value
         .replace(/[^\d.,]/g, "")
         .trim();
-      if (!cleaned) return Number.POSITIVE_INFINITY;
-      const normalized = cleaned.includes(",") && cleaned.includes(".")
-        ? cleaned.replace(/,/g, "")
-        : cleaned.replace(",", ".");
-      const number = parseFloat(normalized);
-      return Number.isFinite(number)
-        ? number
-        : Number.POSITIVE_INFINITY;
+
+      if (!cleaned) return Infinity;
+
+      // Для формата 1.234,56 используем запятую как десятичный знак.
+      if (cleaned.includes(",") && cleaned.includes(".")) {
+        if (cleaned.lastIndexOf(",") > cleaned.lastIndexOf(".")) {
+          cleaned = cleaned.replace(/\./g, "").replace(",", ".");
+        } else {
+          cleaned = cleaned.replace(/,/g, "");
+        }
+      } else {
+        cleaned = cleaned.replace(",", ".");
+      }
+
+      const number = Number(cleaned);
+
+      return Number.isFinite(number) ? number : Infinity;
     }
-    function escapeHTML(value) {
-      return String(value).replace(/[&<>"']/g, char => ({
-        "&": "&amp;",
-        "<": "&lt;",
-        ">": "&gt;",
-        '"': "&quot;",
-        "'": "&#39;"
-      })[char]);
+
+    function parseGames(html) {
+      const doc = new DOMParser().parseFromString(
+        html,
+        "text/html"
+      );
+
+      const rows = doc.querySelectorAll(".search_result_row");
+      const games = [];
+
+      rows.forEach(row => {
+        const title = row.querySelector(".title")
+          ?.textContent
+          ?.trim() || "";
+
+        const href =
+          row.getAttribute("href") ||
+          row.querySelector("a")?.getAttribute("href") ||
+          "";
+
+        const match = href.match(/\/app\/(\d+)/);
+
+        if (!title || !match) return;
+
+        const id = match[1];
+
+        const discountText =
+          row.querySelector(".search_discount span")
+            ?.textContent
+            ?.trim() || "0%";
+
+        const discount = Math.abs(
+          parseInt(discountText.replace(/[^\d]/g, ""), 10) || 0
+        );
+
+        const price = getPrice(row);
+
+        games.push({
+          id,
+          title,
+          url: "https://store.steampowered.com/app/" + id + "/",
+          image: getImage(row),
+          discount,
+          oldPrice: price.oldPrice,
+          newPrice: price.newPrice,
+          numericPrice: price.numericPrice
+        });
+      });
+
+      return games;
     }
+
     function render() {
-      const search = elements.search.value
-        .trim()
-        .toLowerCase();
-      const sort = elements.sort.value;
-      let visible = state.games.filter(game =>
+      const search = el.search.value.trim().toLowerCase();
+      const sort = el.sort.value;
+
+      const visible = state.games.filter(game =>
         game.title.toLowerCase().includes(search)
       );
+
       if (sort === "discount") {
         visible.sort((a, b) => b.discount - a.discount);
       } else if (sort === "price") {
@@ -504,130 +675,206 @@
           a.title.localeCompare(b.title, "ru")
         );
       }
-      elements.games.innerHTML = "";
-      if (visible.length === 0) {
-        elements.games.innerHTML =
-          '<div class="empty">Игры не найдены. Попробуй изменить поиск.</div>';
+
+      el.games.replaceChildren();
+
+      if (!visible.length) {
+        const empty = document.createElement("div");
+        empty.className = "empty";
+        empty.textContent = state.games.length
+          ? "Игры не найдены. Измени поисковый запрос."
+          : "Пока нет загруженных игр.";
+        el.games.appendChild(empty);
         return;
       }
+
       const fragment = document.createDocumentFragment();
+
       visible.forEach(game => {
         const card = document.createElement("article");
         card.className = "game";
-        const image = game.image
-          ? escapeHTML(game.image)
-          : "";
-        card.innerHTML = `
-          <img
-            src="${image}"
-            alt="${escapeHTML(game.title)}"
-            loading="lazy"
-            referrerpolicy="no-referrer"
-          >
-          <div class="game-content">
-            <h3>${escapeHTML(game.title)}</h3>
-            <div class="discount">
-              -${game.discount}%
-            </div>
-            <div class="prices">
-              ${game.oldPrice
-                ? `<span class="old-price">${escapeHTML(game.oldPrice)}</span>`
-                : ""
-              }
-              <span class="new-price">
-                ${escapeHTML(game.newPrice || "Цена не указана")}
-              </span>
-            </div>
-            <a
-              href="${escapeHTML(game.url)}"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Открыть в Steam
-            </a>
-          </div>
-        `;
-        const img = card.querySelector("img");
-        img.addEventListener("error", () => {
-          img.style.display = "none";
-        }, { once: true });
+
+        if (game.image) {
+          const img = document.createElement("img");
+          img.src = game.image;
+          img.alt = game.title;
+          img.loading = "lazy";
+          img.referrerPolicy = "no-referrer";
+
+          img.addEventListener("error", () => {
+            img.style.display = "none";
+          }, { once: true });
+
+          card.appendChild(img);
+        }
+
+        const content = document.createElement("div");
+        content.className = "game-content";
+
+        const title = document.createElement("h3");
+        title.textContent = game.title;
+        content.appendChild(title);
+
+        const discount = document.createElement("div");
+
+        if (game.discount > 0) {
+          discount.className = "discount";
+          discount.textContent = "-" + game.discount + "%";
+        } else {
+          discount.className = "no-discount";
+          discount.textContent = "Скидка не указана";
+        }
+
+        content.appendChild(discount);
+
+        const prices = document.createElement("div");
+        prices.className = "prices";
+
+        if (game.oldPrice) {
+          const old = document.createElement("span");
+          old.className = "old-price";
+          old.textContent = game.oldPrice;
+          prices.appendChild(old);
+        }
+
+        const current = document.createElement("span");
+        current.className = "new-price";
+        current.textContent = game.newPrice || "Цена не указана";
+        prices.appendChild(current);
+
+        content.appendChild(prices);
+
+        const link = document.createElement("a");
+        link.href = game.url;
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+        link.textContent = "Открыть в Steam";
+
+        content.appendChild(link);
+        card.appendChild(content);
         fragment.appendChild(card);
       });
-      elements.games.appendChild(fragment);
+
+      el.games.appendChild(fragment);
     }
+
     async function loadDeals(reset = false) {
       if (state.loading) return;
+
       if (reset) {
         state.requestId++;
         state.start = 0;
+        state.total = null;
         state.games = [];
         state.hasMore = true;
-        elements.games.innerHTML =
+
+        el.games.innerHTML =
           '<div class="empty">Загрузка скидок...</div>';
       }
-      const currentRequest = state.requestId;
+
+      const requestId = state.requestId;
+
       state.loading = true;
       hideError();
       updateButtons();
-      setStatus("Загружаем игры из Steam...");
+      setStatus("Загружаем скидки Steam...");
+
       try {
-        const data = await getPage(state.start, state.region);
-        if (currentRequest !== state.requestId) return;
-        const games = parseGames(data.results_html);
+        const page = await getPage(
+          state.start,
+          state.region
+        );
+
+        if (requestId !== state.requestId) return;
+
+        const games = parseGames(page.html);
+
+        if (page.total !== null) {
+          state.total = page.total;
+        }
+
         if (games.length === 0 && state.start === 0) {
           throw new Error(
-            "Steam не вернул игры со скидками. Возможно, сейчас нет результатов или Steam временно ограничил запросы."
+            "Steam вернул страницу, но игры не найдены. " +
+            "Возможно, изменилась разметка сайта Steam или временно нет результатов."
           );
         }
-        const existingIds = new Set(
+
+        const knownIds = new Set(
           state.games.map(game => game.id)
         );
+
         const uniqueGames = games.filter(game => {
-          if (existingIds.has(game.id)) return false;
-          existingIds.add(game.id);
+          if (knownIds.has(game.id)) return false;
+          knownIds.add(game.id);
           return true;
         });
+
         state.games.push(...uniqueGames);
-        state.start += PAGE_SIZE;
-        const total = Number(data.total_count);
-        state.hasMore = Number.isFinite(total)
-          ? state.start < total
-          : games.length === PAGE_SIZE;
+
+        // Смещаемся на фактически полученное число строк.
+        state.start += games.length;
+
+        if (state.total !== null) {
+          state.hasMore = state.start < state.total;
+        } else {
+          state.hasMore = games.length >= PAGE_SIZE;
+        }
+
         render();
+
         setStatus(
           "Загружено игр: " + state.games.length +
-          (Number.isFinite(total) ? " из " + total : "") +
+          (state.total !== null
+            ? " из " + state.total
+            : "") +
           " · Регион: " + state.region.toUpperCase()
         );
+
+        if (games.length === 0) {
+          state.hasMore = false;
+          setStatus(
+            "Загрузка завершена · Всего игр: " +
+            state.games.length
+          );
+        }
+
       } catch (error) {
-        if (currentRequest !== state.requestId) return;
-        console.error("Ошибка загрузки Steam:", error);
+        if (requestId !== state.requestId) return;
+
+        console.error("Steam Deals error:", error);
+
         showError(
-          "Не удалось загрузить игры: " +
-          (error.message || "неизвестная ошибка") +
-          "\n\nПроверь подключение к интернету и попробуй нажать «Загрузить скидки заново»."
+          "Не удалось загрузить игры:\n" +
+          (error.message || "Неизвестная ошибка") +
+          "\n\nПопробуй обновить страницу позже."
         );
-        setStatus("Загрузка не удалась.");
+
+        setStatus("Не удалось загрузить предложения.");
       } finally {
-        if (currentRequest === state.requestId) {
+        if (requestId === state.requestId) {
           state.loading = false;
           updateButtons();
         }
       }
     }
-    elements.more.addEventListener("click", () => {
+
+    el.more.addEventListener("click", () => {
       loadDeals(false);
     });
-    elements.reload.addEventListener("click", () => {
+
+    el.reload.addEventListener("click", () => {
       loadDeals(true);
     });
-    elements.region.addEventListener("change", () => {
-      state.region = elements.region.value;
+
+    el.region.addEventListener("change", () => {
+      state.region = el.region.value;
       loadDeals(true);
     });
-    elements.search.addEventListener("input", render);
-    elements.sort.addEventListener("change", render);
-    // Начальная загрузка.
+
+    el.search.addEventListener("input", render);
+    el.sort.addEventListener("change", render);
+
     loadDeals(true);
   </script>
 </body>
