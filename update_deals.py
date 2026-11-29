@@ -19,6 +19,7 @@ CHEAPSHARK_URL = (
     "https://www.cheapshark.com/api/1.0/deals?storeID=1&onSale=1&pageSize=60"
     "&sortBy=Savings&desc=1&pageNumber={page}"
 )
+FEATURED_URL = "https://store.steampowered.com/api/featuredcategories?cc=ru&l=russian"
 MAX_ITEMS = 400
 MIN_ITEMS = 10
 OUT_FILE = os.path.join("data", "deals.json")
@@ -33,7 +34,7 @@ def get(url, retries=3):
             with urllib.request.urlopen(req, timeout=30) as r:
                 return r.read().decode("utf-8", "replace")
         except Exception as e:  # noqa: BLE001
-            print("retry %d: %s (%s)" % (i + 1, url[:90], e), file=sys.stderr)
+            print("retry %d [%s]: %s" % (i + 1, e, url[:60]), file=sys.stderr)
             time.sleep(2 * (i + 1))
     return None
 
@@ -94,18 +95,54 @@ def from_steam():
     while start < MAX_ITEMS and (total is None or start < total):
         raw = get(STEAM_URL.format(start=start))
         if not raw:
+            print("Steam: пустой ответ")
             break
         try:
             data = json.loads(raw)
         except ValueError:
+            print("Steam: ответ не JSON, начало: " + raw[:300].replace("\n", " "))
             break
         rows = parse_steam_rows(data.get("results_html", ""))
         total = data.get("total_count", 0)
         if not rows:
+            snippet = str(data.get("results_html", ""))[:300].replace("\n", " ")
+            print("Steam: игр не найдено, total=%s, начало: %s" % (total, snippet))
             break
         items.extend(rows)
         start += 100
         time.sleep(1)
+    return items
+
+
+def from_featured():
+    raw = get(FEATURED_URL)
+    if not raw:
+        print("Featured: пустой ответ")
+        return []
+    try:
+        data = json.loads(raw)
+    except ValueError:
+        print("Featured: ответ не JSON, начало: " + raw[:200].replace("\n", " "))
+        return []
+    items = []
+    for key in ("specials", "top_sellers", "new_releases"):
+        block = data.get(key) or {}
+        for it in block.get("items", []):
+            try:
+                if not it.get("discounted") or it.get("discount_percent", 0) <= 0:
+                    continue
+                items.append(
+                    {
+                        "id": int(it["id"]),
+                        "name": it["name"],
+                        "discount": int(it["discount_percent"]),
+                        "oldPrice": it["original_price"] / 100.0,
+                        "newPrice": it["final_price"] / 100.0,
+                        "currency": it.get("currency") or "RUB",
+                    }
+                )
+            except (KeyError, ValueError, TypeError):
+                continue
     return items
 
 
@@ -157,10 +194,15 @@ def main():
     items = dedupe(from_steam())
     print("Steam: %d игр" % len(items))
     if len(items) < MIN_ITEMS:
+        featured = dedupe(from_featured())
+        print("Steam featured: %d игр" % len(featured))
+        if len(featured) >= 5:
+            source, items = "steam-featured", featured
+    if len(items) < MIN_ITEMS and source != "steam-featured":
         source = "cheapshark"
         items = dedupe(from_cheapshark())
         print("CheapShark: %d игр" % len(items))
-    if len(items) < MIN_ITEMS:
+    if len(items) < 5:
         print("Слишком мало данных, старый файл не трогаю.", file=sys.stderr)
         sys.exit(1)
     os.makedirs("data", exist_ok=True)
