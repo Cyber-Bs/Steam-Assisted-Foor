@@ -15,7 +15,7 @@ main{max-width:1150px;margin:auto;padding:16px}
 input,select,button{width:100%;padding:13px;border-radius:9px;border:1px solid #35445a;background:#202b3b;color:white;font-size:15px}
 input{grid-column:1/-1}
 button{background:#24618d;border:0;font-weight:bold;cursor:pointer}
-button:disabled{opacity:.5}
+button:disabled{opacity:.5;cursor:wait}
 .info{color:#aab8c8;font-size:14px;margin:15px 0;line-height:1.5}
 .progress{height:6px;background:#283548;border-radius:10px;overflow:hidden;margin:10px 0}
 .bar{height:100%;width:0;background:#66c0f4;transition:width .2s}
@@ -51,7 +51,6 @@ footer{text-align:center;padding:25px;color:#718096;font-size:12px}
 </header>
 
 <main>
-
 <div class="controls">
 <select id="region">
 <option value="us">🇺🇸 США</option>
@@ -90,7 +89,6 @@ footer{text-align:center;padding:25px;color:#718096;font-size:12px}
 <div class="progress"><div class="bar" id="bar"></div></div>
 <div class="grid" id="games"></div>
 <button id="more" hidden>Показать ещё игры</button>
-
 </main>
 
 <footer>
@@ -108,17 +106,20 @@ const SHOW_SIZE = 60;
 let games = [];
 let visible = SHOW_SIZE;
 let loading = false;
+let loadingMore = false;
 let currentRun = 0;
 let totalAvailable = 0;
+let nextStart = 0;
 
 function steamLink(id,region){
  return "https://store.steampowered.com/app/"+id+
  "/?cc="+region+"&l=russian";
 }
 
-// Два варианта прокси на случай недоступности первого
+// Пробуем несколько прокси по очереди
 async function getJSON(target){
  const proxies = [
+  "https://proxy.cors.dev/",
   "https://corsproxy.io/?url=",
   "https://api.allorigins.win/raw?url="
  ];
@@ -127,56 +128,87 @@ async function getJSON(target){
 
  for(const proxy of proxies){
   try{
-   const response = await fetch(
-    proxy + encodeURIComponent(target)
-   );
+   let requestUrl;
 
-   if(!response.ok) throw new Error("HTTP "+response.status);
+   if(proxy === "https://proxy.cors.dev/"){
+    requestUrl = proxy + target;
+   }else{
+    requestUrl = proxy + encodeURIComponent(target);
+   }
 
-   return await response.json();
+   const response = await fetch(requestUrl,{
+    method:"GET",
+    credentials:"omit"
+   });
+
+   if(!response.ok){
+    const code = response.headers.get("X-Cors-Error");
+    throw new Error(
+     "HTTP "+response.status+(code ? " ("+code+")" : "")
+    );
+   }
+
+   const text = await response.text();
+
+   let data;
+   try{
+    data = JSON.parse(text);
+   }catch(e){
+    throw new Error("Steam вернул ответ не в формате JSON");
+   }
+
+   return data;
+
   }catch(error){
+   console.warn("Прокси не сработал:",proxy,error);
    lastError = error;
   }
  }
 
- throw lastError || new Error("Прокси недоступны");
+ throw lastError || new Error("Все прокси недоступны");
 }
 
 // Преобразуем HTML результатов Steam в карточки
 function parseGames(html){
- const doc = new DOMParser().parseFromString(html,"text/html");
+ const doc = new DOMParser().parseFromString(html || "","text/html");
  const rows = doc.querySelectorAll(".search_result_row");
  const result = [];
 
  rows.forEach(row=>{
-  const id = (row.getAttribute("data-ds-appid") || "")
-   .split(",")[0] ||
+  const id =
+   (row.getAttribute("data-ds-appid") || "").split(",")[0] ||
    (row.getAttribute("href") || "").match(/\/app\/(\d+)/)?.[1];
 
   const name = row.querySelector(".title")?.textContent?.trim();
+
   if(!id || !name) return;
 
   const image = row.querySelector("img");
   const discount = row.querySelector(".discount_pct");
-  const finalPrice = row.querySelector(".discount_final_price")
-   || row.querySelector(".search_price");
+  const finalPrice =
+   row.querySelector(".discount_final_price") ||
+   row.querySelector(".search_price");
   const oldPrice = row.querySelector(".discount_original_price");
 
   result.push({
    id,
    name,
-   image: image?.getAttribute("src")
-    || image?.getAttribute("data-src") || "",
-   discount: parseInt((discount?.textContent || "0").replace(/[^\d]/g,"")) || 0,
-   price: finalPrice?.textContent?.trim() || "",
-   oldPrice: oldPrice?.textContent?.trim() || ""
+   image:
+    image?.getAttribute("src") ||
+    image?.getAttribute("data-src") ||
+    "",
+   discount:parseInt(
+    (discount?.textContent || "0").replace(/[^\d]/g,"")
+   ) || 0,
+   price:finalPrice?.textContent?.trim() || "",
+   oldPrice:oldPrice?.textContent?.trim() || ""
   });
  });
 
  return result;
 }
 
-// Запрос одной страницы результатов Steam
+// Запрос одной страницы Steam
 async function getPage(start,region){
  const target =
   "https://store.steampowered.com/search/results/"+
@@ -194,8 +226,8 @@ async function getPage(start,region){
 function render(){
  const query = $("search").value.trim().toLowerCase();
 
- let list = games.filter(g=>
-  g.name.toLowerCase().includes(query)
+ let list = games.filter(game=>
+  game.name.toLowerCase().includes(query)
  );
 
  const sort = $("sort").value;
@@ -209,8 +241,12 @@ function render(){
  }
 
  if(sort==="price"){
-  function number(s){
-   return parseFloat((s||"").replace(/[^\d,.-]/g,"").replace(",", ".")) || Infinity;
+  function number(value){
+   const cleaned = (value || "")
+    .replace(/[^\d,.-]/g,"")
+    .replace(",",".");
+   const parsed = parseFloat(cleaned);
+   return Number.isFinite(parsed) ? parsed : Infinity;
   }
   list.sort((a,b)=>number(a.price)-number(b.price));
  }
@@ -220,7 +256,7 @@ function render(){
  const shown = list.slice(0,visible);
 
  if(!shown.length){
-  $("games").innerHTML=
+  $("games").innerHTML =
    '<div class="empty">Игры не найдены 😔</div>';
  }
 
@@ -269,21 +305,27 @@ function render(){
   $("games").append(card);
  });
 
- $("more").hidden = list.length<=visible;
+ $("more").hidden = !(nextStart < totalAvailable);
  $("more").textContent =
-  "Показать ещё игры ("+(list.length-visible)+")";
+  loadingMore ? "Загружаем..." :
+  "Показать ещё игры";
+ $("more").disabled = loadingMore;
 }
 
+// Первоначальная загрузка
 async function loadDeals(){
  if(loading) return;
 
  loading=true;
+ loadingMore=false;
+
  const run=++currentRun;
  const region=$("region").value;
 
  games=[];
  visible=SHOW_SIZE;
  totalAvailable=0;
+ nextStart=0;
 
  $("games").innerHTML="";
  $("bar").style.width="0%";
@@ -291,89 +333,51 @@ async function loadDeals(){
  $("refresh").disabled=true;
  $("region").disabled=true;
 
- $("status").textContent="Получаем первую страницу скидок Steam...";
+ $("status").textContent="Получаем первые скидки Steam...";
 
  try{
-  // Сначала узнаём общее количество результатов
   const first=await getPage(0,region);
 
   if(run!==currentRun) return;
 
-  const firstGames=parseGames(first.results_html || "");
+  if(!first || typeof first.results_html!=="string"){
+   throw new Error("Steam прислал неожиданный ответ");
+  }
+
+  const firstGames=parseGames(first.results_html);
+
   totalAvailable=Math.min(
-   Number(first.total_count)||firstGames.length,
+   Number(first.total_count) || firstGames.length,
    MAX_GAMES
   );
 
   if(!firstGames.length){
-   throw new Error("Steam не вернул игры");
+   throw new Error("Steam не вернул игры со скидками");
   }
 
   games=firstGames;
+  nextStart=PAGE_SIZE;
 
-  const pages=Math.ceil(totalAvailable/PAGE_SIZE);
+  $("bar").style.width=
+   Math.min(100,Math.round(games.length/Math.max(1,totalAvailable)*100))+"%";
+
+  $("status").textContent=
+   "Показаны первые "+games.length+
+   " игр из "+totalAvailable+
+   ". Нажми «Показать ещё игры», чтобы загрузить следующие.";
+
   render();
-
-  $("status").textContent=
-   "Загружено "+games.length+" из "+totalAvailable+
-   " доступных игр. Загружаем остальные...";
-
-  // Загружаем остальные страницы небольшими группами
-  for(let page=1;page<pages;page+=2){
-   if(run!==currentRun) return;
-
-   const starts=[page*PAGE_SIZE];
-
-   if(page+1<pages){
-    starts.push((page+1)*PAGE_SIZE);
-   }
-
-   const results=await Promise.all(
-    starts.map(start=>getPage(start,region))
-   );
-
-   if(run!==currentRun) return;
-
-   results.forEach(data=>{
-    const found=parseGames(data.results_html || "");
-    games.push(...found);
-   });
-
-   // Удаляем повторы по ID
-   const unique=new Map();
-   games.forEach(game=>unique.set(game.id,game));
-   games=Array.from(unique.values()).slice(0,MAX_GAMES);
-
-   const percent=Math.min(100,Math.round(
-    games.length/Math.max(1,totalAvailable)*100
-   ));
-
-   $("bar").style.width=percent+"%";
-   $("status").textContent=
-    "Загружено "+games.length+" из "+totalAvailable+
-    " игр ("+percent+"%)";
-
-   render();
-  }
-
-  $("bar").style.width="100%";
-  $("status").textContent=
-   "Готово! Загружено игр: "+games.length+
-   ". Регион: "+$("region").selectedOptions[0].text;
 
  }catch(error){
   console.error(error);
 
-  if(games.length){
-   $("status").textContent=
-    "Загружено "+games.length+
-    " игр. Дальнейшая загрузка остановилась: "+error.message;
-  }else{
-   $("status").textContent=
-    "Не удалось подключиться к Steam. Попробуй обновить страницу позже.";
-   $("games").innerHTML=
-    '<div class="empty">😕 Steam или прокси временно недоступны.</div>';
-  }
+  $("status").textContent=
+   "Не удалось загрузить игры: "+error.message+
+   ". Попробуй нажать «Загрузить скидки заново».";
+
+  $("games").innerHTML=
+   '<div class="empty">😕 Не получилось получить список игр. '+
+   'Попробуй обновить загрузку немного позже.</div>';
 
  }finally{
   if(run===currentRun){
@@ -384,18 +388,79 @@ async function loadDeals(){
  }
 }
 
+// Загрузка следующей партии по кнопке
+async function loadMore(){
+ if(loading || loadingMore || nextStart>=totalAvailable) return;
+
+ loadingMore=true;
+ const run=currentRun;
+ const region=$("region").value;
+
+ $("more").disabled=true;
+ $("more").textContent="Загружаем следующую партию...";
+
+ try{
+  const data=await getPage(nextStart,region);
+
+  if(run!==currentRun) return;
+
+  if(!data || typeof data.results_html!=="string"){
+   throw new Error("Steam прислал неожиданный ответ");
+  }
+
+  const found=parseGames(data.results_html);
+
+  if(!found.length){
+   totalAvailable=nextStart;
+   $("status").textContent=
+    "Больше игр Steam не вернул. Загружено: "+games.length;
+  }else{
+   const unique=new Map();
+   games.forEach(game=>unique.set(game.id,game));
+   found.forEach(game=>unique.set(game.id,game));
+
+   games=Array.from(unique.values()).slice(0,MAX_GAMES);
+   nextStart+=PAGE_SIZE;
+
+   $("status").textContent=
+    "Загружено "+games.length+" игр из "+totalAvailable+
+    ". Можно продолжить загрузку.";
+  }
+
+  visible+=SHOW_SIZE;
+
+  const percent=Math.min(
+   100,
+   Math.round(games.length/Math.max(1,totalAvailable)*100)
+  );
+
+  $("bar").style.width=percent+"%";
+  render();
+
+ }catch(error){
+  console.error(error);
+  $("status").textContent=
+   "Не удалось загрузить следующую партию: "+error.message+
+   ". Нажми «Показать ещё игры», чтобы попробовать снова.";
+
+ }finally{
+  if(run===currentRun){
+   loadingMore=false;
+   render();
+  }
+ }
+}
+
 $("region").addEventListener("change",loadDeals);
+
 $("search").addEventListener("input",()=>{
  visible=SHOW_SIZE;
  render();
 });
+
 $("sort").addEventListener("change",render);
 $("refresh").addEventListener("click",loadDeals);
-
-$("more").addEventListener("click",()=>{
- visible+=SHOW_SIZE;
- render();
-});
+$("more").addEventListener("click",loadMore);
 
 loadDeals();
 </script>
