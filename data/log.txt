@@ -1,6 +1,3 @@
-retry 1 [HTTP Error 429: Too Many Requests]: https://store.steampowered.com/search/results/?query&start=3
-retry 2 [HTTP Error 429: Too Many Requests]: https://store.steampowered.com/search/results/?query&start=3
-retry 3 [HTTP Error 429: Too Many Requests]: https://store.steampowered.com/search/results/?query&start=3
-Steam: пустой ответ
-Steam: 2952 игр
-Сохранено 2952 игр (источник: steam)
+Steam: ответ не JSON, начало: <!DOCTYPE html> <html class=" responsive DesktopUI" lang="ru"  > <head> 	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8"> 			<meta name="viewport" content="width=device-width,initial-scale=1"> 		<meta name="theme-color" content="#171a21"> 		<title>Ошибка веб-страницы</title> 	<lin
+Steam: 2660 игр
+Сохранено 2660 игр (источник: steam)
