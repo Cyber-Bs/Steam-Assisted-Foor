@@ -1,2 +1,6 @@
-Steam: 390 игр
-Сохранено 390 игр (источник: steam)
+retry 1 [HTTP Error 429: Too Many Requests]: https://store.steampowered.com/search/results/?query&start=3
+retry 2 [HTTP Error 429: Too Many Requests]: https://store.steampowered.com/search/results/?query&start=3
+retry 3 [HTTP Error 429: Too Many Requests]: https://store.steampowered.com/search/results/?query&start=3
+Steam: пустой ответ
+Steam: 2885 игр
+Сохранено 2885 игр (источник: steam)
