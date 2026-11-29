@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Steam Deals — Региональные цены</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#10141d;color:#fff;font-family:Arial,sans-serif}
+header{padding:25px 16px;text-align:center;background:#171e2b}
+h1{margin:0 0 8px;color:#66c0f4}
+p{color:#aab4c3}
+main{max-width:1000px;margin:auto;padding:20px}
+.controls{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:20px}
+input,select{background:#202a3a;color:white;border:1px solid #39475c;padding:13px;border-radius:8px;font-size:15px}
+input{flex:1;min-width:180px}
+select{max-width:100%;width:100%}
+.region{margin-bottom:15px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:15px}
+.card{background:#1b2432;border:1px solid #303d50;border-radius:12px;padding:15px}
+.card h3{margin:0 0 12px;font-size:17px}
+.price{font-size:20px;font-weight:bold;color:#a4d007}
+.old{color:#8994a4;text-decoration:line-through;margin-right:8px}
+.discount{color:#a4d007;margin-left:8px}
+.card a{display:block;margin-top:12px;background:#245b83;color:white;text-align:center;padding:10px;border-radius:7px;text-decoration:none}
+#status{color:#aab4c3;margin:15px 0}
+.note{font-size:13px;color:#8994a4;line-height:1.5}
+</style>
+</head>
+<body>
+<header>
+<h1>🎮 Steam Deals</h1>
+<p>Скидки Steam с выбором региона</p>
+</header>
+
+<main>
+<div class="region">
+<label for="region">🌍 Регион Steam:</label>
+<select id="region">
+<option value="us">США</option>
+<option value="ua">Украина</option>
+<option value="br">Бразилия</option>
+<option value="tr">Турция</option>
+<option value="de">Германия</option>
+<option value="pl">Польша</option>
+<option value="gb">Великобритания</option>
+<option value="jp">Япония</option>
+<option value="ca">Канада</option>
+<option value="au">Австралия</option>
+<option value="fr">Франция</option>
+<option value="it">Италия</option>
+<option value="es">Испания</option>
+<option value="nl">Нидерланды</option>
+<option value="cz">Чехия</option>
+<option value="kz">Казахстан</option>
+<option value="in">Индия</option>
+<option value="mx">Мексика</option>
+<option value="kr">Южная Корея</option>
+<option value="ch">Швейцария</option>
+</select>
+</div>
+
+<div class="controls">
+<input id="search" type="search" placeholder="🔎 Найти игру...">
+<select id="sort">
+<option value="discount">Сначала большие скидки</option>
+<option value="price">Сначала дешёвые</option>
+<option value="name">По названию</option>
+</select>
+</div>
+
+<div id="status">Загрузка скидок...</div>
+<div class="grid" id="games"></div>
+
+<p class="note">
+Цены загружаются из Steam. Доступность и валюта зависят от региона и данных Steam.
+Если Steam не отдаёт данные напрямую, список может быть недоступен.
+</p>
+</main>
+
+<script>
+const regions = {
+us:{name:"США",currency:"USD",symbol:"$"},
+ua:{name:"Украина",currency:"UAH",symbol:"₴"},
+br:{name:"Бразилия",currency:"BRL",symbol:"R$"},
+tr:{name:"Турция",currency:"TRY",symbol:"₺"},
+de:{name:"Германия",currency:"EUR",symbol:"€"},
+pl:{name:"Польша",currency:"PLN",symbol:"zł"},
+gb:{name:"Великобритания",currency:"GBP",symbol:"£"},
+jp:{name:"Япония",currency:"JPY",symbol:"¥"},
+ca:{name:"Канада",currency:"CAD",symbol:"CA$"},
+au:{name:"Австралия",currency:"AUD",symbol:"A$"},
+fr:{name:"Франция",currency:"EUR",symbol:"€"},
+it:{name:"Италия",currency:"EUR",symbol:"€"},
+es:{name:"Испания",currency:"EUR",symbol:"€"},
+nl:{name:"Нидерланды",currency:"EUR",symbol:"€"},
+cz:{name:"Чехия",currency:"CZK",symbol:"Kč"},
+kz:{name:"Казахстан",currency:"USD",symbol:"$"},
+in:{name:"Индия",currency:"INR",symbol:"₹"},
+mx:{name:"Мексика",currency:"MXN",symbol:"Mex$"},
+kr:{name:"Южная Корея",currency:"KRW",symbol:"₩"},
+ch:{name:"Швейцария",currency:"CHF",symbol:"CHF"}
+};
+
+let games = [];
+const $ = id => document.getElementById(id);
+
+function formatPrice(value,currency){
+ return new Intl.NumberFormat("ru-RU",{
+  style:"currency",currency:currency,
+  maximumFractionDigits:2
+ }).format(value);
+}
+
+function steamUrl(id,region){
+ return "https://store.steampowered.com/app/"+id+"/?cc="+region+"&l=russian";
+}
+
+function render(){
+ const query=$("search").value.toLowerCase();
+ let list=games.filter(g=>g.name.toLowerCase().includes(query));
+
+ if($("sort").value==="discount") list.sort((a,b)=>b.discount-a.discount);
+ if($("sort").value==="price") list.sort((a,b)=>a.price-b.price);
+ if($("sort").value==="name") list.sort((a,b)=>a.name.localeCompare(b.name));
+
+ $("games").innerHTML="";
+
+ if(!list.length){
+  $("games").innerHTML="<p>Игры не найдены.</p>";
+  return;
+ }
+
+ list.forEach(g=>{
+  const card=document.createElement("div");
+  card.className="card";
+  card.innerHTML=`
+   <h3></h3>
+   <div><span class="old"></span>
+   <span class="price"></span>
+   <span class="discount"></span></div>
+   <a target="_blank" rel="noopener">Открыть в Steam</a>
+  `;
+  card.querySelector("h3").textContent=g.name;
+  card.querySelector(".old").textContent=g.oldPrice>g.price?formatPrice(g.oldPrice,g.currency):"";
+  card.querySelector(".price").textContent=formatPrice(g.price,g.currency);
+  card.querySelector(".discount").textContent=g.discount>0?"-"+g.discount+"%":"";
+  card.querySelector("a").href=steamUrl(g.id,$("region").value);
+  $("games").appendChild(card);
+ });
+}
+
+async function loadGames(){
+ const region=$("region").value;
+ $("status").textContent="Загружаем предложения Steam для региона: "+regions[region].name+"...";
+
+ try{
+  const url="https://store.steampowered.com/api/featuredcategories/?cc="+region+"&l=russian";
+  const response=await fetch(url);
+  if(!response.ok) throw new Error("Steam API недоступен");
+  const data=await response.json();
+
+  const items=data.specials?.items||[];
+  if(!items.length) throw new Error("Steam не вернул список скидок");
+
+  games=items.map(item=>({
+   id:item.id,
+   name:item.name,
+   price:(item.final_price||0)/100,
+   oldPrice:(item.original_price||0)/100,
+   discount:item.discount_percent||0,
+   currency:regions[region].currency
+  }));
+
+  $("status").textContent="Найдено игр: "+games.length+". Регион: "+regions[region].name;
+  render();
+ }catch(error){
+  games=[];
+  $("games").innerHTML="";
+  $("status").textContent="Не удалось загрузить цены Steam. Попробуй обновить страницу или открыть Steam напрямую.";
+ }
+}
+
+$("region").addEventListener("change",loadGames);
+$("search").addEventListener("input",render);
+$("sort").addEventListener("change",render);
+
+loadGames();
+</script>
+</body>
+</html>
