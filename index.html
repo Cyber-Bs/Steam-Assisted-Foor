@@ -120,7 +120,11 @@ async function loadDeals(){
   const url = "https://store.steampowered.com/api/featuredcategories/?cc="+region+"&l=russian";
   const data = await getJSON(url);
 
-  const items = data.specials?.items || [];
+  const items = [
+ ...(data.specials?.items || []),
+ ...(data.top_sellers?.items || []),
+ ...(data.new_releases?.items || [])
+];
 
   if(!items.length) throw new Error("Steam не вернул скидки");
 
