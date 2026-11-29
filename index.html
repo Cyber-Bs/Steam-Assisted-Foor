@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Steam Deals Hub — скидки на игры Steam</title>
+<meta name="description" content="Актуальные скидки на игры Steam: цены, проценты, поиск и сортировка.">
+<style>
+:root{
+  --bg:#0e1621; --bg2:#16202e; --card:#1b2838; --line:#2a3b50;
+  --text:#e8eef5; --muted:#8fa3b8; --accent:#66c0f4; --green:#a4d007; --greenbg:#4c6b22;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;background:radial-gradient(1200px 600px at 20% -10%,#1c3550 0%,var(--bg) 60%);color:var(--text);min-height:100vh;line-height:1.4}
+header{padding:28px 16px 12px;max-width:1200px;margin:0 auto}
+h1{font-size:clamp(24px,5vw,38px);font-weight:800;letter-spacing:-.5px}
+h1 span{color:var(--accent)}
+.sub{color:var(--muted);margin-top:6px;font-size:15px}
+.controls{max-width:1200px;margin:0 auto;padding:12px 16px;display:flex;gap:10px;flex-wrap:wrap;position:sticky;top:0;z-index:5;background:linear-gradient(var(--bg) 70%,transparent)}
+.controls input,.controls select{background:var(--bg2);color:var(--text);border:1px solid var(--line);border-radius:12px;padding:13px 14px;font-size:16px;outline:none}
+.controls input{flex:1 1 220px}
+.controls select{flex:1 1 180px}
+.controls input:focus,.controls select:focus{border-color:var(--accent)}
+.status{max-width:1200px;margin:0 auto;padding:0 16px}
+.notice{margin:8px 0;padding:12px 14px;border-radius:12px;font-size:14px;border:1px solid var(--line);background:var(--bg2);color:var(--muted)}
+.notice.warn{border-color:#b9893a;background:#2c2412;color:#f0cf8a}
+.notice.err{border-color:#a24b4b;background:#2c1616;color:#f3b4b4}
+.notice button{margin-left:8px;background:var(--accent);color:#06121d;border:0;border-radius:8px;padding:6px 12px;font-weight:700;cursor:pointer}
+.grid{max-width:1200px;margin:0 auto;padding:8px 16px 40px;display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;transition:transform .15s,border-color .15s}
+.card:hover{transform:translateY(-3px);border-color:var(--accent)}
+.card img{width:100%;aspect-ratio:460/215;object-fit:cover;display:block;background:#101a26}
+.body{padding:12px 14px 14px;display:flex;flex-direction:column;gap:10px;flex:1}
+.name{font-weight:700;font-size:16px;min-height:2.6em}
+.price{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:auto}
+.badge{background:var(--greenbg);color:var(--green);font-weight:800;font-size:18px;padding:6px 10px;border-radius:8px}
+.prices{text-align:right}
+.old{color:var(--muted);text-decoration:line-through;font-size:13px}
+.new{font-weight:800;font-size:18px}
+.btn{display:block;text-align:center;text-decoration:none;background:linear-gradient(90deg,#47bfff,#1a44c2);color:#fff;font-weight:700;padding:12px;border-radius:10px}
+.btn:active{opacity:.85}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:40px 10px}
+.skeleton{height:300px;border-radius:16px;background:linear-gradient(90deg,var(--card),#223348,var(--card));background-size:200% 100%;animation:sh 1.2s infinite}
+@keyframes sh{to{background-position:-200% 0}}
+footer{max-width:1200px;margin:0 auto;padding:10px 16px 40px;color:var(--muted);font-size:12px}
+</style>
+</head>
+<body>
+<header>
+  <h1>Steam <span>Deals</span> Hub</h1>
+  <p class="sub" id="sub">Загружаем актуальные скидки…</p>
+</header>
+
+<div class="controls">
+  <input id="q" type="search" placeholder="Поиск игры…" autocomplete="off">
+  <select id="sort">
+    <option value="disc">Сначала самая большая скидка</option>
+    <option value="priceAsc">Сначала дешёвые</option>
+    <option value="priceDesc">Сначала дорогие</option>
+    <option value="name">По названию А–Я</option>
+  </select>
+</div>
+
+<div class="status" id="status"></div>
+<main class="grid" id="grid"></main>
+
+<footer>Steam Deals Hub — неофициальный сайт. Steam и логотип Steam — торговые марки Valve Corporation. Цены могут отличаться от актуальных в магазине — проверяйте на странице игры.</footer>
+
+<script>
+(function(){
+  var REGION = "ru";           // регион цен (ru = рубли)
+  var LANG = "russian";
+  var STEAM_API = "https://store.steampowered.com/api/featuredcategories?cc=" + REGION + "&l=" + LANG;
+  var PROXIES = [
+    function(u){return "https://corsproxy.io/?url=" + encodeURIComponent(u);},
+    function(u){return "https://api.allorigins.win/raw?url=" + encodeURIComponent(u);}
+  ];
+
+  // Демо-данные: показываются ТОЛЬКО если живые данные недоступны. Цены условные.
+  var DEMO = [
+    {id:1091500,name:"Cyberpunk 2077",discount:50,oldPrice:2999,newPrice:1499.5,currency:"RUB"},
+    {id:1245620,name:"ELDEN RING",discount:30,oldPrice:3999,newPrice:2799.3,currency:"RUB"},
+    {id:292030,name:"The Witcher 3: Wild Hunt",discount:70,oldPrice:1499,newPrice:449.7,currency:"RUB"},
+    {id:1174180,name:"Red Dead Redemption 2",discount:67,oldPrice:3999,newPrice:1319.7,currency:"RUB"},
+    {id:271590,name:"Grand Theft Auto V",discount:60,oldPrice:1999,newPrice:799.6,currency:"RUB"},
+    {id:1086940,name:"Baldur's Gate 3",discount:20,oldPrice:3999,newPrice:3199.2,currency:"RUB"}
+  ];
+
+  var $ = function(id){return document.getElementById(id);};
+  var all = [];
+
+  function img(id){return "https://cdn.akamai.steamstatic.com/steam/apps/" + id + "/header.jpg";}
+  function url(id){return "https://store.steampowered.com/app/" + id + "/";}
+  function money(v,cur){
+    try{return new Intl.NumberFormat("ru-RU",{style:"currency",currency:cur||"RUB",maximumFractionDigits:0}).format(v);}
+    catch(e){return Math.round(v) + " " + (cur||"");}
+  }
+  function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
+
+  function skeletons(){
+    var h=""; for(var i=0;i<8;i++) h+='<div class="skeleton"></div>';
+    $("grid").innerHTML=h;
+  }
+
+  function notice(html,cls){
+    $("status").innerHTML = html ? '<div class="notice '+(cls||"")+'">'+html+'</div>' : "";
+  }
+
+  function normalizeSteam(json){
+    var items = (json && json.specials && json.specials.items) || [];
+    var seen = {}, out = [];
+    items.forEach(function(it){
+      if(!it || !it.id || !it.discounted || seen[it.id]) return;
+      seen[it.id] = 1;
+      out.push({
+        id: it.id, name: it.name,
+        discount: it.discount_percent,
+        oldPrice: it.original_price/100,
+        newPrice: it.final_price/100,
+        currency: it.currency || "RUB"
+      });
+    });
+    return out;
+  }
+
+  function getJSON(u, timeout){
+    var ctrl = new AbortController();
+    var t = setTimeout(function(){ctrl.abort();}, timeout||9000);
+    return fetch(u,{signal:ctrl.signal,cache:"no-store"}).then(function(r){
+      clearTimeout(t);
+      if(!r.ok) throw new Error("HTTP "+r.status);
+      return r.json();
+    });
+  }
+
+  // 1) data/deals.json (обновляется автоматически) -> 2) Steam через прокси -> 3) демо
+  function loadData(){
+    return getJSON("data/deals.json?t="+Date.now(),6000).then(function(d){
+      if(d && d.items && d.items.length) return {items:d.items,updated:d.updated,source:"file"};
+      throw new Error("empty");
+    }).catch(function(){
+      var chain = Promise.reject();
+      PROXIES.forEach(function(p){
+        chain = chain.catch(function(){
+          return getJSON(p(STEAM_API),9000).then(function(j){
+            var items = normalizeSteam(j);
+            if(!items.length) throw new Error("empty");
+            return {items:items,updated:new Date().toISOString(),source:"live"};
+          });
+        });
+      });
+      return chain;
+    });
+  }
+
+  function render(){
+    var q = $("q").value.trim().toLowerCase();
+    var s = $("sort").value;
+    var list = all.filter(function(g){return !q || g.name.toLowerCase().indexOf(q)!==-1;});
+    list.sort(function(a,b){
+      if(s==="priceAsc") return a.newPrice-b.newPrice;
+      if(s==="priceDesc") return b.newPrice-a.newPrice;
+      if(s==="name") return a.name.localeCompare(b.name,"ru");
+      return b.discount-a.discount || a.newPrice-b.newPrice;
+    });
+    if(!list.length){
+      $("grid").innerHTML='<div class="empty">Ничего не найдено. Попробуйте другой запрос.</div>';
+      return;
+    }
+    $("grid").innerHTML = list.map(function(g){
+      return '<article class="card">'+
+        '<img loading="lazy" src="'+img(g.id)+'" alt="'+esc(g.name)+'" onerror="this.style.visibility=\'hidden\'">'+
+        '<div class="body">'+
+          '<div class="name">'+esc(g.name)+'</div>'+
+          '<div class="price"><span class="badge">−'+g.discount+'%</span>'+
+          '<div class="prices"><div class="old">'+money(g.oldPrice,g.currency)+'</div>'+
+          '<div class="new">'+money(g.newPrice,g.currency)+'</div></div></div>'+
+          '<a class="btn" href="'+url(g.id)+'" target="_blank" rel="noopener noreferrer">Перейти в Steam</a>'+
+        '</div></article>';
+    }).join("");
+  }
+
+  function start(){
+    skeletons(); notice("");
+    $("sub").textContent = "Загружаем актуальные скидки…";
+    loadData().then(function(r){
+      all = r.items;
+      var when = r.updated ? new Date(r.updated).toLocaleString("ru-RU") : "";
+      $("sub").textContent = "Игр со скидкой: " + all.length + (when ? " · обновлено " + when : "");
+      render();
+    }).catch(function(){
+      all = DEMO;
+      $("sub").textContent = "Не удалось получить свежие данные";
+      notice('⚠️ Не получилось загрузить актуальные скидки из Steam. Ниже — <b>демонстрационные</b> примеры, цены в них условные. Проверьте интернет и <button id="retry">Повторить</button>',"warn");
+      var b=$("retry"); if(b) b.onclick=start;
+      render();
+    });
+  }
+
+  $("q").addEventListener("input",render);
+  $("sort").addEventListener("change",render);
+  start();
+})();
+</script>
+</body>
+</html>
