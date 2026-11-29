@@ -62,7 +62,9 @@ def parse_steam_rows(results_html):
     for row in ROW_RE.findall(results_html or ""):
         appid = re.search(r'data-ds-appid="(\d+)', row)
         name = re.search(r'<span class="title">(.*?)</span>', row, re.S)
-        pct = re.search(r'discount_pct">\s*-?(\d+)\s*%', row)
+        pct = re.search(r'discount_pct">\s*-?(\d+)\s*%', row) or re.search(
+            r'data-discount="(\d+)"', row
+        )
         orig = re.search(r'discount_original_price">(.*?)</div>', row, re.S)
         final = re.search(r'discount_final_price">(.*?)</div>', row, re.S)
         cents = re.search(r'data-price-final="(\d+)"', row)
@@ -73,7 +75,7 @@ def parse_steam_rows(results_html):
         if new_price is None and cents:
             new_price = int(cents.group(1)) / 100.0
         old_price = parse_price(orig.group(1)) if orig else None
-        if old_price is None and new_price is not None and discount < 100:
+        if old_price is None and new_price is not None and 0 < discount < 100:
             old_price = round(new_price / (1 - discount / 100.0))
         if discount <= 0 or new_price is None or old_price is None:
             continue
@@ -105,8 +107,12 @@ def from_steam():
         rows = parse_steam_rows(data.get("results_html", ""))
         total = data.get("total_count", 0)
         if not rows:
-            snippet = str(data.get("results_html", ""))[:300].replace("\n", " ")
-            print("Steam: игр не найдено, total=%s, начало: %s" % (total, snippet))
+            page = str(data.get("results_html", ""))
+            idx = page.find("search_result_row")
+            chunk = page[max(0, idx - 400) : idx + 2600] if idx >= 0 else page[:2600]
+            chunk = re.sub(r"\s+", " ", chunk)
+            print("Steam: игр не найдено, total=%s" % total)
+            print("ПЕРВАЯ СТРОКА: " + chunk)
             break
         items.extend(rows)
         start += 100
