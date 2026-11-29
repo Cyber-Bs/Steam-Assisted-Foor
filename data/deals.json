@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T13:11:59+00:00",
+ "updated": "2026-11-29T13:21:17+00:00",
  "source": "steam",
  "items": [
   {
@@ -725,6 +725,14 @@
   {
    "id": 523900,
    "name": "Fated Souls 2",
+   "discount": 91,
+   "oldPrice": 385.0,
+   "newPrice": 34.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 332410,
+   "name": "Moonchild",
    "discount": 91,
    "oldPrice": 385.0,
    "newPrice": 34.0,
@@ -2997,6 +3005,14 @@
   {
    "id": 508260,
    "name": "Treasure of a Blizzard",
+   "discount": 90,
+   "oldPrice": 550.0,
+   "newPrice": 55.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 970850,
+   "name": "1001 Jigsaw Legends of Mystery 1",
    "discount": 90,
    "oldPrice": 550.0,
    "newPrice": 55.0,
@@ -13659,6 +13675,14 @@
    "currency": "RUB"
   },
   {
+   "id": 2680250,
+   "name": "Holy Maid Academy",
+   "discount": 65,
+   "oldPrice": 913.0,
+   "newPrice": 319.0,
+   "currency": "RUB"
+  },
+  {
    "id": 1293180,
    "name": "SuchArt: Genius Artist Simulator",
    "discount": 65,
@@ -16091,14 +16115,6 @@
    "currency": "RUB"
   },
   {
-   "id": 4066730,
-   "name": "Hot Mansion Adventures",
-   "discount": 50,
-   "oldPrice": 320.0,
-   "newPrice": 160.0,
-   "currency": "RUB"
-  },
-  {
    "id": 487040,
    "name": "88 Heroes",
    "discount": 50,
@@ -18048,14 +18064,6 @@
    "discount": 45,
    "oldPrice": 199.0,
    "newPrice": 109.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 4003210,
-   "name": "Spellbound Beauties",
-   "discount": 45,
-   "oldPrice": 280.0,
-   "newPrice": 154.0,
    "currency": "RUB"
   },
   {
@@ -20683,14 +20691,6 @@
    "currency": "RUB"
   },
   {
-   "id": 4047180,
-   "name": "CyberPimp 2069",
-   "discount": 30,
-   "oldPrice": 650.0,
-   "newPrice": 455.0,
-   "currency": "RUB"
-  },
-  {
    "id": 1520340,
    "name": "Astario",
    "discount": 30,
@@ -21603,6 +21603,14 @@
    "currency": "RUB"
   },
   {
+   "id": 3935800,
+   "name": "SLEEPLESS -A Midsummer Night’s Dream-",
+   "discount": 25,
+   "oldPrice": 880.0,
+   "newPrice": 660.0,
+   "currency": "RUB"
+  },
+  {
    "id": 625960,
    "name": "Stoneshard",
    "discount": 25,
@@ -22437,14 +22445,6 @@
   {
    "id": 4195110,
    "name": "Ultrapool",
-   "discount": 20,
-   "oldPrice": 555.0,
-   "newPrice": 444.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 4178540,
-   "name": "END US",
    "discount": 20,
    "oldPrice": 555.0,
    "newPrice": 444.0,
