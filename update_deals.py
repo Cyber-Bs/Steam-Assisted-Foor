@@ -1,0 +1,178 @@
+#!/usr/bin/env python3
+"""Собирает свежие скидки Steam и сохраняет их в data/deals.json.
+Запускается автоматически через GitHub Actions каждые 3 часа."""
+import html
+import json
+import os
+import re
+import sys
+import time
+import urllib.request
+from datetime import datetime, timezone
+
+UA = "Mozilla/5.0 (compatible; SteamDealsHub/1.0)"
+STEAM_URL = (
+    "https://store.steampowered.com/search/results/?query&start={start}&count=100"
+    "&specials=1&category1=998&cc=ru&l=russian&infinite=1&ignore_preferences=1"
+)
+CHEAPSHARK_URL = (
+    "https://www.cheapshark.com/api/1.0/deals?storeID=1&onSale=1&pageSize=60"
+    "&sortBy=Savings&desc=1&pageNumber={page}"
+)
+MAX_ITEMS = 400
+MIN_ITEMS = 10
+OUT_FILE = os.path.join("data", "deals.json")
+
+
+def get(url, retries=3):
+    for i in range(retries):
+        try:
+            req = urllib.request.Request(
+                url, headers={"User-Agent": UA, "Accept-Language": "ru-RU,ru;q=0.9"}
+            )
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return r.read().decode("utf-8", "replace")
+        except Exception as e:  # noqa: BLE001
+            print("retry %d: %s (%s)" % (i + 1, url[:90], e), file=sys.stderr)
+            time.sleep(2 * (i + 1))
+    return None
+
+
+def parse_price(text):
+    """'1 999 руб.' -> 1999.0, '1 999,50 руб.' -> 1999.5"""
+    if not text:
+        return None
+    t = html.unescape(text).replace("\xa0", " ")
+    m = re.search(r"\d[\d\s]*(?:[.,]\d{1,2})?", t)
+    if not m:
+        return None
+    s = m.group(0).replace(" ", "").replace(",", ".")
+    try:
+        return float(s)
+    except ValueError:
+        return None
+
+
+ROW_RE = re.compile(r"<a\s[^>]*search_result_row[^>]*>.*?</a>", re.S)
+
+
+def parse_steam_rows(results_html):
+    items = []
+    for row in ROW_RE.findall(results_html or ""):
+        appid = re.search(r'data-ds-appid="(\d+)', row)
+        name = re.search(r'<span class="title">(.*?)</span>', row, re.S)
+        pct = re.search(r'discount_pct">\s*-?(\d+)\s*%', row)
+        orig = re.search(r'discount_original_price">(.*?)</div>', row, re.S)
+        final = re.search(r'discount_final_price">(.*?)</div>', row, re.S)
+        cents = re.search(r'data-price-final="(\d+)"', row)
+        if not (appid and name and pct):
+            continue
+        discount = int(pct.group(1))
+        new_price = parse_price(final.group(1)) if final else None
+        if new_price is None and cents:
+            new_price = int(cents.group(1)) / 100.0
+        old_price = parse_price(orig.group(1)) if orig else None
+        if old_price is None and new_price is not None and discount < 100:
+            old_price = round(new_price / (1 - discount / 100.0))
+        if discount <= 0 or new_price is None or old_price is None:
+            continue
+        items.append(
+            {
+                "id": int(appid.group(1)),
+                "name": html.unescape(re.sub(r"<[^>]+>", "", name.group(1))).strip(),
+                "discount": discount,
+                "oldPrice": old_price,
+                "newPrice": new_price,
+                "currency": "RUB",
+            }
+        )
+    return items
+
+
+def from_steam():
+    items, start, total = [], 0, None
+    while start < MAX_ITEMS and (total is None or start < total):
+        raw = get(STEAM_URL.format(start=start))
+        if not raw:
+            break
+        try:
+            data = json.loads(raw)
+        except ValueError:
+            break
+        rows = parse_steam_rows(data.get("results_html", ""))
+        total = data.get("total_count", 0)
+        if not rows:
+            break
+        items.extend(rows)
+        start += 100
+        time.sleep(1)
+    return items
+
+
+def from_cheapshark():
+    items = []
+    for page in range(5):
+        raw = get(CHEAPSHARK_URL.format(page=page))
+        if not raw:
+            break
+        try:
+            data = json.loads(raw)
+        except ValueError:
+            break
+        for d in data:
+            try:
+                appid = int(d.get("steamAppID") or 0)
+                disc = round(float(d["savings"]))
+                if not appid or disc <= 0:
+                    continue
+                items.append(
+                    {
+                        "id": appid,
+                        "name": d["title"],
+                        "discount": disc,
+                        "oldPrice": float(d["normalPrice"]),
+                        "newPrice": float(d["salePrice"]),
+                        "currency": "USD",
+                    }
+                )
+            except (KeyError, ValueError, TypeError):
+                continue
+        time.sleep(1)
+    return items
+
+
+def dedupe(items):
+    seen, out = set(), []
+    for it in items:
+        if it["id"] in seen:
+            continue
+        seen.add(it["id"])
+        out.append(it)
+    out.sort(key=lambda x: (-x["discount"], x["newPrice"]))
+    return out
+
+
+def main():
+    source = "steam"
+    items = dedupe(from_steam())
+    print("Steam: %d игр" % len(items))
+    if len(items) < MIN_ITEMS:
+        source = "cheapshark"
+        items = dedupe(from_cheapshark())
+        print("CheapShark: %d игр" % len(items))
+    if len(items) < MIN_ITEMS:
+        print("Слишком мало данных, старый файл не трогаю.", file=sys.stderr)
+        sys.exit(1)
+    os.makedirs("data", exist_ok=True)
+    payload = {
+        "updated": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        "source": source,
+        "items": items,
+    }
+    with open(OUT_FILE, "w", encoding="utf-8") as f:
+        json.dump(payload, f, ensure_ascii=False, indent=1)
+    print("Сохранено %d игр (источник: %s)" % (len(items), source))
+
+
+if __name__ == "__main__":
+    main()
