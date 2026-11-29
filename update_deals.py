@@ -20,7 +20,7 @@ CHEAPSHARK_URL = (
     "&sortBy=Savings&desc=1&pageNumber={page}"
 )
 FEATURED_URL = "https://store.steampowered.com/api/featuredcategories?cc=ru&l=russian"
-MAX_ITEMS = 400
+MAX_ITEMS = 9000
 MIN_ITEMS = 10
 OUT_FILE = os.path.join("data", "deals.json")
 
