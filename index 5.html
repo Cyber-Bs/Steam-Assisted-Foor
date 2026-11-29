@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#171a21">
+<title>Steam Deals</title>
+<style>
+:root{
+  --bg:#1b2838; --bg2:#16202d; --panel:#1f2f43; --header:#171a21;
+  --text:#c7d5e0; --muted:#8f98a0; --accent:#66c0f4; --accent2:#1a9fff;
+  --green:#a4d007; --greenbg:#4c6b22; --danger:#ff6b6b; --border:#2a475e;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  background:linear-gradient(180deg,#1b2838 0%,#16202d 100%) fixed;
+  color:var(--text);
+  font-family:"Motiva Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  min-height:100vh; line-height:1.4;
+}
+header{background:var(--header);border-bottom:1px solid #000;position:sticky;top:0;z-index:20}
+.wrap{max-width:1280px;margin:0 auto;padding:0 16px}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:12px;height:56px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:20px;color:#fff;letter-spacing:.3px}
+.logo i{display:inline-block;width:26px;height:26px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#66c0f4,#1a5a8a);box-shadow:0 0 10px rgba(102,192,244,.5)}
+.logo span b{color:var(--accent)}
+.langs{display:flex;border:1px solid var(--border);border-radius:4px;overflow:hidden}
+.langs button{background:transparent;color:var(--muted);border:0;padding:6px 12px;cursor:pointer;font-weight:600;font-size:13px}
+.langs button.active{background:var(--accent2);color:#fff}
+.toolbar{display:grid;grid-template-columns:2fr 1.2fr 1fr 1fr auto;gap:10px;padding:16px 0}
+.field{display:flex;flex-direction:column;gap:4px;min-width:0}
+.field label{font-size:11px;text-transform:uppercase;letter-spacing:.6px;color:var(--muted)}
+input,select,.btn{
+  background:#316282;background:rgba(10,20,32,.7);color:#fff;border:1px solid var(--border);
+  border-radius:3px;padding:10px 12px;font-size:14px;width:100%;outline:none;font-family:inherit
+}
+input:focus,select:focus{border-color:var(--accent)}
+select option{background:#16202d;color:#fff}
+.btn{cursor:pointer;width:auto;background:linear-gradient(90deg,#06bfff,#2d73ff);border:0;font-weight:700;white-space:nowrap;align-self:end}
+.btn:hover{filter:brightness(1.12)}
+.btn:disabled{opacity:.55;cursor:wait}
+.btn.secondary{background:#3a566e}
+.status{
+  background:rgba(0,0,0,.25);border:1px solid var(--border);border-radius:4px;
+  padding:10px 14px;margin-bottom:14px;font-size:13px;color:var(--muted);
+  display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between
+}
+.status b{color:var(--text)}
+.status .ok{color:var(--green)}
+.status .work{color:var(--accent)}
+.custom{margin-bottom:12px;font-size:13px;color:var(--muted)}
+.custom summary{cursor:pointer;padding:4px 0}
+.customrow{display:flex;gap:8px;margin-top:8px}
+.customrow input{flex:1}
+.customrow .btn{align-self:stretch}
+@media(max-width:520px){.customrow{flex-direction:column}}
+.errbox{
+  background:rgba(255,107,107,.08);border:1px solid rgba(255,107,107,.45);border-radius:6px;
+  padding:18px;margin-bottom:16px
+}
+.errbox h2{margin:0 0 8px;font-size:18px;color:var(--danger)}
+.errbox p{margin:6px 0}
+.errbox ul{margin:10px 0;padding-left:20px;color:var(--muted);font-size:13px}
+.errbox .actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;padding-bottom:40px}
+.card{
+  background:var(--panel);border-radius:4px;overflow:hidden;display:flex;flex-direction:column;
+  text-decoration:none;color:inherit;border:1px solid transparent;transition:transform .15s,border-color .15s,box-shadow .15s
+}
+.card:hover{transform:translateY(-3px);border-color:var(--accent);box-shadow:0 8px 20px rgba(0,0,0,.4)}
+.cover{position:relative;aspect-ratio:460/215;background:#0e1620;overflow:hidden}
+.cover img{width:100%;height:100%;object-fit:cover;display:block}
+.cover .ph{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:13px;background:#0e1620}
+.cbody{padding:12px;display:flex;flex-direction:column;gap:10px;flex:1}
+.name{font-size:15px;font-weight:600;color:#fff;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;min-height:2.8em}
+.pricebox{margin-top:auto;display:flex;align-items:stretch;justify-content:flex-end;gap:0}
+.badge{background:var(--greenbg);color:var(--green);font-weight:700;font-size:18px;display:flex;align-items:center;padding:0 10px;border-radius:3px 0 0 3px}
+.prices{background:rgba(0,0,0,.35);padding:4px 10px;display:flex;flex-direction:column;align-items:flex-end;justify-content:center;border-radius:0 3px 3px 0;min-width:96px}
+.prices.solo{border-radius:3px}
+.old{font-size:12px;color:var(--muted);text-decoration:line-through}
+.new{font-size:15px;font-weight:700;color:var(--green)}
+.new.regular{color:var(--text)}
+.link{font-size:12px;color:var(--accent);display:flex;justify-content:space-between;align-items:center}
+.skeleton{background:var(--panel);border-radius:4px;overflow:hidden;height:300px;position:relative}
+.skeleton::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent,rgba(255,255,255,.06),transparent);animation:sh 1.3s infinite}
+@keyframes sh{from{transform:translateX(-100%)}to{transform:translateX(100%)}}
+.empty{text-align:center;color:var(--muted);padding:60px 10px;font-size:16px}
+footer{border-top:1px solid #000;background:var(--header);color:var(--muted);font-size:12px;padding:18px 0;text-align:center}
+@media(max-width:960px){.toolbar{grid-template-columns:1fr 1fr}.toolbar .field:first-child{grid-column:1/-1}.btn{width:100%}}
+@media(max-width:520px){
+  .toolbar{grid-template-columns:1fr}
+  .grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px}
+  .logo{font-size:17px}
+  .badge{font-size:15px}
+  .name{font-size:13px}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap topbar">
+    <div class="logo"><i></i><span>Steam <b>Deals</b></span></div>
+    <div class="langs" role="group" aria-label="Language">
+      <button type="button" data-lang="ru">RU</button>
+      <button type="button" data-lang="en">EN</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="toolbar">
+    <div class="field"><label id="lblSearch" for="q"></label><input id="q" type="search" autocomplete="off"></div>
+    <div class="field"><label id="lblRegion" for="region"></label><select id="region"></select></div>
+    <div class="field"><label id="lblFilter" for="filter"></label><select id="filter"></select></div>
+    <div class="field"><label id="lblSort" for="sort"></label><select id="sort"></select></div>
+    <button class="btn" id="reload" type="button"></button>
+  </div>
+
+  <details class="custom">
+    <summary id="customTitle"></summary>
+    <div class="customrow">
+      <input id="customUrl" type="url" autocomplete="off" spellcheck="false">
+      <button class="btn" id="customSave" type="button"></button>
+      <button class="btn secondary" id="customClear" type="button"></button>
+    </div>
+  </details>
+  <div class="status" id="status" aria-live="polite"></div>
+  <div id="errors"></div>
+  <div class="grid" id="grid"></div>
+</main>
+
+<footer>
+  <div class="wrap" id="footer"></div>
+</footer>
+
+<script>
+(function(){
+"use strict";
+
+/* ---------- Безопасное хранилище ---------- */
+function lsGet(k,d){try{var v=localStorage.getItem(k);return v===null?d:v;}catch(e){return d;}}
+function lsSet(k,v){try{localStorage.setItem(k,v);}catch(e){}}
+
+/* ---------- Переводы ---------- */
+var I18N={
+  ru:{
+    search:"Поиск игры",searchPh:"Название игры…",region:"Регион Steam",filter:"Фильтр скидок",sort:"Сортировка",
+    reload:"Загрузить заново",loading:"Загрузка…",
+    fAll:"Все игры",fSale:"Только со скидкой",f25:"Скидка от 25%",f50:"Скидка от 50%",f75:"Скидка от 75%",
+    sDisc:"По скидке (большая → малая)",sPriceAsc:"По цене (дешевле → дороже)",sPriceDesc:"По цене (дороже → дешевле)",sName:"По названию (А → Я)",
+    found:"Показано игр",of:"из",via:"Прокси",viaWord:"сработал",trying:"Пробуем прокси",
+    modeFeatured:"Подборка Steam: скидки и популярное",modeSearch:"Результаты поиска",
+    open:"Открыть в Steam",free:"Бесплатно",noPrice:"Нет цены",
+    nothing:"Ничего не найдено. Измените запрос или фильтры.",
+    nothingFilter:"По выбранным фильтрам игр нет. Попробуйте смягчить фильтр.",
+    errTitle:"Не удалось загрузить игры",
+    fallbackTry:"Прокси не сработали, пробуем резервный источник…",
+    fallbackNote:"⚠ Прокси не сработали — показан резервный источник (CheapShark): только цены в USD, выбранный регион не применяется. Для региональных цен добавьте свой прокси.",
+    customTitle:"Свой прокси (необязательно)",customPh:"https://ваш-прокси.workers.dev/?url={url}",customSave:"Сохранить",customClear:"Сбросить",
+    errText:"Все прокси-серверы сейчас недоступны или вернули некорректный ответ. Бесплатные прокси иногда перегружены — обычно помогает повторить попытку через минуту.",
+    errTried:"Результаты попыток:",errRetry:"Повторить загрузку",
+    errHint:"Все запросы завершились сетевой ошибкой. Так бывает, если файл открыт во встроенном предпросмотре или как локальный файл (file://). Загрузите index.html на GitHub Pages и откройте сайт по https-ссылке в Safari/Chrome. Если и там ошибка — прокси могут блокироваться вашим провайдером или VPN: попробуйте другую сеть.",
+    errTimeout:"превышено время ожидания",errHttp:"ошибка HTTP",errBad:"некорректный ответ",errNet:"сеть недоступна или заблокирована",errEmpty:"пустой ответ",
+    unexpected:"Непредвиденная ошибка. Нажмите «Загрузить заново».",
+    footer:"Steam Deals — неофициальный сайт. Данные и цены принадлежат Steam / Valve и могут отличаться от актуальных. Загрузка идёт через бесплатные публичные прокси.",
+    imgFail:"Нет обложки",proxyShort:"прокси"
+  },
+  en:{
+    search:"Search games",searchPh:"Game title…",region:"Steam region",filter:"Discount filter",sort:"Sort by",
+    reload:"Reload games",loading:"Loading…",
+    fAll:"All games",fSale:"On sale only",f25:"25% off or more",f50:"50% off or more",f75:"75% off or more",
+    sDisc:"Discount (high → low)",sPriceAsc:"Price (low → high)",sPriceDesc:"Price (high → low)",sName:"Name (A → Z)",
+    found:"Games shown",of:"of",via:"Proxy",viaWord:"worked",trying:"Trying proxy",
+    modeFeatured:"Steam picks: deals and popular",modeSearch:"Search results",
+    open:"Open on Steam",free:"Free",noPrice:"No price",
+    nothing:"Nothing found. Change your query or filters.",
+    nothingFilter:"No games match the selected filters. Try a softer filter.",
+    errTitle:"Could not load games",
+    fallbackTry:"Proxies failed, trying the backup source…",
+    fallbackNote:"⚠ Proxies failed — showing the backup source (CheapShark): USD prices only, the selected region is not applied. Add your own proxy for regional prices.",
+    customTitle:"Custom proxy (optional)",customPh:"https://your-proxy.workers.dev/?url={url}",customSave:"Save",customClear:"Reset",
+    errText:"All proxy servers are currently unavailable or returned an invalid response. Free proxies are sometimes overloaded — retrying in a minute usually helps.",
+    errTried:"Attempt results:",errRetry:"Retry loading",
+    errHint:"Every request ended with a network error. This happens when the file is opened in a built-in preview or as a local file (file://). Upload index.html to GitHub Pages and open the site via its https link in Safari/Chrome. If it still fails there, the proxies may be blocked by your ISP or VPN: try another network.",
+    errTimeout:"request timed out",errHttp:"HTTP error",errBad:"invalid response",errNet:"network unavailable or blocked",errEmpty:"empty response",
+    unexpected:"Unexpected error. Press “Reload games”.",
+    footer:"Steam Deals is an unofficial site. Data and prices belong to Steam / Valve and may differ from current ones. Loading goes through free public proxies.",
+    imgFail:"No cover",proxyShort:"proxy"
+  }
+};
+
+/* ---------- Регионы (20) ---------- */
+var REGIONS=[
+  {cc:"us",cur:"USD",ru:"США",en:"United States"},
+  {cc:"gb",cur:"GBP",ru:"Великобритания",en:"United Kingdom"},
+  {cc:"de",cur:"EUR",ru:"Европа (Германия)",en:"Europe (Germany)"},
+  {cc:"ru",cur:"RUB",ru:"Россия",en:"Russia"},
+  {cc:"ua",cur:"UAH",ru:"Украина",en:"Ukraine"},
+  {cc:"kz",cur:"KZT",ru:"Казахстан",en:"Kazakhstan"},
+  {cc:"pl",cur:"PLN",ru:"Польша",en:"Poland"},
+  {cc:"ch",cur:"CHF",ru:"Швейцария",en:"Switzerland"},
+  {cc:"no",cur:"NOK",ru:"Норвегия",en:"Norway"},
+  {cc:"br",cur:"BRL",ru:"Бразилия",en:"Brazil"},
+  {cc:"mx",cur:"MXN",ru:"Мексика",en:"Mexico"},
+  {cc:"ca",cur:"CAD",ru:"Канада",en:"Canada"},
+  {cc:"au",cur:"AUD",ru:"Австралия",en:"Australia"},
+  {cc:"jp",cur:"JPY",ru:"Япония",en:"Japan"},
+  {cc:"kr",cur:"KRW",ru:"Южная Корея",en:"South Korea"},
+  {cc:"cn",cur:"CNY",ru:"Китай",en:"China"},
+  {cc:"in",cur:"INR",ru:"Индия",en:"India"},
+  {cc:"sg",cur:"SGD",ru:"Сингапур",en:"Singapore"},
+  {cc:"tr",cur:"TRY",ru:"Турция",en:"Turkey"},
+  {cc:"za",cur:"ZAR",ru:"ЮАР",en:"South Africa"}
+];
+
+/* ---------- 10 прокси ---------- */
+function enc(u){return encodeURIComponent(u);}
+var BASE_PROXIES=[
+  {name:"corsproxy.io",        build:function(u){return "https://corsproxy.io/?url="+enc(u);}},
+  {name:"allorigins (raw)",     build:function(u){return "https://api.allorigins.win/raw?url="+enc(u);}},
+  {name:"codetabs",             build:function(u){return "https://api.codetabs.com/v1/proxy?quest="+enc(u);}},
+  {name:"allorigins (json)",    build:function(u){return "https://api.allorigins.win/get?url="+enc(u);},
+                                unwrap:function(t){var o=JSON.parse(t);if(!o||typeof o.contents!=="string")throw new Error("bad");return o.contents;}},
+  {name:"thingproxy",           build:function(u){return "https://thingproxy.freeboard.io/fetch/"+u;}},
+  {name:"corsproxy.org",        build:function(u){return "https://corsproxy.org/?"+enc(u);}},
+  {name:"cors.lol",             build:function(u){return "https://api.cors.lol/?url="+enc(u);}},
+  {name:"cors.eu.org",          build:function(u){return "https://cors.eu.org/"+u;}},
+  {name:"yacdn",                build:function(u){return "https://yacdn.org/proxy/"+u;}},
+  {name:"cors-anywhere",        build:function(u){return "https://cors-anywhere.herokuapp.com/"+u;}}
+];
+var TIMEOUT_MS=9000;
+var PROXIES=BASE_PROXIES.slice();
+function rebuildProxies(){
+  var tpl=lsGet("sd_custom","").trim();
+  PROXIES=BASE_PROXIES.slice();
+  if(/^https?:\/\//i.test(tpl)){
+    PROXIES.unshift({name:"custom",build:function(u){
+      return tpl.indexOf("{url}")>=0?tpl.split("{url}").join(enc(u)):tpl+enc(u);
+    }});
+  }
+}
+rebuildProxies();
+
+/* ---------- Состояние ---------- */
+var state={
+  lang:lsGet("sd_lang",(navigator.language||"ru").toLowerCase().indexOf("ru")===0?"ru":"en"),
+  region:lsGet("sd_region","us"),
+  filter:lsGet("sd_filter","all"),
+  sort:lsGet("sd_sort","disc"),
+  query:"",
+  items:[],
+  loading:false,
+  loadId:0,
+  proxyStart:parseInt(lsGet("sd_proxy","0"),10)||0,
+  usedProxy:null,
+  mode:"featured",
+  lastError:null
+};
+if(state.lang!=="ru"&&state.lang!=="en")state.lang="ru";
+if(!REGIONS.some(function(r){return r.cc===state.region;}))state.region="us";
+if(state.proxyStart<0||state.proxyStart>=PROXIES.length)state.proxyStart=0;
+
+var $=function(id){return document.getElementById(id);};
+function t(k){return (I18N[state.lang]&&I18N[state.lang][k])||k;}
+function regionObj(){for(var i=0;i<REGIONS.length;i++)if(REGIONS[i].cc===state.region)return REGIONS[i];return REGIONS[0];}
+
+/* ---------- DOM-помощник (без innerHTML => без XSS) ---------- */
+function el(tag,cls,text){
+  var n=document.createElement(tag);
+  if(cls)n.className=cls;
+  if(text!==undefined&&text!==null)n.textContent=String(text);
+  return n;
+}
+function clear(n){while(n.firstChild)n.removeChild(n.firstChild);}
+
+/* ---------- Сеть ---------- */
+function fetchWithTimeout(url,ms){
+  return new Promise(function(resolve,reject){
+    var done=false,ctrl=null;
+    try{ctrl=new AbortController();}catch(e){}
+    var timer=setTimeout(function(){
+      if(done)return;done=true;
+      try{if(ctrl)ctrl.abort();}catch(e){}
+      var er=new Error("timeout");er.kind="timeout";reject(er);
+    },ms);
+    fetch(url,ctrl?{signal:ctrl.signal,cache:"no-store"}:{cache:"no-store"}).then(function(r){
+      if(done)return;done=true;clearTimeout(timer);resolve(r);
+    }).catch(function(e){
+      if(done)return;done=true;clearTimeout(timer);
+      var er=new Error("net");er.kind="net";reject(er);
+    });
+  });
+}
+
+function reasonText(kind,extra){
+  var base={timeout:t("errTimeout"),http:t("errHttp"),bad:t("errBad"),net:t("errNet"),empty:t("errEmpty")}[kind]||t("errBad");
+  return extra?base+" "+extra:base;
+}
+
+/* Последовательный перебор: следующий прокси берётся только если предыдущий не сработал */
+async function fetchViaProxies(target,validate,myId,onTry){
+  var failures=[];
+  for(var i=0;i<PROXIES.length;i++){
+    if(myId!==state.loadId)throw {cancelled:true};
+    var idx=(state.proxyStart+i)%PROXIES.length;
+    var p=PROXIES[idx];
+    onTry(idx,i);
+    try{
+      var res=await fetchWithTimeout(p.build(target),TIMEOUT_MS);
+      if(!res.ok){var he=new Error("http");he.kind="http";he.extra=String(res.status);throw he;}
+      var text=await res.text();
+      if(!text||!text.trim()){var ee=new Error("empty");ee.kind="empty";throw ee;}
+      if(p.unwrap){try{text=p.unwrap(text);}catch(e){var ue=new Error("bad");ue.kind="bad";throw ue;}}
+      var data;
+      try{data=JSON.parse(text);}catch(e){var pe=new Error("bad");pe.kind="bad";throw pe;}
+      if(!validate(data)){var ve=new Error("bad");ve.kind="bad";throw ve;}
+      state.proxyStart=idx;lsSet("sd_proxy",String(idx));
+      return {data:data,proxyIndex:idx};
+    }catch(err){
+      if(err&&err.cancelled)throw err;
+      failures.push({idx:idx,kind:err&&err.kind?err.kind:"net",extra:err&&err.extra?err.extra:""});
+    }
+  }
+  var fe=new Error("all-failed");fe.failures=failures;throw fe;
+}
+
+/* ---------- Нормализация данных ---------- */
+function imgFor(id){return "https://cdn.cloudflare.steamstatic.com/steam/apps/"+id+"/header.jpg";}
+
+function normFeatured(data){
+  var seen={},out=[];
+  ["specials","top_sellers","new_releases"].forEach(function(cat){
+    var items=data&&data[cat]&&data[cat].items;
+    if(!Array.isArray(items))return;
+    items.forEach(function(it){
+      if(!it||typeof it.id!=="number"||seen[it.id]||typeof it.final_price!=="number"||!it.name)return;
+      seen[it.id]=1;
+      var disc=Math.max(0,Math.min(100,Number(it.discount_percent)||0));
+      var fin=it.final_price;
+      var orig=(disc>0&&typeof it.original_price==="number")?it.original_price:fin;
+      out.push({
+        id:it.id,type:"app",name:String(it.name),disc:disc,final:fin,orig:orig,
+        cur:it.currency||regionObj().cur,
+        img:it.header_image||imgFor(it.id),hasPrice:true
+      });
+    });
+  });
+  return out;
+}
+
+function normSearch(data){
+  var out=[],seen={};
+  (data.items||[]).forEach(function(it){
+    if(!it||typeof it.id!=="number"||!it.name||seen[it.type+it.id])return;
+    seen[it.type+it.id]=1;
+    var pr=it.price,fin=null,orig=null,cur=regionObj().cur,disc=0,has=false;
+    if(pr&&typeof pr.final==="number"){
+      has=true;fin=pr.final;
+      orig=typeof pr.initial==="number"?pr.initial:pr.final;
+      cur=pr.currency||cur;
+      if(orig>0&&fin<orig)disc=Math.round((1-fin/orig)*100);
+    }
+    out.push({
+      id:it.id,type:it.type||"app",name:String(it.name),disc:disc,
+      final:has?fin:0,orig:has?orig:0,cur:cur,
+      img:(it.type&&it.type!=="app")?(it.tiny_image||""):imgFor(it.id),hasPrice:has
+    });
+  });
+  return out;
+}
+
+/* ---------- Резервный источник (CORS открыт, без прокси) ---------- */
+async function fetchFallback(q){
+  var u="https://www.cheapshark.com/api/1.0/deals?storeID=1&pageSize=60&sortBy=Savings"+(q?"&title="+enc(q):"&onSale=1");
+  var res=await fetchWithTimeout(u,10000);
+  if(!res.ok)throw new Error("http");
+  var data=await res.json();
+  if(!Array.isArray(data))throw new Error("bad");
+  var seen={},out=[];
+  data.forEach(function(d){
+    var id=parseInt(d&&d.steamAppID,10);
+    if(!id||seen[id]||!d.title)return;
+    var fin=Math.round(parseFloat(d.salePrice)*100),orig=Math.round(parseFloat(d.normalPrice)*100);
+    if(isNaN(fin)||isNaN(orig))return;
+    seen[id]=1;
+    var disc=Math.max(0,Math.min(100,Math.round(parseFloat(d.savings)||0)));
+    out.push({id:id,type:"app",name:String(d.title),disc:disc,final:fin,orig:orig,cur:"USD",img:imgFor(id),hasPrice:true});
+  });
+  return out;
+}
+
+/* ---------- Форматирование ---------- */
+function fmtMoney(cents,cur){
+  var v=cents/100;
+  var loc=state.lang==="ru"?"ru-RU":"en-US";
+  try{
+    return new Intl.NumberFormat(loc,{style:"currency",currency:cur,maximumFractionDigits:(v%1===0&&v>=100)?0:2}).format(v);
+  }catch(e){
+    return v.toFixed(2)+" "+cur;
+  }
+}
+function linkFor(g){
+  var kind=g.type==="sub"?"sub":(g.type==="bundle"?"bundle":"app");
+  var u="https://store.steampowered.com/"+kind+"/"+g.id+"/";
+  return u+"?cc="+state.region+"&l="+(state.lang==="ru"?"russian":"english");
+}
+
+/* ---------- Фильтры и сортировка ---------- */
+function applyView(){
+  var minDisc={all:0,sale:1,d25:25,d50:50,d75:75}[state.filter]||0;
+  var list=state.items.filter(function(g){return g.disc>=minDisc;});
+  var coll=new Intl.Collator(state.lang==="ru"?"ru":"en",{sensitivity:"base",numeric:true});
+  list.sort(function(a,b){
+    if(state.sort==="priceAsc")return a.final-b.final||coll.compare(a.name,b.name);
+    if(state.sort==="priceDesc")return b.final-a.final||coll.compare(a.name,b.name);
+    if(state.sort==="name")return coll.compare(a.name,b.name);
+    return b.disc-a.disc||coll.compare(a.name,b.name);
+  });
+  return list;
+}
+
+/* ---------- Отрисовка ---------- */
+function renderCard(g){
+  var a=el("a","card");
+  a.href=linkFor(g);a.target="_blank";a.rel="noopener noreferrer";
+
+  var cover=el("div","cover");
+  var ph=el("div","ph",t("imgFail"));
+  cover.appendChild(ph);
+  if(g.img){
+    var img=document.createElement("img");
+    img.loading="lazy";img.alt=g.name;
+    img.onload=function(){if(ph.parentNode)ph.parentNode.removeChild(ph);};
+    img.onerror=function(){img.style.display="none";};
+    img.src=g.img;
+    cover.appendChild(img);
+  }
+  a.appendChild(cover);
+
+  var body=el("div","cbody");
+  body.appendChild(el("div","name",g.name));
+
+  var pb=el("div","pricebox");
+  if(g.disc>0){
+    pb.appendChild(el("div","badge","-"+g.disc+"%"));
+    var pr=el("div","prices");
+    pr.appendChild(el("div","old",fmtMoney(g.orig,g.cur)));
+    pr.appendChild(el("div","new",fmtMoney(g.final,g.cur)));
+    pb.appendChild(pr);
+  }else{
+    var ps=el("div","prices solo");
+    var label=!g.hasPrice?t("noPrice"):(g.final===0?t("free"):fmtMoney(g.final,g.cur));
+    ps.appendChild(el("div","new regular",label));
+    pb.appendChild(ps);
+  }
+  body.appendChild(pb);
+
+  var lk=el("div","link");
+  lk.appendChild(el("span",null,t("open")));
+  lk.appendChild(el("span",null,"↗"));
+  body.appendChild(lk);
+
+  a.appendChild(body);
+  return a;
+}
+
+function renderSkeleton(){
+  var grid=$("grid");clear(grid);
+  for(var i=0;i<12;i++)grid.appendChild(el("div","skeleton"));
+}
+
+function renderStatus(msg){
+  var s=$("status");clear(s);
+  if(msg){
+    var w=el("span","work",msg);s.appendChild(w);return;
+  }
+  var view=applyView();
+  var left=el("span");
+  left.appendChild(document.createTextNode((state.mode==="search"?t("modeSearch"):t("modeFeatured"))+" · "+t("found")+": "));
+  left.appendChild(el("b",null,view.length+" "+t("of")+" "+state.items.length));
+  s.appendChild(left);
+  if(state.usedProxy!==null){
+    var r=el("span","ok","✔ "+t("via")+" "+(state.usedProxy+1)+"/"+PROXIES.length+" ("+PROXIES[state.usedProxy].name+") — "+t("viaWord"));
+    s.appendChild(r);
+  }
+  if(state.fallback){
+    var fw=el("span",null,t("fallbackNote"));
+    fw.style.color="#e8c15a";fw.style.flexBasis="100%";
+    s.appendChild(fw);
+  }
+}
+
+function renderGrid(){
+  var grid=$("grid");clear(grid);
+  var view=applyView();
+  if(!view.length){
+    grid.appendChild(el("div","empty",state.items.length?t("nothingFilter"):t("nothing")));
+    grid.firstChild.style.gridColumn="1/-1";
+    return;
+  }
+  var frag=document.createDocumentFragment();
+  view.forEach(function(g){frag.appendChild(renderCard(g));});
+  grid.appendChild(frag);
+}
+
+function renderErrors(){
+  var box=$("errors");clear(box);
+  var e=state.lastError;
+  if(!e)return;
+  var b=el("div","errbox");
+  b.appendChild(el("h2",null,"⚠ "+t("errTitle")));
+  if(e.failures){
+    b.appendChild(el("p",null,t("errText")));
+    b.appendChild(el("p",null,t("errTried")));
+    var ul=el("ul");
+    e.failures.forEach(function(f){
+      ul.appendChild(el("li",null,(f.idx+1)+". "+PROXIES[f.idx].name+" — "+reasonText(f.kind,f.extra)));
+    });
+    b.appendChild(ul);
+    var allNet=e.failures.length>0&&e.failures.every(function(f){return f.kind==="net";});
+    if(allNet||location.protocol!=="https:"&&location.protocol!=="http:"){
+      b.appendChild(el("p",null,"💡 "+t("errHint")));
+    }
+  }else{
+    b.appendChild(el("p",null,t("unexpected")));
+  }
+  var act=el("div","actions");
+  var rb=el("button","btn",t("errRetry"));rb.type="button";
+  rb.onclick=function(){load();};
+  act.appendChild(rb);
+  b.appendChild(act);
+  box.appendChild(b);
+}
+
+function renderAll(){
+  renderErrors();
+  renderStatus();
+  renderGrid();
+}
+
+/* ---------- Загрузка ---------- */
+async function load(){
+  var myId=++state.loadId;
+  state.loading=true;state.lastError=null;state.fallback=false;
+  $("reload").disabled=true;$("reload").textContent=t("loading");
+  renderErrors();
+  renderSkeleton();
+
+  var l=state.lang==="ru"?"russian":"english";
+  var q=state.query.trim();
+  var target,validate,norm;
+  if(q){
+    state.mode="search";
+    target="https://store.steampowered.com/api/storesearch/?term="+enc(q)+"&cc="+state.region+"&l="+l;
+    validate=function(d){return d&&typeof d==="object"&&Array.isArray(d.items);};
+    norm=normSearch;
+  }else{
+    state.mode="featured";
+    target="https://store.steampowered.com/api/featuredcategories?cc="+state.region+"&l="+l;
+    validate=function(d){return d&&typeof d==="object"&&d.specials&&Array.isArray(d.specials.items);};
+    norm=normFeatured;
+  }
+
+  try{
+    renderStatus(t("trying")+" "+(state.proxyStart+1)+"/"+PROXIES.length+"…");
+    var res=await fetchViaProxies(target,validate,myId,function(idx,attempt){
+      if(myId===state.loadId)renderStatus(t("trying")+" "+(idx+1)+"/"+PROXIES.length+" ("+PROXIES[idx].name+")… ["+(attempt+1)+"/"+PROXIES.length+"]");
+    });
+    if(myId!==state.loadId)return;
+    state.items=norm(res.data);
+    state.usedProxy=res.proxyIndex;
+    state.lastError=null;
+  }catch(err){
+    if(err&&err.cancelled)return;
+    if(myId!==state.loadId)return;
+    var failures=(err&&err.failures)?err.failures:null;
+    state.items=[];
+    state.usedProxy=null;
+    try{
+      renderStatus(t("fallbackTry"));
+      var fb=await fetchFallback(q);
+      if(myId!==state.loadId)return;
+      state.items=fb;state.fallback=true;state.lastError=null;
+    }catch(e2){
+      if(myId!==state.loadId)return;
+      state.lastError={failures:failures};
+    }
+  }
+  if(myId!==state.loadId)return;
+  state.loading=false;
+  $("reload").disabled=false;$("reload").textContent=t("reload");
+  renderAll();
+}
+
+/* ---------- Интерфейс ---------- */
+function fillSelect(sel,opts,value){
+  clear(sel);
+  opts.forEach(function(o){
+    var op=document.createElement("option");
+    op.value=o[0];op.textContent=o[1];
+    if(o[0]===value)op.selected=true;
+    sel.appendChild(op);
+  });
+}
+
+function applyLang(){
+  document.documentElement.lang=state.lang;
+  document.title=state.lang==="ru"?"Steam Deals — скидки Steam":"Steam Deals — Steam discounts";
+  $("lblSearch").textContent=t("search");
+  $("lblRegion").textContent=t("region");
+  $("lblFilter").textContent=t("filter");
+  $("lblSort").textContent=t("sort");
+  $("q").placeholder=t("searchPh");
+  $("footer").textContent=t("footer");
+  $("customTitle").textContent=t("customTitle");
+  $("customUrl").placeholder=t("customPh");
+  $("customSave").textContent=t("customSave");
+  $("customClear").textContent=t("customClear");
+  $("reload").textContent=state.loading?t("loading"):t("reload");
+
+  fillSelect($("region"),REGIONS.map(function(r){return [r.cc,r[state.lang]+" — "+r.cur];}),state.region);
+  fillSelect($("filter"),[["all",t("fAll")],["sale",t("fSale")],["d25",t("f25")],["d50",t("f50")],["d75",t("f75")]],state.filter);
+  fillSelect($("sort"),[["disc",t("sDisc")],["priceAsc",t("sPriceAsc")],["priceDesc",t("sPriceDesc")],["name",t("sName")]],state.sort);
+
+  var bs=document.querySelectorAll(".langs button");
+  for(var i=0;i<bs.length;i++){
+    bs[i].classList.toggle("active",bs[i].getAttribute("data-lang")===state.lang);
+  }
+}
+
+function init(){
+  applyLang();
+
+  var bs=document.querySelectorAll(".langs button");
+  for(var i=0;i<bs.length;i++){
+    bs[i].addEventListener("click",function(){
+      var nl=this.getAttribute("data-lang");
+      if(nl===state.lang)return;
+      state.lang=nl;lsSet("sd_lang",nl);
+      applyLang();
+      load();
+    });
+  }
+  $("region").addEventListener("change",function(){
+    state.region=this.value;lsSet("sd_region",state.region);load();
+  });
+  $("filter").addEventListener("change",function(){
+    state.filter=this.value;lsSet("sd_filter",state.filter);
+    if(!state.loading)renderAll();
+  });
+  $("sort").addEventListener("change",function(){
+    state.sort=this.value;lsSet("sd_sort",state.sort);
+    if(!state.loading)renderAll();
+  });
+  $("reload").addEventListener("click",function(){load();});
+  $("customUrl").value=lsGet("sd_custom","");
+  function applyCustom(v){
+    lsSet("sd_custom",v);rebuildProxies();
+    state.proxyStart=0;lsSet("sd_proxy","0");
+    load();
+  }
+  $("customSave").addEventListener("click",function(){applyCustom($("customUrl").value.trim());});
+  $("customClear").addEventListener("click",function(){$("customUrl").value="";applyCustom("");});
+
+  var timer=null;
+  $("q").addEventListener("input",function(){
+    var v=this.value;
+    clearTimeout(timer);
+    timer=setTimeout(function(){
+      if(v.trim()!==state.query.trim()){state.query=v;load();}
+    },600);
+  });
+  $("q").addEventListener("keydown",function(e){
+    if(e.key==="Enter"){
+      clearTimeout(timer);
+      state.query=this.value;load();
+    }
+  });
+
+  load();
+}
+
+/* ---------- Защита от белого экрана ---------- */
+function fatal(){
+  try{
+    state.lastError={failures:null};
+    state.loading=false;
+    var r=$("reload");if(r){r.disabled=false;r.textContent=t("reload");}
+    renderErrors();
+    var g=$("grid");if(g&&!g.firstChild){g.appendChild(el("div","empty",t("unexpected")));}
+  }catch(e){}
+}
+window.addEventListener("error",function(){fatal();});
+window.addEventListener("unhandledrejection",function(){fatal();});
+
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",function(){try{init();}catch(e){fatal();}});
+else{try{init();}catch(e){fatal();}}
+
+})();
+</script>
+<noscript><div style="padding:24px;color:#c7d5e0;font-family:sans-serif">Для работы сайта нужен JavaScript / JavaScript is required.</div></noscript>
+</body>
+</html>
