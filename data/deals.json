@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T01:56:02+00:00",
+ "updated": "2026-12-02T05:04:37+00:00",
  "source": "steam",
  "items": [
   {
@@ -27,14 +27,6 @@
    "currency": "RUB"
   },
   {
-   "id": 2973570,
-   "name": "Hidden Haunted Town Top-Down 3D",
-   "discount": 99,
-   "oldPrice": 19500.0,
-   "newPrice": 97.5,
-   "currency": "RUB"
-  },
-  {
    "id": 2973560,
    "name": "3D PUZZLE - Old Sea Port",
    "discount": 99,
@@ -45,6 +37,14 @@
   {
    "id": 2947760,
    "name": "Hidden Vintage House Top-Down 3D",
+   "discount": 99,
+   "oldPrice": 19500.0,
+   "newPrice": 97.5,
+   "currency": "RUB"
+  },
+  {
+   "id": 2973570,
+   "name": "Hidden Haunted Town Top-Down 3D",
    "discount": 99,
    "oldPrice": 19500.0,
    "newPrice": 97.5,
@@ -123,16 +123,16 @@
    "currency": "RUB"
   },
   {
-   "id": 2878360,
-   "name": "Save and Survive",
+   "id": 2830690,
+   "name": "Save Giant Girl from monsters 4",
    "discount": 99,
    "oldPrice": 19500.0,
    "newPrice": 117.0,
    "currency": "RUB"
   },
   {
-   "id": 2830690,
-   "name": "Save Giant Girl from monsters 4",
+   "id": 2878360,
+   "name": "Save and Survive",
    "discount": 99,
    "oldPrice": 19500.0,
    "newPrice": 117.0,
@@ -143,6 +143,14 @@
    "name": "✌ Johnny Rocket",
    "discount": 99,
    "oldPrice": 26000.0,
+   "newPrice": 130.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 2423650,
+   "name": "3D PUZZLE - PORT",
+   "discount": 99,
+   "oldPrice": 13000.0,
    "newPrice": 130.0,
    "currency": "RUB"
   },
@@ -175,14 +183,6 @@
    "name": "Archaeology - Medieval",
    "discount": 99,
    "oldPrice": 26000.0,
-   "newPrice": 130.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 2423650,
-   "name": "3D PUZZLE - PORT",
-   "discount": 99,
-   "oldPrice": 13000.0,
    "newPrice": 130.0,
    "currency": "RUB"
   },
@@ -235,6 +235,14 @@
    "currency": "RUB"
   },
   {
+   "id": 1867190,
+   "name": "Wordle 5",
+   "discount": 95,
+   "oldPrice": 540.0,
+   "newPrice": 27.0,
+   "currency": "RUB"
+  },
+  {
    "id": 1334000,
    "name": "Wordle",
    "discount": 95,
@@ -243,8 +251,8 @@
    "currency": "RUB"
   },
   {
-   "id": 1867190,
-   "name": "Wordle 5",
+   "id": 1477020,
+   "name": "Wordle 4",
    "discount": 95,
    "oldPrice": 540.0,
    "newPrice": 27.0,
@@ -256,6 +264,14 @@
    "discount": 95,
    "oldPrice": 745.0,
    "newPrice": 37.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 1293250,
+   "name": "回到2001买房子",
+   "discount": 95,
+   "oldPrice": 855.0,
+   "newPrice": 42.0,
    "currency": "RUB"
   },
   {
@@ -323,16 +339,16 @@
    "currency": "RUB"
   },
   {
-   "id": 1262060,
-   "name": "Боевой Баран",
+   "id": 1176160,
+   "name": "Space Wars",
    "discount": 95,
    "oldPrice": 1100.0,
    "newPrice": 55.0,
    "currency": "RUB"
   },
   {
-   "id": 1176160,
-   "name": "Space Wars",
+   "id": 1262060,
+   "name": "Боевой Баран",
    "discount": 95,
    "oldPrice": 1100.0,
    "newPrice": 55.0,
@@ -379,16 +395,16 @@
    "currency": "RUB"
   },
   {
-   "id": 583760,
-   "name": "Slash It 2",
+   "id": 567280,
+   "name": "Cube Runner",
    "discount": 95,
    "oldPrice": 1300.0,
    "newPrice": 65.0,
    "currency": "RUB"
   },
   {
-   "id": 567280,
-   "name": "Cube Runner",
+   "id": 583760,
+   "name": "Slash It 2",
    "discount": 95,
    "oldPrice": 1300.0,
    "newPrice": 65.0,
@@ -451,8 +467,8 @@
    "currency": "RUB"
   },
   {
-   "id": 3009820,
-   "name": "3D PUZZLE - Hospital 4",
+   "id": 3525850,
+   "name": "How Much Items - Animals",
    "discount": 95,
    "oldPrice": 6500.0,
    "newPrice": 325.0,
@@ -483,38 +499,6 @@
    "currency": "RUB"
   },
   {
-   "id": 3269620,
-   "name": "Archaeology - Frozen Knights",
-   "discount": 95,
-   "oldPrice": 6500.0,
-   "newPrice": 325.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 3269630,
-   "name": "Archaeology - Frozen Village",
-   "discount": 95,
-   "oldPrice": 6500.0,
-   "newPrice": 325.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 3385430,
-   "name": "Archaeology - Sand Fantasy",
-   "discount": 95,
-   "oldPrice": 6500.0,
-   "newPrice": 325.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 3385440,
-   "name": "Archaeology - Sand Japanese",
-   "discount": 95,
-   "oldPrice": 6500.0,
-   "newPrice": 325.0,
-   "currency": "RUB"
-  },
-  {
    "id": 2973540,
    "name": "3D PUZZLE - Hospital 2",
    "discount": 95,
@@ -531,16 +515,16 @@
    "currency": "RUB"
   },
   {
-   "id": 3463190,
-   "name": "Archaeology - Frozen Pirates",
+   "id": 3269620,
+   "name": "Archaeology - Frozen Knights",
    "discount": 95,
    "oldPrice": 6500.0,
    "newPrice": 325.0,
    "currency": "RUB"
   },
   {
-   "id": 3463180,
-   "name": "Archaeology - Frozen Space",
+   "id": 3269630,
+   "name": "Archaeology - Frozen Village",
    "discount": 95,
    "oldPrice": 6500.0,
    "newPrice": 325.0,
@@ -587,14 +571,6 @@
    "currency": "RUB"
   },
   {
-   "id": 3525850,
-   "name": "How Much Items - Animals",
-   "discount": 95,
-   "oldPrice": 6500.0,
-   "newPrice": 325.0,
-   "currency": "RUB"
-  },
-  {
    "id": 3385420,
    "name": "How Much Items - Weapon",
    "discount": 95,
@@ -635,6 +611,22 @@
    "currency": "RUB"
   },
   {
+   "id": 2830670,
+   "name": "Save Giant Girl from monsters 2",
+   "discount": 95,
+   "oldPrice": 6500.0,
+   "newPrice": 325.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 2830680,
+   "name": "Save Giant Girl from monsters 3",
+   "discount": 95,
+   "oldPrice": 6500.0,
+   "newPrice": 325.0,
+   "currency": "RUB"
+  },
+  {
    "id": 3165290,
    "name": "3D PUZZLE - Pirate Tavern",
    "discount": 95,
@@ -643,8 +635,8 @@
    "currency": "RUB"
   },
   {
-   "id": 3602130,
-   "name": "ROOM FOOTBALL - Cursed West",
+   "id": 2703280,
+   "name": "Climb Challenge - Find Items Cyberpunk",
    "discount": 95,
    "oldPrice": 6500.0,
    "newPrice": 325.0,
@@ -667,14 +659,6 @@
    "currency": "RUB"
   },
   {
-   "id": 3517290,
-   "name": "Archaeology - Grass Farm",
-   "discount": 95,
-   "oldPrice": 6500.0,
-   "newPrice": 325.0,
-   "currency": "RUB"
-  },
-  {
    "id": 3165300,
    "name": "Tanks Logic Puzzle",
    "discount": 95,
@@ -683,8 +667,24 @@
    "currency": "RUB"
   },
   {
+   "id": 3079400,
+   "name": "3D PUZZLE - Abandoned Prison",
+   "discount": 95,
+   "oldPrice": 6500.0,
+   "newPrice": 325.0,
+   "currency": "RUB"
+  },
+  {
    "id": 3517270,
    "name": "ROOM FOOTBALL - Royale Lands",
+   "discount": 95,
+   "oldPrice": 6500.0,
+   "newPrice": 325.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 3602130,
+   "name": "ROOM FOOTBALL - Cursed West",
    "discount": 95,
    "oldPrice": 6500.0,
    "newPrice": 325.0,
@@ -731,16 +731,16 @@
    "currency": "RUB"
   },
   {
-   "id": 3079400,
-   "name": "3D PUZZLE - Abandoned Prison",
+   "id": 3385430,
+   "name": "Archaeology - Sand Fantasy",
    "discount": 95,
    "oldPrice": 6500.0,
    "newPrice": 325.0,
    "currency": "RUB"
   },
   {
-   "id": 2610200,
-   "name": "Hidden City Top-Down 3D",
+   "id": 3385440,
+   "name": "Archaeology - Sand Japanese",
    "discount": 95,
    "oldPrice": 6500.0,
    "newPrice": 325.0,
@@ -765,14 +765,6 @@
   {
    "id": 3120290,
    "name": "3D PUZZLE - Courtyard",
-   "discount": 95,
-   "oldPrice": 6500.0,
-   "newPrice": 325.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 2278120,
-   "name": "Break Everything - Park",
    "discount": 95,
    "oldPrice": 6500.0,
    "newPrice": 325.0,
@@ -819,22 +811,6 @@
    "currency": "RUB"
   },
   {
-   "id": 2830670,
-   "name": "Save Giant Girl from monsters 2",
-   "discount": 95,
-   "oldPrice": 6500.0,
-   "newPrice": 325.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 2830680,
-   "name": "Save Giant Girl from monsters 3",
-   "discount": 95,
-   "oldPrice": 6500.0,
-   "newPrice": 325.0,
-   "currency": "RUB"
-  },
-  {
    "id": 2610230,
    "name": "Hidden Western Frontier Top-Down 3D",
    "discount": 95,
@@ -843,16 +819,8 @@
    "currency": "RUB"
   },
   {
-   "id": 3214800,
-   "name": "3D PUZZLE - Gas Station",
-   "discount": 95,
-   "oldPrice": 6500.0,
-   "newPrice": 325.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 3230890,
-   "name": "Hidden Space Station Top-Down 3D",
+   "id": 2278120,
+   "name": "Break Everything - Park",
    "discount": 95,
    "oldPrice": 6500.0,
    "newPrice": 325.0,
@@ -867,8 +835,8 @@
    "currency": "RUB"
   },
   {
-   "id": 3710480,
-   "name": "ROOM FOOTBALL - Sand Storm",
+   "id": 3214800,
+   "name": "3D PUZZLE - Gas Station",
    "discount": 95,
    "oldPrice": 6500.0,
    "newPrice": 325.0,
@@ -877,6 +845,14 @@
   {
    "id": 4335890,
    "name": "Can deliver?  Survival Kit",
+   "discount": 95,
+   "oldPrice": 6500.0,
+   "newPrice": 325.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 3230890,
+   "name": "Hidden Space Station Top-Down 3D",
    "discount": 95,
    "oldPrice": 6500.0,
    "newPrice": 325.0,
@@ -899,8 +875,40 @@
    "currency": "RUB"
   },
   {
+   "id": 3710480,
+   "name": "ROOM FOOTBALL - Sand Storm",
+   "discount": 95,
+   "oldPrice": 6500.0,
+   "newPrice": 325.0,
+   "currency": "RUB"
+  },
+  {
    "id": 4256820,
    "name": "GIFT UP - FARM",
+   "discount": 95,
+   "oldPrice": 6500.0,
+   "newPrice": 325.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 3463190,
+   "name": "Archaeology - Frozen Pirates",
+   "discount": 95,
+   "oldPrice": 6500.0,
+   "newPrice": 325.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 3463180,
+   "name": "Archaeology - Frozen Space",
+   "discount": 95,
+   "oldPrice": 6500.0,
+   "newPrice": 325.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 2610200,
+   "name": "Hidden City Top-Down 3D",
    "discount": 95,
    "oldPrice": 6500.0,
    "newPrice": 325.0,
@@ -923,6 +931,14 @@
    "currency": "RUB"
   },
   {
+   "id": 2481850,
+   "name": "Hidden Village Top-Down 3D",
+   "discount": 95,
+   "oldPrice": 6500.0,
+   "newPrice": 325.0,
+   "currency": "RUB"
+  },
+  {
    "id": 3120310,
    "name": "3D PUZZLE - Winter Outpost",
    "discount": 95,
@@ -931,8 +947,8 @@
    "currency": "RUB"
   },
   {
-   "id": 2481850,
-   "name": "Hidden Village Top-Down 3D",
+   "id": 3009820,
+   "name": "3D PUZZLE - Hospital 4",
    "discount": 95,
    "oldPrice": 6500.0,
    "newPrice": 325.0,
@@ -955,8 +971,72 @@
    "currency": "RUB"
   },
   {
+   "id": 2623560,
+   "name": "Hidden Breaking Bed Top-Down 3D",
+   "discount": 95,
+   "oldPrice": 6500.0,
+   "newPrice": 325.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 2703220,
+   "name": "3D PUZZLE - World War II",
+   "discount": 95,
+   "oldPrice": 6500.0,
+   "newPrice": 325.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 2973580,
+   "name": "Hidden FPS Shooting Top-Down 3D",
+   "discount": 95,
+   "oldPrice": 6500.0,
+   "newPrice": 325.0,
+   "currency": "RUB"
+  },
+  {
    "id": 2506870,
    "name": "Hidden SciFi City Top-Down 3D",
+   "discount": 95,
+   "oldPrice": 6500.0,
+   "newPrice": 325.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 3517290,
+   "name": "Archaeology - Grass Farm",
+   "discount": 95,
+   "oldPrice": 6500.0,
+   "newPrice": 325.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 3517310,
+   "name": "Archaeology - Grass Kingdom",
+   "discount": 95,
+   "oldPrice": 6500.0,
+   "newPrice": 325.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 3660800,
+   "name": "3D PUZZLE - Race Track",
+   "discount": 95,
+   "oldPrice": 6500.0,
+   "newPrice": 325.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 3746490,
+   "name": "3D PUZZLE - Steampunk City",
+   "discount": 95,
+   "oldPrice": 6500.0,
+   "newPrice": 325.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 3746510,
+   "name": "3D PUZZLE - Mountain Life",
    "discount": 95,
    "oldPrice": 6500.0,
    "newPrice": 325.0,
@@ -979,83 +1059,11 @@
    "currency": "RUB"
   },
   {
-   "id": 2703220,
-   "name": "3D PUZZLE - World War II",
-   "discount": 95,
-   "oldPrice": 6500.0,
-   "newPrice": 325.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 2703280,
-   "name": "Climb Challenge - Find Items Cyberpunk",
-   "discount": 95,
-   "oldPrice": 6500.0,
-   "newPrice": 325.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 3746510,
-   "name": "3D PUZZLE - Mountain Life",
-   "discount": 95,
-   "oldPrice": 6500.0,
-   "newPrice": 325.0,
-   "currency": "RUB"
-  },
-  {
    "id": 3165280,
    "name": "3D PUZZLE - Apocalyptic Wasteland",
    "discount": 95,
    "oldPrice": 6500.0,
    "newPrice": 325.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 3660800,
-   "name": "3D PUZZLE - Race Track",
-   "discount": 95,
-   "oldPrice": 6500.0,
-   "newPrice": 325.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 2623560,
-   "name": "Hidden Breaking Bed Top-Down 3D",
-   "discount": 95,
-   "oldPrice": 6500.0,
-   "newPrice": 325.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 2973580,
-   "name": "Hidden FPS Shooting Top-Down 3D",
-   "discount": 95,
-   "oldPrice": 6500.0,
-   "newPrice": 325.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 3746490,
-   "name": "3D PUZZLE - Steampunk City",
-   "discount": 95,
-   "oldPrice": 6500.0,
-   "newPrice": 325.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 3517310,
-   "name": "Archaeology - Grass Kingdom",
-   "discount": 95,
-   "oldPrice": 6500.0,
-   "newPrice": 325.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 989770,
-   "name": "Biker Garage: Mechanic Simulator",
-   "discount": 94,
-   "oldPrice": 465.0,
-   "newPrice": 27.0,
    "currency": "RUB"
   },
   {
@@ -1267,14 +1275,6 @@
    "currency": "RUB"
   },
   {
-   "id": 2701050,
-   "name": "Risk of Pain",
-   "discount": 92,
-   "oldPrice": 460.0,
-   "newPrice": 36.0,
-   "currency": "RUB"
-  },
-  {
    "id": 264300,
    "name": "Guns'N'Zombies + N'Aliens DLC",
    "discount": 92,
@@ -1331,14 +1331,6 @@
    "currency": "RUB"
   },
   {
-   "id": 2331970,
-   "name": "FAP & CUM: Simulator 🔞💦",
-   "discount": 91,
-   "oldPrice": 385.0,
-   "newPrice": 34.0,
-   "currency": "RUB"
-  },
-  {
    "id": 461340,
    "name": "A Timely Intervention",
    "discount": 91,
@@ -1347,8 +1339,8 @@
    "currency": "RUB"
   },
   {
-   "id": 277470,
-   "name": "The Book of Legends",
+   "id": 2331970,
+   "name": "FAP & CUM: Simulator 🔞💦",
    "discount": 91,
    "oldPrice": 385.0,
    "newPrice": 34.0,
@@ -1357,14 +1349,6 @@
   {
    "id": 461350,
    "name": "The King's Heroes",
-   "discount": 91,
-   "oldPrice": 385.0,
-   "newPrice": 34.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 2229680,
-   "name": "Fap & Cum 💦",
    "discount": 91,
    "oldPrice": 385.0,
    "newPrice": 34.0,
@@ -1395,6 +1379,22 @@
    "currency": "RUB"
   },
   {
+   "id": 2229680,
+   "name": "Fap & Cum 💦",
+   "discount": 91,
+   "oldPrice": 385.0,
+   "newPrice": 34.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 277470,
+   "name": "The Book of Legends",
+   "discount": 91,
+   "oldPrice": 385.0,
+   "newPrice": 34.0,
+   "currency": "RUB"
+  },
+  {
    "id": 370700,
    "name": "Black Home",
    "discount": 91,
@@ -1419,6 +1419,14 @@
    "currency": "RUB"
   },
   {
+   "id": 603800,
+   "name": "ReThink",
+   "discount": 91,
+   "oldPrice": 385.0,
+   "newPrice": 34.0,
+   "currency": "RUB"
+  },
+  {
    "id": 370670,
    "name": "The Tale of a Common Man",
    "discount": 91,
@@ -1435,14 +1443,6 @@
    "currency": "RUB"
   },
   {
-   "id": 603800,
-   "name": "ReThink",
-   "discount": 91,
-   "oldPrice": 385.0,
-   "newPrice": 34.0,
-   "currency": "RUB"
-  },
-  {
    "id": 820600,
    "name": "ReThink | Evolved 2",
    "discount": 91,
@@ -1451,8 +1451,8 @@
    "currency": "RUB"
   },
   {
-   "id": 1065460,
-   "name": "ReThink | Evolved 3",
+   "id": 644870,
+   "name": "Fortress of Hell",
    "discount": 91,
    "oldPrice": 385.0,
    "newPrice": 34.0,
@@ -1461,6 +1461,22 @@
   {
    "id": 1136040,
    "name": "ReThink 3",
+   "discount": 91,
+   "oldPrice": 385.0,
+   "newPrice": 34.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 1551340,
+   "name": "Unlikely Heroes",
+   "discount": 91,
+   "oldPrice": 385.0,
+   "newPrice": 34.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 1694830,
+   "name": "The Witch Doctor",
    "discount": 91,
    "oldPrice": 385.0,
    "newPrice": 34.0,
@@ -1523,14 +1539,6 @@
    "currency": "RUB"
   },
   {
-   "id": 2089060,
-   "name": "Furry Boss 💼",
-   "discount": 90,
-   "oldPrice": 210.0,
-   "newPrice": 21.0,
-   "currency": "RUB"
-  },
-  {
    "id": 1990740,
    "name": "Barro GT",
    "discount": 90,
@@ -1539,8 +1547,8 @@
    "currency": "RUB"
   },
   {
-   "id": 1719460,
-   "name": "My Furry Dictator 🐾",
+   "id": 2089060,
+   "name": "Furry Boss 💼",
    "discount": 90,
    "oldPrice": 210.0,
    "newPrice": 21.0,
@@ -1555,6 +1563,14 @@
    "currency": "RUB"
   },
   {
+   "id": 1719460,
+   "name": "My Furry Dictator 🐾",
+   "discount": 90,
+   "oldPrice": 210.0,
+   "newPrice": 21.0,
+   "currency": "RUB"
+  },
+  {
    "id": 1977050,
    "name": "My Furry Maid 🐾",
    "discount": 90,
@@ -1563,8 +1579,24 @@
    "currency": "RUB"
   },
   {
+   "id": 2143980,
+   "name": "Wife of My Boss",
+   "discount": 90,
+   "oldPrice": 210.0,
+   "newPrice": 21.0,
+   "currency": "RUB"
+  },
+  {
    "id": 1307090,
    "name": "Barro Racing",
+   "discount": 90,
+   "oldPrice": 210.0,
+   "newPrice": 21.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 1184810,
+   "name": "Mainframe Defenders",
    "discount": 90,
    "oldPrice": 210.0,
    "newPrice": 21.0,
@@ -1587,32 +1619,8 @@
    "currency": "RUB"
   },
   {
-   "id": 2143980,
-   "name": "Wife of My Boss",
-   "discount": 90,
-   "oldPrice": 210.0,
-   "newPrice": 21.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 1184810,
-   "name": "Mainframe Defenders",
-   "discount": 90,
-   "oldPrice": 210.0,
-   "newPrice": 21.0,
-   "currency": "RUB"
-  },
-  {
    "id": 1779990,
    "name": "My Furry Detective 🐾",
-   "discount": 90,
-   "oldPrice": 210.0,
-   "newPrice": 21.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 412880,
-   "name": "Drift Streets Japan",
    "discount": 90,
    "oldPrice": 210.0,
    "newPrice": 21.0,
@@ -1627,8 +1635,24 @@
    "currency": "RUB"
   },
   {
+   "id": 412880,
+   "name": "Drift Streets Japan",
+   "discount": 90,
+   "oldPrice": 210.0,
+   "newPrice": 21.0,
+   "currency": "RUB"
+  },
+  {
    "id": 467950,
    "name": "Survive in Space",
+   "discount": 90,
+   "oldPrice": 210.0,
+   "newPrice": 21.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 4234170,
+   "name": "CPU Invaders - 3i Atlas",
    "discount": 90,
    "oldPrice": 210.0,
    "newPrice": 21.0,
@@ -1651,14 +1675,6 @@
    "currency": "RUB"
   },
   {
-   "id": 1705520,
-   "name": "My Furry Neighbour 🐾",
-   "discount": 90,
-   "oldPrice": 210.0,
-   "newPrice": 21.0,
-   "currency": "RUB"
-  },
-  {
    "id": 625940,
    "name": "Tomato Jones 2",
    "discount": 90,
@@ -1675,8 +1691,8 @@
    "currency": "RUB"
   },
   {
-   "id": 2354520,
-   "name": "Roommate Corruption 😈",
+   "id": 1705520,
+   "name": "My Furry Neighbour 🐾",
    "discount": 90,
    "oldPrice": 210.0,
    "newPrice": 21.0,
@@ -1707,14 +1723,6 @@
    "currency": "RUB"
   },
   {
-   "id": 4234170,
-   "name": "CPU Invaders - 3i Atlas",
-   "discount": 90,
-   "oldPrice": 210.0,
-   "newPrice": 21.0,
-   "currency": "RUB"
-  },
-  {
    "id": 1861490,
    "name": "My Furry Teacher 🐾",
    "discount": 90,
@@ -1725,6 +1733,14 @@
   {
    "id": 586970,
    "name": "Hungry Flame",
+   "discount": 90,
+   "oldPrice": 210.0,
+   "newPrice": 21.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 2354520,
+   "name": "Roommate Corruption 😈",
    "discount": 90,
    "oldPrice": 210.0,
    "newPrice": 21.0,
@@ -1747,8 +1763,8 @@
    "currency": "RUB"
   },
   {
-   "id": 1682620,
-   "name": "Ascent",
+   "id": 4548350,
+   "name": "Barro 2026",
    "discount": 90,
    "oldPrice": 210.0,
    "newPrice": 21.0,
@@ -1765,6 +1781,14 @@
   {
    "id": 1490130,
    "name": "CrashMetal - Cyberpunk",
+   "discount": 90,
+   "oldPrice": 210.0,
+   "newPrice": 21.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 2950000,
+   "name": "Ninja Stealth 5",
    "discount": 90,
    "oldPrice": 210.0,
    "newPrice": 21.0,
@@ -1795,16 +1819,8 @@
    "currency": "RUB"
   },
   {
-   "id": 2950000,
-   "name": "Ninja Stealth 5",
-   "discount": 90,
-   "oldPrice": 210.0,
-   "newPrice": 21.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 1620890,
-   "name": "Hentai Boy",
+   "id": 1682620,
+   "name": "Ascent",
    "discount": 90,
    "oldPrice": 210.0,
    "newPrice": 21.0,
@@ -1819,6 +1835,14 @@
    "currency": "RUB"
   },
   {
+   "id": 1176190,
+   "name": "Space Candy",
+   "discount": 90,
+   "oldPrice": 210.0,
+   "newPrice": 21.0,
+   "currency": "RUB"
+  },
+  {
    "id": 463830,
    "name": "Izeriya",
    "discount": 90,
@@ -1827,8 +1851,8 @@
    "currency": "RUB"
   },
   {
-   "id": 1176190,
-   "name": "Space Candy",
+   "id": 1620890,
+   "name": "Hentai Boy",
    "discount": 90,
    "oldPrice": 210.0,
    "newPrice": 21.0,
@@ -1851,14 +1875,6 @@
    "currency": "RUB"
   },
   {
-   "id": 1686340,
-   "name": "AirFighter",
-   "discount": 90,
-   "oldPrice": 210.0,
-   "newPrice": 21.0,
-   "currency": "RUB"
-  },
-  {
    "id": 496640,
    "name": "Strange Night",
    "discount": 90,
@@ -1875,6 +1891,14 @@
    "currency": "RUB"
   },
   {
+   "id": 603090,
+   "name": "Dream Stone",
+   "discount": 90,
+   "oldPrice": 210.0,
+   "newPrice": 21.0,
+   "currency": "RUB"
+  },
+  {
    "id": 293180,
    "name": "Overcast - Walden and the Werewolf",
    "discount": 90,
@@ -1883,8 +1907,8 @@
    "currency": "RUB"
   },
   {
-   "id": 603090,
-   "name": "Dream Stone",
+   "id": 1686340,
+   "name": "AirFighter",
    "discount": 90,
    "oldPrice": 210.0,
    "newPrice": 21.0,
@@ -1899,16 +1923,16 @@
    "currency": "RUB"
   },
   {
-   "id": 654250,
-   "name": "Catacombs 1: Demon War",
+   "id": 303390,
+   "name": "Dead Bits",
    "discount": 90,
    "oldPrice": 210.0,
    "newPrice": 21.0,
    "currency": "RUB"
   },
   {
-   "id": 303390,
-   "name": "Dead Bits",
+   "id": 654250,
+   "name": "Catacombs 1: Demon War",
    "discount": 90,
    "oldPrice": 210.0,
    "newPrice": 21.0,
@@ -1931,16 +1955,16 @@
    "currency": "RUB"
   },
   {
-   "id": 898450,
-   "name": "UBERMOSH:SANTICIDE",
+   "id": 640380,
+   "name": "UBERMOSH Vol.5",
    "discount": 90,
    "oldPrice": 210.0,
    "newPrice": 21.0,
    "currency": "RUB"
   },
   {
-   "id": 515570,
-   "name": "UBERMOSH Vol.3",
+   "id": 1029980,
+   "name": "UBERMOSH Vol.7",
    "discount": 90,
    "oldPrice": 210.0,
    "newPrice": 21.0,
@@ -1955,8 +1979,8 @@
    "currency": "RUB"
   },
   {
-   "id": 640380,
-   "name": "UBERMOSH Vol.5",
+   "id": 515570,
+   "name": "UBERMOSH Vol.3",
    "discount": 90,
    "oldPrice": 210.0,
    "newPrice": 21.0,
@@ -1971,8 +1995,8 @@
    "currency": "RUB"
   },
   {
-   "id": 1029980,
-   "name": "UBERMOSH Vol.7",
+   "id": 898450,
+   "name": "UBERMOSH:SANTICIDE",
    "discount": 90,
    "oldPrice": 210.0,
    "newPrice": 21.0,
@@ -1995,16 +2019,16 @@
    "currency": "RUB"
   },
   {
-   "id": 622370,
-   "name": "Freaky Awesome",
+   "id": 327370,
+   "name": "Brink of Consciousness: The Lonely Hearts Murders",
    "discount": 90,
    "oldPrice": 249.0,
    "newPrice": 24.0,
    "currency": "RUB"
   },
   {
-   "id": 327370,
-   "name": "Brink of Consciousness: The Lonely Hearts Murders",
+   "id": 622370,
+   "name": "Freaky Awesome",
    "discount": 90,
    "oldPrice": 249.0,
    "newPrice": 24.0,
@@ -2051,6 +2075,14 @@
    "currency": "RUB"
   },
   {
+   "id": 492710,
+   "name": "VR Ping Pong",
+   "discount": 90,
+   "oldPrice": 249.0,
+   "newPrice": 24.0,
+   "currency": "RUB"
+  },
+  {
    "id": 356210,
    "name": "Tony Tough and the Night of Roasted Moths",
    "discount": 90,
@@ -2059,8 +2091,8 @@
    "currency": "RUB"
   },
   {
-   "id": 99120,
-   "name": "Yar's Revenge",
+   "id": 314830,
+   "name": "Blackguards 2",
    "discount": 90,
    "oldPrice": 249.0,
    "newPrice": 24.0,
@@ -2069,6 +2101,14 @@
   {
    "id": 302370,
    "name": "Tex Murphy: Overseer",
+   "discount": 90,
+   "oldPrice": 249.0,
+   "newPrice": 24.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 99120,
+   "name": "Yar's Revenge",
    "discount": 90,
    "oldPrice": 249.0,
    "newPrice": 24.0,
@@ -2107,16 +2147,16 @@
    "currency": "RUB"
   },
   {
-   "id": 256330,
-   "name": "WRC 4 FIA World Rally Championship",
+   "id": 1689190,
+   "name": "RAYZE",
    "discount": 90,
    "oldPrice": 259.0,
    "newPrice": 25.0,
    "currency": "RUB"
   },
   {
-   "id": 1689190,
-   "name": "RAYZE",
+   "id": 256330,
+   "name": "WRC 4 FIA World Rally Championship",
    "discount": 90,
    "oldPrice": 259.0,
    "newPrice": 25.0,
@@ -2139,6 +2179,14 @@
    "currency": "RUB"
   },
   {
+   "id": 599460,
+   "name": "Weapon Shop Fantasy",
+   "discount": 90,
+   "oldPrice": 259.0,
+   "newPrice": 25.0,
+   "currency": "RUB"
+  },
+  {
    "id": 1215320,
    "name": "Piczle Cross Adventure",
    "discount": 90,
@@ -2149,14 +2197,6 @@
   {
    "id": 833270,
    "name": "Citrouille: Sweet Witches",
-   "discount": 90,
-   "oldPrice": 259.0,
-   "newPrice": 25.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 599460,
-   "name": "Weapon Shop Fantasy",
    "discount": 90,
    "oldPrice": 259.0,
    "newPrice": 25.0,
@@ -2235,6 +2275,14 @@
    "currency": "RUB"
   },
   {
+   "id": 414370,
+   "name": "Raining Blobs",
+   "discount": 90,
+   "oldPrice": 259.0,
+   "newPrice": 25.0,
+   "currency": "RUB"
+  },
+  {
    "id": 1202690,
    "name": "Sex with the Devil",
    "discount": 90,
@@ -2267,14 +2315,6 @@
    "currency": "RUB"
   },
   {
-   "id": 2576040,
-   "name": "Goblin Gangbang 🧟🍆👩",
-   "discount": 90,
-   "oldPrice": 290.0,
-   "newPrice": 29.0,
-   "currency": "RUB"
-  },
-  {
    "id": 1016770,
    "name": "Interrogation: You will be deceived",
    "discount": 90,
@@ -2283,8 +2323,8 @@
    "currency": "RUB"
   },
   {
-   "id": 2343460,
-   "name": "Sassy Cybergirl",
+   "id": 2576040,
+   "name": "Goblin Gangbang 🧟🍆👩",
    "discount": 90,
    "oldPrice": 290.0,
    "newPrice": 29.0,
@@ -2299,8 +2339,8 @@
    "currency": "RUB"
   },
   {
-   "id": 2535420,
-   "name": "Секс с Огром 😈🍆👩",
+   "id": 2343460,
+   "name": "Sassy Cybergirl",
    "discount": 90,
    "oldPrice": 290.0,
    "newPrice": 29.0,
@@ -2315,6 +2355,14 @@
    "currency": "RUB"
   },
   {
+   "id": 2804310,
+   "name": "California Swingers Club - Season 1: Sea Swap",
+   "discount": 90,
+   "oldPrice": 299.0,
+   "newPrice": 29.0,
+   "currency": "RUB"
+  },
+  {
    "id": 1765180,
    "name": "Сюнга - Японское \"искусство\"",
    "discount": 90,
@@ -2323,8 +2371,8 @@
    "currency": "RUB"
   },
   {
-   "id": 1355780,
-   "name": "Crushed",
+   "id": 2837350,
+   "name": "Block Tower TD 2",
    "discount": 90,
    "oldPrice": 299.0,
    "newPrice": 29.0,
@@ -2339,32 +2387,8 @@
    "currency": "RUB"
   },
   {
-   "id": 2804310,
-   "name": "California Swingers Club - Season 1: Sea Swap",
-   "discount": 90,
-   "oldPrice": 299.0,
-   "newPrice": 29.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 1822040,
-   "name": "Fuzoku Frame [18+]",
-   "discount": 90,
-   "oldPrice": 290.0,
-   "newPrice": 29.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 1717130,
-   "name": "My first Furry",
-   "discount": 90,
-   "oldPrice": 290.0,
-   "newPrice": 29.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 1611540,
-   "name": "Magic Frame",
+   "id": 2535420,
+   "name": "Секс с Огром 😈🍆👩",
    "discount": 90,
    "oldPrice": 290.0,
    "newPrice": 29.0,
@@ -2379,8 +2403,24 @@
    "currency": "RUB"
   },
   {
-   "id": 1685610,
-   "name": "Jigsaw Frame: Relax",
+   "id": 1355780,
+   "name": "Crushed",
+   "discount": 90,
+   "oldPrice": 299.0,
+   "newPrice": 29.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 1717130,
+   "name": "My first Furry",
+   "discount": 90,
+   "oldPrice": 290.0,
+   "newPrice": 29.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 2961650,
+   "name": "Gangbanged by Orcs and Goblins!",
    "discount": 90,
    "oldPrice": 290.0,
    "newPrice": 29.0,
@@ -2395,8 +2435,32 @@
    "currency": "RUB"
   },
   {
-   "id": 2961650,
-   "name": "Gangbanged by Orcs and Goblins!",
+   "id": 1984110,
+   "name": "Goetia 2",
+   "discount": 90,
+   "oldPrice": 299.0,
+   "newPrice": 29.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 1822040,
+   "name": "Fuzoku Frame [18+]",
+   "discount": 90,
+   "oldPrice": 290.0,
+   "newPrice": 29.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 1611540,
+   "name": "Magic Frame",
+   "discount": 90,
+   "oldPrice": 290.0,
+   "newPrice": 29.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 1685610,
+   "name": "Jigsaw Frame: Relax",
    "discount": 90,
    "oldPrice": 290.0,
    "newPrice": 29.0,
@@ -2443,6 +2507,14 @@
    "currency": "RUB"
   },
   {
+   "id": 2922020,
+   "name": "Sex Ghoul Fling🧟❤️",
+   "discount": 90,
+   "oldPrice": 335.0,
+   "newPrice": 33.0,
+   "currency": "RUB"
+  },
+  {
    "id": 2804300,
    "name": "Секс с Вампиром 🧛‍♂️❤️",
    "discount": 90,
@@ -2459,16 +2531,16 @@
    "currency": "RUB"
   },
   {
-   "id": 2961680,
-   "name": "LustRunner 3069: Tokyo Crisis",
+   "id": 200020,
+   "name": "Global Ops: Commando Libya",
    "discount": 90,
    "oldPrice": 335.0,
    "newPrice": 33.0,
    "currency": "RUB"
   },
   {
-   "id": 200020,
-   "name": "Global Ops: Commando Libya",
+   "id": 2961680,
+   "name": "LustRunner 3069: Tokyo Crisis",
    "discount": 90,
    "oldPrice": 335.0,
    "newPrice": 33.0,
@@ -2555,16 +2627,16 @@
    "currency": "RUB"
   },
   {
-   "id": 249650,
-   "name": "Blackguards",
+   "id": 382140,
+   "name": "SKYHILL",
    "discount": 90,
    "oldPrice": 359.0,
    "newPrice": 35.0,
    "currency": "RUB"
   },
   {
-   "id": 382140,
-   "name": "SKYHILL",
+   "id": 249650,
+   "name": "Blackguards",
    "discount": 90,
    "oldPrice": 359.0,
    "newPrice": 35.0,
@@ -2611,10 +2683,26 @@
    "currency": "RUB"
   },
   {
+   "id": 830590,
+   "name": "Holy Potatoes! A Spy Story?!",
+   "discount": 90,
+   "oldPrice": 359.0,
+   "newPrice": 35.0,
+   "currency": "RUB"
+  },
+  {
    "id": 505730,
    "name": "Holy Potatoes! We’re in Space?!",
    "discount": 90,
    "oldPrice": 359.0,
+   "newPrice": 35.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 3523520,
+   "name": "Man of Nollyn",
+   "discount": 90,
+   "oldPrice": 350.0,
    "newPrice": 35.0,
    "currency": "RUB"
   },
@@ -2627,16 +2715,16 @@
    "currency": "RUB"
   },
   {
-   "id": 322190,
-   "name": "SteamWorld Heist",
+   "id": 602320,
+   "name": "Train Valley 2",
    "discount": 90,
    "oldPrice": 360.0,
    "newPrice": 36.0,
    "currency": "RUB"
   },
   {
-   "id": 602320,
-   "name": "Train Valley 2",
+   "id": 322190,
+   "name": "SteamWorld Heist",
    "discount": 90,
    "oldPrice": 360.0,
    "newPrice": 36.0,
@@ -2659,18 +2747,18 @@
    "currency": "RUB"
   },
   {
-   "id": 38600,
-   "name": "Faerie Solitaire",
-   "discount": 90,
-   "oldPrice": 360.0,
-   "newPrice": 36.0,
-   "currency": "RUB"
-  },
-  {
    "id": 418670,
    "name": "Pankapu",
    "discount": 90,
    "oldPrice": 369.0,
+   "newPrice": 36.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 606950,
+   "name": "Army General",
+   "discount": 90,
+   "oldPrice": 360.0,
    "newPrice": 36.0,
    "currency": "RUB"
   },
@@ -2701,6 +2789,14 @@
   {
    "id": 583930,
    "name": "Faerie Solitaire Remastered",
+   "discount": 90,
+   "oldPrice": 360.0,
+   "newPrice": 36.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 38600,
+   "name": "Faerie Solitaire",
    "discount": 90,
    "oldPrice": 360.0,
    "newPrice": 36.0,
@@ -2771,16 +2867,16 @@
    "currency": "RUB"
   },
   {
-   "id": 2633890,
-   "name": "Orgasm Simulator 3 💦",
+   "id": 1772910,
+   "name": "Dead District: Survival",
    "discount": 90,
    "oldPrice": 385.0,
    "newPrice": 38.0,
    "currency": "RUB"
   },
   {
-   "id": 1772910,
-   "name": "Dead District: Survival",
+   "id": 2633890,
+   "name": "Orgasm Simulator 3 💦",
    "discount": 90,
    "oldPrice": 385.0,
    "newPrice": 38.0,
@@ -2795,16 +2891,16 @@
    "currency": "RUB"
   },
   {
-   "id": 336420,
-   "name": "Bloodsports.TV",
+   "id": 1469690,
+   "name": "Drift King",
    "discount": 90,
    "oldPrice": 385.0,
    "newPrice": 38.0,
    "currency": "RUB"
   },
   {
-   "id": 1469690,
-   "name": "Drift King",
+   "id": 336420,
+   "name": "Bloodsports.TV",
    "discount": 90,
    "oldPrice": 385.0,
    "newPrice": 38.0,
@@ -2827,6 +2923,14 @@
    "currency": "RUB"
   },
   {
+   "id": 1284080,
+   "name": "Legion Gold",
+   "discount": 90,
+   "oldPrice": 385.0,
+   "newPrice": 38.0,
+   "currency": "RUB"
+  },
+  {
    "id": 2300300,
    "name": "Growth",
    "discount": 90,
@@ -2843,22 +2947,6 @@
    "currency": "RUB"
   },
   {
-   "id": 738860,
-   "name": "Jetstream",
-   "discount": 90,
-   "oldPrice": 385.0,
-   "newPrice": 38.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 1284080,
-   "name": "Legion Gold",
-   "discount": 90,
-   "oldPrice": 385.0,
-   "newPrice": 38.0,
-   "currency": "RUB"
-  },
-  {
    "id": 2407310,
    "name": "The Last Orgasm",
    "discount": 90,
@@ -2867,8 +2955,24 @@
    "currency": "RUB"
   },
   {
-   "id": 3179840,
-   "name": "Gun Store Simulator",
+   "id": 3242170,
+   "name": "Моя жена мне изменяет!",
+   "discount": 90,
+   "oldPrice": 385.0,
+   "newPrice": 38.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 2757250,
+   "name": "CUCKOLD'S GYM",
+   "discount": 90,
+   "oldPrice": 385.0,
+   "newPrice": 38.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 738860,
+   "name": "Jetstream",
    "discount": 90,
    "oldPrice": 385.0,
    "newPrice": 38.0,
@@ -2891,6 +2995,14 @@
    "currency": "RUB"
   },
   {
+   "id": 3179840,
+   "name": "Gun Store Simulator",
+   "discount": 90,
+   "oldPrice": 385.0,
+   "newPrice": 38.0,
+   "currency": "RUB"
+  },
+  {
    "id": 105000,
    "name": "A New Beginning - Final Cut",
    "discount": 90,
@@ -2907,32 +3019,8 @@
    "currency": "RUB"
   },
   {
-   "id": 3242170,
-   "name": "Моя жена мне изменяет!",
-   "discount": 90,
-   "oldPrice": 385.0,
-   "newPrice": 38.0,
-   "currency": "RUB"
-  },
-  {
    "id": 218090,
    "name": "Unity of Command: Stalingrad Campaign",
-   "discount": 90,
-   "oldPrice": 385.0,
-   "newPrice": 38.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 2757250,
-   "name": "CUCKOLD'S GYM",
-   "discount": 90,
-   "oldPrice": 385.0,
-   "newPrice": 38.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 2633490,
-   "name": "Shadow Vault",
    "discount": 90,
    "oldPrice": 385.0,
    "newPrice": 38.0,
@@ -2957,6 +3045,14 @@
   {
    "id": 2052780,
    "name": "Painter Simulator - играй, рисуй и создавай свой мир",
+   "discount": 90,
+   "oldPrice": 385.0,
+   "newPrice": 38.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 2633490,
+   "name": "Shadow Vault",
    "discount": 90,
    "oldPrice": 385.0,
    "newPrice": 38.0,
@@ -3043,14 +3139,6 @@
    "currency": "RUB"
   },
   {
-   "id": 400450,
-   "name": "NeuroVoider",
-   "discount": 90,
-   "oldPrice": 399.0,
-   "newPrice": 39.0,
-   "currency": "RUB"
-  },
-  {
    "id": 297920,
    "name": "Space Colony: Steam Edition",
    "discount": 90,
@@ -3075,8 +3163,8 @@
    "currency": "RUB"
   },
   {
-   "id": 2448420,
-   "name": "Deadfall",
+   "id": 400450,
+   "name": "NeuroVoider",
    "discount": 90,
    "oldPrice": 399.0,
    "newPrice": 39.0,
@@ -3085,6 +3173,14 @@
   {
    "id": 301560,
    "name": "White Night",
+   "discount": 90,
+   "oldPrice": 399.0,
+   "newPrice": 39.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 2448420,
+   "name": "Deadfall",
    "discount": 90,
    "oldPrice": 399.0,
    "newPrice": 39.0,
@@ -3155,6 +3251,14 @@
    "currency": "RUB"
   },
   {
+   "id": 973070,
+   "name": "Bound By Blades",
+   "discount": 90,
+   "oldPrice": 420.0,
+   "newPrice": 42.0,
+   "currency": "RUB"
+  },
+  {
    "id": 1231950,
    "name": "The Innsmouth Case",
    "discount": 90,
@@ -3171,14 +3275,6 @@
    "currency": "RUB"
   },
   {
-   "id": 1388770,
-   "name": "Cruelty Squad",
-   "discount": 90,
-   "oldPrice": 435.0,
-   "newPrice": 43.0,
-   "currency": "RUB"
-  },
-  {
    "id": 1213700,
    "name": "Spirit of the North",
    "discount": 90,
@@ -3189,6 +3285,14 @@
   {
    "id": 471550,
    "name": "Nine Parchments",
+   "discount": 90,
+   "oldPrice": 435.0,
+   "newPrice": 43.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 1388770,
+   "name": "Cruelty Squad",
    "discount": 90,
    "oldPrice": 435.0,
    "newPrice": 43.0,
@@ -3219,16 +3323,16 @@
    "currency": "RUB"
   },
   {
-   "id": 762650,
-   "name": "Depraved",
+   "id": 269850,
+   "name": "Get Packed: Fully Loaded",
    "discount": 90,
    "oldPrice": 435.0,
    "newPrice": 43.0,
    "currency": "RUB"
   },
   {
-   "id": 269850,
-   "name": "Get Packed: Fully Loaded",
+   "id": 762650,
+   "name": "Depraved",
    "discount": 90,
    "oldPrice": 435.0,
    "newPrice": 43.0,
@@ -3323,8 +3427,8 @@
    "currency": "RUB"
   },
   {
-   "id": 943140,
-   "name": "Sparklite",
+   "id": 3458610,
+   "name": "Я ТРАХНУ ТВОЕГО ДЕДА!",
    "discount": 90,
    "oldPrice": 465.0,
    "newPrice": 46.0,
@@ -3339,8 +3443,16 @@
    "currency": "RUB"
   },
   {
-   "id": 3458610,
-   "name": "Я ТРАХНУ ТВОЕГО ДЕДА!",
+   "id": 943140,
+   "name": "Sparklite",
+   "discount": 90,
+   "oldPrice": 465.0,
+   "newPrice": 46.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 3477950,
+   "name": "Perfect Shot",
    "discount": 90,
    "oldPrice": 465.0,
    "newPrice": 46.0,
@@ -3355,8 +3467,8 @@
    "currency": "RUB"
   },
   {
-   "id": 3477950,
-   "name": "Perfect Shot",
+   "id": 3363390,
+   "name": "PASSIONERS",
    "discount": 90,
    "oldPrice": 465.0,
    "newPrice": 46.0,
@@ -3387,40 +3499,8 @@
    "currency": "RUB"
   },
   {
-   "id": 3426930,
-   "name": "Adult Education",
-   "discount": 90,
-   "oldPrice": 465.0,
-   "newPrice": 46.0,
-   "currency": "RUB"
-  },
-  {
    "id": 3410880,
    "name": "Тренируй и Приручай",
-   "discount": 90,
-   "oldPrice": 465.0,
-   "newPrice": 46.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 3363390,
-   "name": "PASSIONERS",
-   "discount": 90,
-   "oldPrice": 465.0,
-   "newPrice": 46.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 3328540,
-   "name": "Librarian Lust",
-   "discount": 90,
-   "oldPrice": 465.0,
-   "newPrice": 46.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 1029730,
-   "name": "VR Ping Pong Pro",
    "discount": 90,
    "oldPrice": 465.0,
    "newPrice": 46.0,
@@ -3435,8 +3515,32 @@
    "currency": "RUB"
   },
   {
+   "id": 3426930,
+   "name": "Adult Education",
+   "discount": 90,
+   "oldPrice": 465.0,
+   "newPrice": 46.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 1029730,
+   "name": "VR Ping Pong Pro",
+   "discount": 90,
+   "oldPrice": 465.0,
+   "newPrice": 46.0,
+   "currency": "RUB"
+  },
+  {
    "id": 3707030,
    "name": "World of Witchcraft",
+   "discount": 90,
+   "oldPrice": 465.0,
+   "newPrice": 46.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 3328540,
+   "name": "Librarian Lust",
    "discount": 90,
    "oldPrice": 465.0,
    "newPrice": 46.0,
@@ -3475,6 +3579,14 @@
    "currency": "RUB"
   },
   {
+   "id": 1232570,
+   "name": "Paper Beast",
+   "discount": 90,
+   "oldPrice": 499.0,
+   "newPrice": 49.0,
+   "currency": "RUB"
+  },
+  {
    "id": 47400,
    "name": "Stronghold 3 Gold",
    "discount": 90,
@@ -3485,14 +3597,6 @@
   {
    "id": 968370,
    "name": "The Blind Prophet",
-   "discount": 90,
-   "oldPrice": 499.0,
-   "newPrice": 49.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 1232570,
-   "name": "Paper Beast",
    "discount": 90,
    "oldPrice": 499.0,
    "newPrice": 49.0,
@@ -3651,16 +3755,16 @@
    "currency": "RUB"
   },
   {
-   "id": 2347550,
-   "name": "Cowboy 3030",
+   "id": 1709870,
+   "name": "Spirited Thief",
    "discount": 90,
    "oldPrice": 550.0,
    "newPrice": 55.0,
    "currency": "RUB"
   },
   {
-   "id": 1709870,
-   "name": "Spirited Thief",
+   "id": 2347550,
+   "name": "Cowboy 3030",
    "discount": 90,
    "oldPrice": 550.0,
    "newPrice": 55.0,
@@ -3715,6 +3819,14 @@
    "currency": "RUB"
   },
   {
+   "id": 1202220,
+   "name": "Egypt Solitaire. Match 2 Cards",
+   "discount": 90,
+   "oldPrice": 550.0,
+   "newPrice": 55.0,
+   "currency": "RUB"
+  },
+  {
    "id": 1283410,
    "name": "Tails of Iron",
    "discount": 90,
@@ -3755,16 +3867,16 @@
    "currency": "RUB"
   },
   {
-   "id": 3538880,
-   "name": "Leann sins",
+   "id": 216910,
+   "name": "Of Orcs And Men",
    "discount": 90,
    "oldPrice": 599.0,
    "newPrice": 59.0,
    "currency": "RUB"
   },
   {
-   "id": 216910,
-   "name": "Of Orcs And Men",
+   "id": 3538880,
+   "name": "Leann sins",
    "discount": 90,
    "oldPrice": 599.0,
    "newPrice": 59.0,
@@ -3779,24 +3891,8 @@
    "currency": "RUB"
   },
   {
-   "id": 314830,
-   "name": "Blackguards Franchise Bundle",
-   "discount": 90,
-   "oldPrice": 599.0,
-   "newPrice": 59.0,
-   "currency": "RUB"
-  },
-  {
    "id": 915230,
    "name": "Zombie Rollerz: Pinball Heroes",
-   "discount": 90,
-   "oldPrice": 599.0,
-   "newPrice": 59.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 4460,
-   "name": "City Life 2008",
    "discount": 90,
    "oldPrice": 599.0,
    "newPrice": 59.0,
@@ -3811,8 +3907,8 @@
    "currency": "RUB"
   },
   {
-   "id": 3180450,
-   "name": "Battle Squares",
+   "id": 4460,
+   "name": "City Life 2008",
    "discount": 90,
    "oldPrice": 599.0,
    "newPrice": 59.0,
@@ -3899,16 +3995,16 @@
    "currency": "RUB"
   },
   {
-   "id": 416600,
-   "name": "Full Metal Furies",
+   "id": 1261040,
+   "name": "Streamer Life Simulator",
    "discount": 90,
    "oldPrice": 710.0,
    "newPrice": 71.0,
    "currency": "RUB"
   },
   {
-   "id": 1261040,
-   "name": "Streamer Life Simulator",
+   "id": 416600,
+   "name": "Full Metal Furies",
    "discount": 90,
    "oldPrice": 710.0,
    "newPrice": 71.0,
@@ -3923,16 +4019,16 @@
    "currency": "RUB"
   },
   {
-   "id": 310510,
-   "name": "Deathtrap",
+   "id": 241910,
+   "name": "Goodbye Deponia",
    "discount": 90,
    "oldPrice": 710.0,
    "newPrice": 71.0,
    "currency": "RUB"
   },
   {
-   "id": 241910,
-   "name": "Goodbye Deponia",
+   "id": 310510,
+   "name": "Deathtrap",
    "discount": 90,
    "oldPrice": 710.0,
    "newPrice": 71.0,
@@ -4043,14 +4139,6 @@
    "currency": "RUB"
   },
   {
-   "id": 219910,
-   "name": "Edna & Harvey: Harvey's New Eyes",
-   "discount": 90,
-   "oldPrice": 799.0,
-   "newPrice": 79.0,
-   "currency": "RUB"
-  },
-  {
    "id": 829590,
    "name": "CryoFall",
    "discount": 90,
@@ -4059,8 +4147,8 @@
    "currency": "RUB"
   },
   {
-   "id": 437630,
-   "name": "State of Mind",
+   "id": 219910,
+   "name": "Edna & Harvey: Harvey's New Eyes",
    "discount": 90,
    "oldPrice": 799.0,
    "newPrice": 79.0,
@@ -4075,8 +4163,24 @@
    "currency": "RUB"
   },
   {
+   "id": 437630,
+   "name": "State of Mind",
+   "discount": 90,
+   "oldPrice": 799.0,
+   "newPrice": 79.0,
+   "currency": "RUB"
+  },
+  {
    "id": 899310,
    "name": "Iron Danger",
+   "discount": 90,
+   "oldPrice": 799.0,
+   "newPrice": 79.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 1376760,
+   "name": "Life of Delta",
    "discount": 90,
    "oldPrice": 799.0,
    "newPrice": 79.0,
@@ -4099,14 +4203,6 @@
    "currency": "RUB"
   },
   {
-   "id": 1121780,
-   "name": "Astria Ascending",
-   "discount": 90,
-   "oldPrice": 799.0,
-   "newPrice": 79.0,
-   "currency": "RUB"
-  },
-  {
    "id": 203830,
    "name": "The Dark Eye: Chains of Satinav",
    "discount": 90,
@@ -4123,16 +4219,16 @@
    "currency": "RUB"
   },
   {
-   "id": 1459960,
-   "name": "Glitchpunk",
+   "id": 1121780,
+   "name": "Astria Ascending",
    "discount": 90,
    "oldPrice": 799.0,
    "newPrice": 79.0,
    "currency": "RUB"
   },
   {
-   "id": 1376760,
-   "name": "Life of Delta",
+   "id": 1459960,
+   "name": "Glitchpunk",
    "discount": 90,
    "oldPrice": 799.0,
    "newPrice": 79.0,
@@ -4435,6 +4531,14 @@
    "currency": "RUB"
   },
   {
+   "id": 395570,
+   "name": "We Are The Dwarves",
+   "discount": 89,
+   "oldPrice": 199.0,
+   "newPrice": 21.0,
+   "currency": "RUB"
+  },
+  {
    "id": 462620,
    "name": "Pocket Kingdom",
    "discount": 89,
@@ -4445,14 +4549,6 @@
   {
    "id": 755980,
    "name": "DEPLOYMENT",
-   "discount": 89,
-   "oldPrice": 199.0,
-   "newPrice": 21.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 395570,
-   "name": "We Are The Dwarves",
    "discount": 89,
    "oldPrice": 199.0,
    "newPrice": 21.0,
@@ -4475,18 +4571,18 @@
    "currency": "RUB"
   },
   {
-   "id": 1346960,
-   "name": "The Divine Invasion",
-   "discount": 89,
-   "oldPrice": 199.0,
-   "newPrice": 21.0,
-   "currency": "RUB"
-  },
-  {
    "id": 784010,
    "name": "Dragonview",
    "discount": 89,
    "oldPrice": 195.0,
+   "newPrice": 21.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 1346960,
+   "name": "The Divine Invasion",
+   "discount": 89,
+   "oldPrice": 199.0,
    "newPrice": 21.0,
    "currency": "RUB"
   },
@@ -4603,16 +4699,16 @@
    "currency": "RUB"
   },
   {
-   "id": 1283500,
-   "name": "Euphoria: Supreme Mechanics",
+   "id": 1724000,
+   "name": "Time Lock VR 2",
    "discount": 88,
    "oldPrice": 199.0,
    "newPrice": 23.0,
    "currency": "RUB"
   },
   {
-   "id": 1724000,
-   "name": "Time Lock VR 2",
+   "id": 1283500,
+   "name": "Euphoria: Supreme Mechanics",
    "discount": 88,
    "oldPrice": 199.0,
    "newPrice": 23.0,
@@ -4637,14 +4733,6 @@
   {
    "id": 673450,
    "name": "Time Lock VR 1",
-   "discount": 88,
-   "oldPrice": 199.0,
-   "newPrice": 23.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 1409740,
-   "name": "Cybernetic Fault",
    "discount": 88,
    "oldPrice": 199.0,
    "newPrice": 23.0,
@@ -4683,16 +4771,16 @@
    "currency": "RUB"
   },
   {
-   "id": 1270010,
-   "name": "Gone: Survival",
+   "id": 683830,
+   "name": "Weable",
    "discount": 88,
    "oldPrice": 280.0,
    "newPrice": 33.0,
    "currency": "RUB"
   },
   {
-   "id": 683830,
-   "name": "Weable",
+   "id": 1270010,
+   "name": "Gone: Survival",
    "discount": 88,
    "oldPrice": 280.0,
    "newPrice": 33.0,
@@ -4755,16 +4843,16 @@
    "currency": "RUB"
   },
   {
-   "id": 2791140,
-   "name": "DEEPER CREEPER LUST🐙😱",
+   "id": 458030,
+   "name": "StarFringe: Adversus",
    "discount": 88,
    "oldPrice": 290.0,
    "newPrice": 34.0,
    "currency": "RUB"
   },
   {
-   "id": 458030,
-   "name": "StarFringe: Adversus",
+   "id": 2791140,
+   "name": "DEEPER CREEPER LUST🐙😱",
    "discount": 88,
    "oldPrice": 290.0,
    "newPrice": 34.0,
@@ -4803,14 +4891,6 @@
    "currency": "RUB"
   },
   {
-   "id": 1731720,
-   "name": "FURRY SEX: Cabaret 💋🔞",
-   "discount": 87,
-   "oldPrice": 175.0,
-   "newPrice": 22.0,
-   "currency": "RUB"
-  },
-  {
    "id": 2173900,
    "name": "SEX with HITLER 3D",
    "discount": 87,
@@ -4845,6 +4925,14 @@
   {
    "id": 1703100,
    "name": "Crusade in Europe",
+   "discount": 87,
+   "oldPrice": 175.0,
+   "newPrice": 22.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 1731720,
+   "name": "FURRY SEX: Cabaret 💋🔞",
    "discount": 87,
    "oldPrice": 175.0,
    "newPrice": 22.0,
@@ -4915,16 +5003,16 @@
    "currency": "RUB"
   },
   {
-   "id": 347250,
-   "name": "F-19 Stealth Fighter",
+   "id": 327940,
+   "name": "Dragonsphere",
    "discount": 87,
    "oldPrice": 400.0,
    "newPrice": 52.0,
    "currency": "RUB"
   },
   {
-   "id": 327940,
-   "name": "Dragonsphere",
+   "id": 347250,
+   "name": "F-19 Stealth Fighter",
    "discount": 87,
    "oldPrice": 400.0,
    "newPrice": 52.0,
@@ -4963,6 +5051,14 @@
    "currency": "RUB"
   },
   {
+   "id": 329670,
+   "name": "Silent Service 2",
+   "discount": 87,
+   "oldPrice": 400.0,
+   "newPrice": 52.0,
+   "currency": "RUB"
+  },
+  {
    "id": 327920,
    "name": "BloodNet",
    "discount": 87,
@@ -4973,14 +5069,6 @@
   {
    "id": 328460,
    "name": "Redline",
-   "discount": 87,
-   "oldPrice": 400.0,
-   "newPrice": 52.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 329670,
-   "name": "Silent Service 2",
    "discount": 87,
    "oldPrice": 400.0,
    "newPrice": 52.0,
@@ -5027,6 +5115,14 @@
    "currency": "RUB"
   },
   {
+   "id": 410550,
+   "name": "Tank: M1A1 Abrams Battle Simulation",
+   "discount": 87,
+   "oldPrice": 471.0,
+   "newPrice": 61.0,
+   "currency": "RUB"
+  },
+  {
    "id": 761830,
    "name": "Mr. Prepper",
    "discount": 87,
@@ -5048,6 +5144,14 @@
    "discount": 87,
    "oldPrice": 1100.0,
    "newPrice": 143.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 1182470,
+   "name": "reky",
+   "discount": 86,
+   "oldPrice": 199.0,
+   "newPrice": 27.0,
    "currency": "RUB"
   },
   {
@@ -5139,14 +5243,6 @@
    "currency": "RUB"
   },
   {
-   "id": 368600,
-   "name": "Terra Nova: Strike Force Centauri",
-   "discount": 85,
-   "oldPrice": 149.0,
-   "newPrice": 22.0,
-   "currency": "RUB"
-  },
-  {
    "id": 467290,
    "name": "Starship Titanic",
    "discount": 85,
@@ -5157,6 +5253,14 @@
   {
    "id": 257260,
    "name": "Inherit the Earth: Quest for the Orb",
+   "discount": 85,
+   "oldPrice": 149.0,
+   "newPrice": 22.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 368600,
+   "name": "Terra Nova: Strike Force Centauri",
    "discount": 85,
    "oldPrice": 149.0,
    "newPrice": 22.0,
@@ -5195,22 +5299,6 @@
    "currency": "RUB"
   },
   {
-   "id": 359620,
-   "name": "Call of Cthulhu: Prisoner of Ice",
-   "discount": 85,
-   "oldPrice": 149.0,
-   "newPrice": 22.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 389470,
-   "name": "Call of Cthulhu: Shadow of the Comet",
-   "discount": 85,
-   "oldPrice": 149.0,
-   "newPrice": 22.0,
-   "currency": "RUB"
-  },
-  {
    "id": 330590,
    "name": "Independence War™ Deluxe Edition",
    "discount": 85,
@@ -5219,8 +5307,24 @@
    "currency": "RUB"
   },
   {
+   "id": 359620,
+   "name": "Call of Cthulhu: Prisoner of Ice",
+   "discount": 85,
+   "oldPrice": 149.0,
+   "newPrice": 22.0,
+   "currency": "RUB"
+  },
+  {
    "id": 302340,
    "name": "Tex Murphy: Martian Memorandum",
+   "discount": 85,
+   "oldPrice": 149.0,
+   "newPrice": 22.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 389470,
+   "name": "Call of Cthulhu: Shadow of the Comet",
    "discount": 85,
    "oldPrice": 149.0,
    "newPrice": 22.0,
@@ -5253,14 +5357,6 @@
   {
    "id": 255940,
    "name": "The 11th Hour",
-   "discount": 85,
-   "oldPrice": 149.0,
-   "newPrice": 22.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 9960,
-   "name": "Haunted House™ (2010)",
    "discount": 85,
    "oldPrice": 149.0,
    "newPrice": 22.0,
@@ -5339,6 +5435,14 @@
    "currency": "RUB"
   },
   {
+   "id": 2598120,
+   "name": "The Cauldron Kids: The Summoning of Mr. Vermicelli",
+   "discount": 85,
+   "oldPrice": 200.0,
+   "newPrice": 30.0,
+   "currency": "RUB"
+  },
+  {
    "id": 34820,
    "name": "Combat Wings: Battle of Britain",
    "discount": 85,
@@ -5355,16 +5459,8 @@
    "currency": "RUB"
   },
   {
-   "id": 1077090,
-   "name": "Bucket Knight",
-   "discount": 85,
-   "oldPrice": 200.0,
-   "newPrice": 30.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 2598120,
-   "name": "The Cauldron Kids: The Summoning of Mr. Vermicelli",
+   "id": 1086640,
+   "name": "Dude Simulator 3",
    "discount": 85,
    "oldPrice": 200.0,
    "newPrice": 30.0,
@@ -5379,16 +5475,16 @@
    "currency": "RUB"
   },
   {
-   "id": 1086640,
-   "name": "Dude Simulator 3",
+   "id": 1200420,
+   "name": "Awesome Pea 2",
    "discount": 85,
    "oldPrice": 200.0,
    "newPrice": 30.0,
    "currency": "RUB"
   },
   {
-   "id": 1200420,
-   "name": "Awesome Pea 2",
+   "id": 1077090,
+   "name": "Bucket Knight",
    "discount": 85,
    "oldPrice": 200.0,
    "newPrice": 30.0,
@@ -5403,14 +5499,6 @@
    "currency": "RUB"
   },
   {
-   "id": 34800,
-   "name": "Chronicles of Mystery: The Scorpio Ritual",
-   "discount": 85,
-   "oldPrice": 200.0,
-   "newPrice": 30.0,
-   "currency": "RUB"
-  },
-  {
    "id": 537200,
    "name": "Defense Of Greece TD",
    "discount": 85,
@@ -5419,8 +5507,16 @@
    "currency": "RUB"
   },
   {
-   "id": 545580,
-   "name": "GO AWAY, THERE'S KUMIS OVER THERE!",
+   "id": 2328980,
+   "name": "Dude Simulator 5",
+   "discount": 85,
+   "oldPrice": 200.0,
+   "newPrice": 30.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 34800,
+   "name": "Chronicles of Mystery: The Scorpio Ritual",
    "discount": 85,
    "oldPrice": 200.0,
    "newPrice": 30.0,
@@ -5429,6 +5525,14 @@
   {
    "id": 1175640,
    "name": "Zombie Road Rider",
+   "discount": 85,
+   "oldPrice": 200.0,
+   "newPrice": 30.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 545580,
+   "name": "GO AWAY, THERE'S KUMIS OVER THERE!",
    "discount": 85,
    "oldPrice": 200.0,
    "newPrice": 30.0,
@@ -5447,14 +5551,6 @@
    "name": "Anoxemia",
    "discount": 85,
    "oldPrice": 205.0,
-   "newPrice": 30.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 2328980,
-   "name": "Dude Simulator 5",
-   "discount": 85,
-   "oldPrice": 200.0,
    "newPrice": 30.0,
    "currency": "RUB"
   },
@@ -5491,16 +5587,16 @@
    "currency": "RUB"
   },
   {
-   "id": 2207070,
-   "name": "Social Credit Simulator",
+   "id": 3495810,
+   "name": "Мокрая страсть",
    "discount": 85,
    "oldPrice": 210.0,
    "newPrice": 32.0,
    "currency": "RUB"
   },
   {
-   "id": 3495810,
-   "name": "Мокрая страсть",
+   "id": 2207070,
+   "name": "Social Credit Simulator",
    "discount": 85,
    "oldPrice": 210.0,
    "newPrice": 32.0,
@@ -5571,24 +5667,16 @@
    "currency": "RUB"
   },
   {
+   "id": 1014040,
+   "name": "PictoQuest",
+   "discount": 85,
+   "oldPrice": 249.0,
+   "newPrice": 37.0,
+   "currency": "RUB"
+  },
+  {
    "id": 1678420,
    "name": "Blade Runner: Enhanced Edition",
-   "discount": 85,
-   "oldPrice": 259.0,
-   "newPrice": 38.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 1045580,
-   "name": "Deleveled",
-   "discount": 85,
-   "oldPrice": 259.0,
-   "newPrice": 38.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 1700890,
-   "name": "Asteroids: Recharged",
    "discount": 85,
    "oldPrice": 259.0,
    "newPrice": 38.0,
@@ -5603,6 +5691,22 @@
    "currency": "RUB"
   },
   {
+   "id": 1700890,
+   "name": "Asteroids: Recharged",
+   "discount": 85,
+   "oldPrice": 259.0,
+   "newPrice": 38.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 1045580,
+   "name": "Deleveled",
+   "discount": 85,
+   "oldPrice": 259.0,
+   "newPrice": 38.0,
+   "currency": "RUB"
+  },
+  {
    "id": 269670,
    "name": "BADLAND: Game of the Year Edition",
    "discount": 85,
@@ -5611,16 +5715,16 @@
    "currency": "RUB"
   },
   {
-   "id": 233190,
-   "name": "Final Exam",
+   "id": 7210,
+   "name": "Runaway, A Road Adventure",
    "discount": 85,
    "oldPrice": 279.0,
    "newPrice": 41.0,
    "currency": "RUB"
   },
   {
-   "id": 275670,
-   "name": "Space Run",
+   "id": 233190,
+   "name": "Final Exam",
    "discount": 85,
    "oldPrice": 279.0,
    "newPrice": 41.0,
@@ -5643,6 +5747,14 @@
    "currency": "RUB"
   },
   {
+   "id": 275670,
+   "name": "Space Run",
+   "discount": 85,
+   "oldPrice": 279.0,
+   "newPrice": 41.0,
+   "currency": "RUB"
+  },
+  {
    "id": 58560,
    "name": "Runaway: A Twist of Fate",
    "discount": 85,
@@ -5651,16 +5763,16 @@
    "currency": "RUB"
   },
   {
-   "id": 4470,
-   "name": "Silverfall: Earth Awakening",
+   "id": 4420,
+   "name": "Silverfall",
    "discount": 85,
    "oldPrice": 279.0,
    "newPrice": 41.0,
    "currency": "RUB"
   },
   {
-   "id": 209730,
-   "name": "R.A.W. Realms of Ancient War",
+   "id": 4470,
+   "name": "Silverfall: Earth Awakening",
    "discount": 85,
    "oldPrice": 279.0,
    "newPrice": 41.0,
@@ -5811,18 +5923,18 @@
    "currency": "RUB"
   },
   {
-   "id": 2727440,
-   "name": "Hot Office: Sex Story 🔞",
-   "discount": 85,
-   "oldPrice": 380.0,
-   "newPrice": 57.0,
-   "currency": "RUB"
-  },
-  {
    "id": 881690,
    "name": "The Slater",
    "discount": 85,
    "oldPrice": 385.0,
+   "newPrice": 57.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 2727440,
+   "name": "Hot Office: Sex Story 🔞",
+   "discount": 85,
+   "oldPrice": 380.0,
    "newPrice": 57.0,
    "currency": "RUB"
   },
@@ -5835,16 +5947,16 @@
    "currency": "RUB"
   },
   {
-   "id": 2585720,
-   "name": "Sex Apocalypse 2",
+   "id": 257990,
+   "name": "Oozi: Earth Adventure",
    "discount": 85,
    "oldPrice": 385.0,
    "newPrice": 57.0,
    "currency": "RUB"
   },
   {
-   "id": 257990,
-   "name": "Oozi: Earth Adventure",
+   "id": 2585720,
+   "name": "Sex Apocalypse 2",
    "discount": 85,
    "oldPrice": 385.0,
    "newPrice": 57.0,
@@ -5955,16 +6067,16 @@
    "currency": "RUB"
   },
   {
-   "id": 2129220,
-   "name": "Zoo Simulator",
+   "id": 1096410,
+   "name": "Vampire: The Masquerade - Coteries of New York",
    "discount": 85,
    "oldPrice": 435.0,
    "newPrice": 65.0,
    "currency": "RUB"
   },
   {
-   "id": 1096410,
-   "name": "Vampire: The Masquerade - Coteries of New York",
+   "id": 2129220,
+   "name": "Zoo Simulator",
    "discount": 85,
    "oldPrice": 435.0,
    "newPrice": 65.0,
@@ -6115,14 +6227,6 @@
    "currency": "RUB"
   },
   {
-   "id": 366320,
-   "name": "Seasons after Fall",
-   "discount": 85,
-   "oldPrice": 599.0,
-   "newPrice": 89.0,
-   "currency": "RUB"
-  },
-  {
    "id": 3756260,
    "name": "Kingdom of Velvet Сhains",
    "discount": 85,
@@ -6131,8 +6235,16 @@
    "currency": "RUB"
   },
   {
-   "id": 4420,
-   "name": "Silverfall: Complete",
+   "id": 366320,
+   "name": "Seasons after Fall",
+   "discount": 85,
+   "oldPrice": 599.0,
+   "newPrice": 89.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 338390,
+   "name": "The Technomancer",
    "discount": 85,
    "oldPrice": 599.0,
    "newPrice": 89.0,
@@ -6165,14 +6277,6 @@
   {
    "id": 1419160,
    "name": "Souldiers",
-   "discount": 85,
-   "oldPrice": 599.0,
-   "newPrice": 89.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 338390,
-   "name": "The Technomancer",
    "discount": 85,
    "oldPrice": 599.0,
    "newPrice": 89.0,
@@ -6245,6 +6349,14 @@
   {
    "id": 1454160,
    "name": "One More Island",
+   "discount": 85,
+   "oldPrice": 710.0,
+   "newPrice": 106.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 1470390,
+   "name": "City of Beats",
    "discount": 85,
    "oldPrice": 710.0,
    "newPrice": 106.0,
@@ -6355,6 +6467,14 @@
    "currency": "RUB"
   },
   {
+   "id": 1556490,
+   "name": "Retreat To Enen",
+   "discount": 85,
+   "oldPrice": 880.0,
+   "newPrice": 132.0,
+   "currency": "RUB"
+  },
+  {
    "id": 804850,
    "name": "Pax Nova",
    "discount": 85,
@@ -6453,14 +6573,6 @@
   {
    "id": 629820,
    "name": "Maneater",
-   "discount": 85,
-   "oldPrice": 1199.0,
-   "newPrice": 179.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 7210,
-   "name": "Pendulo Adventure Pack",
    "discount": 85,
    "oldPrice": 1199.0,
    "newPrice": 179.0,
@@ -6587,11 +6699,11 @@
    "currency": "RUB"
   },
   {
-   "id": 1237870,
-   "name": "Boss Rush: Mythology",
+   "id": 664320,
+   "name": "Holy Potatoes! What the Hell?!",
    "discount": 84,
-   "oldPrice": 200.0,
-   "newPrice": 32.0,
+   "oldPrice": 299.0,
+   "newPrice": 47.0,
    "currency": "RUB"
   },
   {
@@ -6643,14 +6755,6 @@
    "currency": "RUB"
   },
   {
-   "id": 5017470,
-   "name": "TOYS 18+",
-   "discount": 83,
-   "oldPrice": 200.0,
-   "newPrice": 34.0,
-   "currency": "RUB"
-  },
-  {
    "id": 4643590,
    "name": "HOT STRIPPERS",
    "discount": 83,
@@ -6675,6 +6779,14 @@
    "currency": "RUB"
   },
   {
+   "id": 5017470,
+   "name": "TOYS 18+",
+   "discount": 83,
+   "oldPrice": 200.0,
+   "newPrice": 34.0,
+   "currency": "RUB"
+  },
+  {
    "id": 2357130,
    "name": "Mars Colonization",
    "discount": 83,
@@ -6691,14 +6803,6 @@
    "currency": "RUB"
   },
   {
-   "id": 3136220,
-   "name": "GIRLS VS TENTACLES",
-   "discount": 82,
-   "oldPrice": 165.0,
-   "newPrice": 29.0,
-   "currency": "RUB"
-  },
-  {
    "id": 3369360,
    "name": "MY LITTLE MILF",
    "discount": 82,
@@ -6707,40 +6811,8 @@
    "currency": "RUB"
   },
   {
-   "id": 3423400,
-   "name": "WET GIRLS",
-   "discount": 82,
-   "oldPrice": 165.0,
-   "newPrice": 29.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 3369370,
-   "name": "Ship of Love",
-   "discount": 82,
-   "oldPrice": 165.0,
-   "newPrice": 29.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 3305900,
-   "name": "DIRTY HALLOWEEN",
-   "discount": 82,
-   "oldPrice": 165.0,
-   "newPrice": 29.0,
-   "currency": "RUB"
-  },
-  {
    "id": 3103390,
    "name": "Furry Cosplay",
-   "discount": 82,
-   "oldPrice": 165.0,
-   "newPrice": 29.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 3305890,
-   "name": "HAPPY HOLES",
    "discount": 82,
    "oldPrice": 165.0,
    "newPrice": 29.0,
@@ -6757,6 +6829,46 @@
   {
    "id": 3103380,
    "name": "WEBCAM LOVE",
+   "discount": 82,
+   "oldPrice": 165.0,
+   "newPrice": 29.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 3136220,
+   "name": "GIRLS VS TENTACLES",
+   "discount": 82,
+   "oldPrice": 165.0,
+   "newPrice": 29.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 3305900,
+   "name": "DIRTY HALLOWEEN",
+   "discount": 82,
+   "oldPrice": 165.0,
+   "newPrice": 29.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 3423400,
+   "name": "WET GIRLS",
+   "discount": 82,
+   "oldPrice": 165.0,
+   "newPrice": 29.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 3305890,
+   "name": "HAPPY HOLES",
+   "discount": 82,
+   "oldPrice": 165.0,
+   "newPrice": 29.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 3369370,
+   "name": "Ship of Love",
    "discount": 82,
    "oldPrice": 165.0,
    "newPrice": 29.0,
@@ -6963,22 +7075,6 @@
    "currency": "RUB"
   },
   {
-   "id": 2053580,
-   "name": "Nonozle",
-   "discount": 80,
-   "oldPrice": 162.0,
-   "newPrice": 32.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 598700,
-   "name": "The Vagrant",
-   "discount": 80,
-   "oldPrice": 165.0,
-   "newPrice": 33.0,
-   "currency": "RUB"
-  },
-  {
    "id": 3110010,
    "name": "FREE DUROV",
    "discount": 80,
@@ -6987,8 +7083,8 @@
    "currency": "RUB"
   },
   {
-   "id": 2283460,
-   "name": "SEX with HITLER: 2069",
+   "id": 598700,
+   "name": "The Vagrant",
    "discount": 80,
    "oldPrice": 165.0,
    "newPrice": 33.0,
@@ -7003,6 +7099,14 @@
    "currency": "RUB"
   },
   {
+   "id": 2283460,
+   "name": "SEX with HITLER: 2069",
+   "discount": 80,
+   "oldPrice": 165.0,
+   "newPrice": 33.0,
+   "currency": "RUB"
+  },
+  {
    "id": 546220,
    "name": "Петька и Василий Иванович 3: Возвращение Аляски. Перезагрузка",
    "discount": 80,
@@ -7011,24 +7115,16 @@
    "currency": "RUB"
   },
   {
-   "id": 598780,
-   "name": "Boreal Blade",
+   "id": 23460,
+   "name": "Ceville",
    "discount": 80,
    "oldPrice": 165.0,
    "newPrice": 33.0,
    "currency": "RUB"
   },
   {
-   "id": 342300,
-   "name": "Zombie Kill of the Week - Reborn",
-   "discount": 80,
-   "oldPrice": 169.0,
-   "newPrice": 33.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 23460,
-   "name": "Ceville",
+   "id": 598780,
+   "name": "Boreal Blade",
    "discount": 80,
    "oldPrice": 165.0,
    "newPrice": 33.0,
@@ -7075,14 +7171,6 @@
    "currency": "RUB"
   },
   {
-   "id": 1066900,
-   "name": "qomp",
-   "discount": 80,
-   "oldPrice": 175.0,
-   "newPrice": 35.0,
-   "currency": "RUB"
-  },
-  {
    "id": 1006460,
    "name": "Mission Critical",
    "discount": 80,
@@ -7107,8 +7195,8 @@
    "currency": "RUB"
   },
   {
-   "id": 355240,
-   "name": "NEO AQUARIUM - The King of Crustaceans -",
+   "id": 285520,
+   "name": "Sledgehammer / Gear Grinder",
    "discount": 80,
    "oldPrice": 199.0,
    "newPrice": 39.0,
@@ -7123,8 +7211,8 @@
    "currency": "RUB"
   },
   {
-   "id": 285520,
-   "name": "Sledgehammer / Gear Grinder",
+   "id": 355240,
+   "name": "NEO AQUARIUM - The King of Crustaceans -",
    "discount": 80,
    "oldPrice": 199.0,
    "newPrice": 39.0,
@@ -7179,6 +7267,38 @@
    "currency": "RUB"
   },
   {
+   "id": 837040,
+   "name": "Redneck Kentucky and the Next Generation Chickens",
+   "discount": 80,
+   "oldPrice": 200.0,
+   "newPrice": 40.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 444000,
+   "name": "Super Night Riders",
+   "discount": 80,
+   "oldPrice": 200.0,
+   "newPrice": 40.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 299110,
+   "name": "Theatre Of The Absurd",
+   "discount": 80,
+   "oldPrice": 200.0,
+   "newPrice": 40.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 809000,
+   "name": "Art of Murder - FBI Confidential",
+   "discount": 80,
+   "oldPrice": 200.0,
+   "newPrice": 40.0,
+   "currency": "RUB"
+  },
+  {
    "id": 832540,
    "name": "Art of Murder - Hunt for the Puppeteer",
    "discount": 80,
@@ -7195,40 +7315,8 @@
    "currency": "RUB"
   },
   {
-   "id": 837040,
-   "name": "Redneck Kentucky and the Next Generation Chickens",
-   "discount": 80,
-   "oldPrice": 200.0,
-   "newPrice": 40.0,
-   "currency": "RUB"
-  },
-  {
    "id": 3061900,
    "name": "Месть боксёра: Московский криминалитет",
-   "discount": 80,
-   "oldPrice": 200.0,
-   "newPrice": 40.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 444000,
-   "name": "Super Night Riders",
-   "discount": 80,
-   "oldPrice": 200.0,
-   "newPrice": 40.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 809000,
-   "name": "Art of Murder - FBI Confidential",
-   "discount": 80,
-   "oldPrice": 200.0,
-   "newPrice": 40.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 299110,
-   "name": "Theatre Of The Absurd",
    "discount": 80,
    "oldPrice": 200.0,
    "newPrice": 40.0,
@@ -7243,8 +7331,8 @@
    "currency": "RUB"
   },
   {
-   "id": 2593710,
-   "name": "Cyberpunk: Red-Light District",
+   "id": 2424970,
+   "name": "Perfect Ninja Painter",
    "discount": 80,
    "oldPrice": 200.0,
    "newPrice": 40.0,
@@ -7253,14 +7341,6 @@
   {
    "id": 2142680,
    "name": "Kiki",
-   "discount": 80,
-   "oldPrice": 200.0,
-   "newPrice": 40.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 3463290,
-   "name": "Hex Blast",
    "discount": 80,
    "oldPrice": 200.0,
    "newPrice": 40.0,
@@ -7307,14 +7387,6 @@
    "currency": "RUB"
   },
   {
-   "id": 2877790,
-   "name": "Rogue Girl",
-   "discount": 80,
-   "oldPrice": 200.0,
-   "newPrice": 40.0,
-   "currency": "RUB"
-  },
-  {
    "id": 772480,
    "name": "Super Inefficient Golf",
    "discount": 80,
@@ -7323,8 +7395,16 @@
    "currency": "RUB"
   },
   {
-   "id": 779330,
-   "name": "Ninja Tycoon",
+   "id": 2877790,
+   "name": "Rogue Girl",
+   "discount": 80,
+   "oldPrice": 200.0,
+   "newPrice": 40.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 2593710,
+   "name": "Cyberpunk: Red-Light District",
    "discount": 80,
    "oldPrice": 200.0,
    "newPrice": 40.0,
@@ -7333,6 +7413,14 @@
   {
    "id": 3884390,
    "name": "Drift Gang",
+   "discount": 80,
+   "oldPrice": 200.0,
+   "newPrice": 40.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 779330,
+   "name": "Ninja Tycoon",
    "discount": 80,
    "oldPrice": 200.0,
    "newPrice": 40.0,
@@ -7427,22 +7515,6 @@
    "currency": "RUB"
   },
   {
-   "id": 35460,
-   "name": "The Ball",
-   "discount": 80,
-   "oldPrice": 249.0,
-   "newPrice": 49.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 564150,
-   "name": "Rosenkreuzstilette",
-   "discount": 80,
-   "oldPrice": 249.0,
-   "newPrice": 49.0,
-   "currency": "RUB"
-  },
-  {
    "id": 286540,
    "name": "Nearwood - Collector's Edition",
    "discount": 80,
@@ -7475,8 +7547,8 @@
    "currency": "RUB"
   },
   {
-   "id": 3278740,
-   "name": "NEURO",
+   "id": 35460,
+   "name": "The Ball",
    "discount": 80,
    "oldPrice": 249.0,
    "newPrice": 49.0,
@@ -7485,6 +7557,22 @@
   {
    "id": 1529220,
    "name": "Block'Em!",
+   "discount": 80,
+   "oldPrice": 249.0,
+   "newPrice": 49.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 3278740,
+   "name": "NEURO",
+   "discount": 80,
+   "oldPrice": 249.0,
+   "newPrice": 49.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 564150,
+   "name": "Rosenkreuzstilette",
    "discount": 80,
    "oldPrice": 249.0,
    "newPrice": 49.0,
@@ -7619,14 +7707,6 @@
    "currency": "RUB"
   },
   {
-   "id": 1901410,
-   "name": "Alternative Punishment",
-   "discount": 80,
-   "oldPrice": 259.0,
-   "newPrice": 51.0,
-   "currency": "RUB"
-  },
-  {
    "id": 403120,
    "name": "THE GAME OF LIFE",
    "discount": 80,
@@ -7643,16 +7723,16 @@
    "currency": "RUB"
   },
   {
-   "id": 352780,
-   "name": "An Octave Higher",
+   "id": 232750,
+   "name": "Mars: War Logs",
    "discount": 80,
    "oldPrice": 279.0,
    "newPrice": 55.0,
    "currency": "RUB"
   },
   {
-   "id": 232750,
-   "name": "Mars: War Logs",
+   "id": 352780,
+   "name": "An Octave Higher",
    "discount": 80,
    "oldPrice": 279.0,
    "newPrice": 55.0,
@@ -7715,18 +7795,18 @@
    "currency": "RUB"
   },
   {
-   "id": 494600,
-   "name": "EARTH'S DAWN",
-   "discount": 80,
-   "oldPrice": 304.0,
-   "newPrice": 60.0,
-   "currency": "RUB"
-  },
-  {
    "id": 1940870,
    "name": "The Creator",
    "discount": 80,
    "oldPrice": 300.0,
+   "newPrice": 60.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 494600,
+   "name": "EARTH'S DAWN",
+   "discount": 80,
+   "oldPrice": 304.0,
    "newPrice": 60.0,
    "currency": "RUB"
   },
@@ -7755,16 +7835,16 @@
    "currency": "RUB"
   },
   {
-   "id": 2676960,
-   "name": "Lost Love Island",
+   "id": 277680,
+   "name": "About Love, Hate and the other ones",
    "discount": 80,
    "oldPrice": 320.0,
    "newPrice": 64.0,
    "currency": "RUB"
   },
   {
-   "id": 277680,
-   "name": "About Love, Hate and the other ones",
+   "id": 2676960,
+   "name": "Lost Love Island",
    "discount": 80,
    "oldPrice": 320.0,
    "newPrice": 64.0,
@@ -7819,24 +7899,16 @@
    "currency": "RUB"
   },
   {
-   "id": 281580,
-   "name": "Wings Over Europe",
-   "discount": 80,
-   "oldPrice": 350.0,
-   "newPrice": 70.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 447820,
-   "name": "Day of Infamy",
+   "id": 727850,
+   "name": "ELDERBORN",
    "discount": 80,
    "oldPrice": 360.0,
    "newPrice": 72.0,
    "currency": "RUB"
   },
   {
-   "id": 727850,
-   "name": "ELDERBORN",
+   "id": 447820,
+   "name": "Day of Infamy",
    "discount": 80,
    "oldPrice": 360.0,
    "newPrice": 72.0,
@@ -7859,16 +7931,16 @@
    "currency": "RUB"
   },
   {
-   "id": 1472540,
-   "name": "Save me Mr Tako: Definitive Edition",
+   "id": 1469300,
+   "name": "Leap of Love",
    "discount": 80,
    "oldPrice": 360.0,
    "newPrice": 72.0,
    "currency": "RUB"
   },
   {
-   "id": 1469300,
-   "name": "Leap of Love",
+   "id": 1472540,
+   "name": "Save me Mr Tako: Definitive Edition",
    "discount": 80,
    "oldPrice": 360.0,
    "newPrice": 72.0,
@@ -7939,16 +8011,16 @@
    "currency": "RUB"
   },
   {
-   "id": 322450,
-   "name": "FRAMED Collection",
+   "id": 787740,
+   "name": "Construction Simulator 2 US - Pocket Edition",
    "discount": 80,
    "oldPrice": 385.0,
    "newPrice": 77.0,
    "currency": "RUB"
   },
   {
-   "id": 787740,
-   "name": "Construction Simulator 2 US - Pocket Edition",
+   "id": 322450,
+   "name": "FRAMED Collection",
    "discount": 80,
    "oldPrice": 385.0,
    "newPrice": 77.0,
@@ -7995,32 +8067,8 @@
    "currency": "RUB"
   },
   {
-   "id": 368640,
-   "name": "htoL#NiQ: The Firefly Diary",
-   "discount": 80,
-   "oldPrice": 385.0,
-   "newPrice": 77.0,
-   "currency": "RUB"
-  },
-  {
    "id": 472420,
    "name": "Duke Grabowski: Mighty Swashbuckler",
-   "discount": 80,
-   "oldPrice": 385.0,
-   "newPrice": 77.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 2213980,
-   "name": "Caverns of Mars: Recharged",
-   "discount": 80,
-   "oldPrice": 385.0,
-   "newPrice": 77.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 2633480,
-   "name": "Звездные Пилигримы",
    "discount": 80,
    "oldPrice": 385.0,
    "newPrice": 77.0,
@@ -8035,8 +8083,16 @@
    "currency": "RUB"
   },
   {
-   "id": 2453610,
-   "name": "Towerful Defense: A Rogue TD",
+   "id": 2213980,
+   "name": "Caverns of Mars: Recharged",
+   "discount": 80,
+   "oldPrice": 385.0,
+   "newPrice": 77.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 368640,
+   "name": "htoL#NiQ: The Firefly Diary",
    "discount": 80,
    "oldPrice": 385.0,
    "newPrice": 77.0,
@@ -8051,8 +8107,8 @@
    "currency": "RUB"
   },
   {
-   "id": 291190,
-   "name": "Heroes of Steel RPG",
+   "id": 2453610,
+   "name": "Towerful Defense: A Rogue TD",
    "discount": 80,
    "oldPrice": 385.0,
    "newPrice": 77.0,
@@ -8067,6 +8123,14 @@
    "currency": "RUB"
   },
   {
+   "id": 2085790,
+   "name": "Mutant Meltdown",
+   "discount": 80,
+   "oldPrice": 385.0,
+   "newPrice": 77.0,
+   "currency": "RUB"
+  },
+  {
    "id": 945810,
    "name": "bayala - the game",
    "discount": 80,
@@ -8075,8 +8139,8 @@
    "currency": "RUB"
   },
   {
-   "id": 2085790,
-   "name": "Mutant Meltdown",
+   "id": 291190,
+   "name": "Heroes of Steel RPG",
    "discount": 80,
    "oldPrice": 385.0,
    "newPrice": 77.0,
@@ -8091,8 +8155,8 @@
    "currency": "RUB"
   },
   {
-   "id": 334270,
-   "name": "Star Traders: 4X Empires",
+   "id": 2417260,
+   "name": "Deceived by the Host",
    "discount": 80,
    "oldPrice": 385.0,
    "newPrice": 77.0,
@@ -8107,8 +8171,8 @@
    "currency": "RUB"
   },
   {
-   "id": 2417260,
-   "name": "Deceived by the Host",
+   "id": 334270,
+   "name": "Star Traders: 4X Empires",
    "discount": 80,
    "oldPrice": 385.0,
    "newPrice": 77.0,
@@ -8141,6 +8205,14 @@
   {
    "id": 493540,
    "name": "Figment",
+   "discount": 80,
+   "oldPrice": 419.0,
+   "newPrice": 83.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 300060,
+   "name": "ADR1FT",
    "discount": 80,
    "oldPrice": 419.0,
    "newPrice": 83.0,
@@ -8187,24 +8259,8 @@
    "currency": "RUB"
   },
   {
-   "id": 2053320,
-   "name": "VR PORN Hentai Teachers",
-   "discount": 80,
-   "oldPrice": 435.0,
-   "newPrice": 87.0,
-   "currency": "RUB"
-  },
-  {
    "id": 283680,
    "name": "Astebreed: Definitive Edition",
-   "discount": 80,
-   "oldPrice": 435.0,
-   "newPrice": 87.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 1610150,
-   "name": "CYBER SEX Horny Nurses",
    "discount": 80,
    "oldPrice": 435.0,
    "newPrice": 87.0,
@@ -8283,16 +8339,16 @@
    "currency": "RUB"
   },
   {
-   "id": 1054990,
-   "name": "Race With Ryan",
+   "id": 824070,
+   "name": "Objects in Space",
    "discount": 80,
    "oldPrice": 465.0,
    "newPrice": 93.0,
    "currency": "RUB"
   },
   {
-   "id": 824070,
-   "name": "Objects in Space",
+   "id": 1054990,
+   "name": "Race With Ryan",
    "discount": 80,
    "oldPrice": 465.0,
    "newPrice": 93.0,
@@ -8307,16 +8363,24 @@
    "currency": "RUB"
   },
   {
-   "id": 917150,
-   "name": "Godhood",
+   "id": 370460,
+   "name": "Arcana Heart 3 LOVE MAX!!!!!",
+   "discount": 80,
+   "oldPrice": 499.0,
+   "newPrice": 99.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 842910,
+   "name": "The MISSING: J.J. Macfield and the Island of Memories",
    "discount": 80,
    "oldPrice": 515.0,
    "newPrice": 103.0,
    "currency": "RUB"
   },
   {
-   "id": 842910,
-   "name": "The MISSING: J.J. Macfield and the Island of Memories",
+   "id": 917150,
+   "name": "Godhood",
    "discount": 80,
    "oldPrice": 515.0,
    "newPrice": 103.0,
@@ -8363,8 +8427,8 @@
    "currency": "RUB"
   },
   {
-   "id": 1542390,
-   "name": "Monolith",
+   "id": 1329360,
+   "name": "Lords of Exile",
    "discount": 80,
    "oldPrice": 550.0,
    "newPrice": 110.0,
@@ -8373,6 +8437,14 @@
   {
    "id": 892860,
    "name": "Hot Brass",
+   "discount": 80,
+   "oldPrice": 550.0,
+   "newPrice": 110.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 1542390,
+   "name": "Monolith",
    "discount": 80,
    "oldPrice": 550.0,
    "newPrice": 110.0,
@@ -8451,24 +8523,24 @@
    "currency": "RUB"
   },
   {
-   "id": 1329360,
-   "name": "Lords of Exile",
+   "id": 1424600,
+   "name": "Verne: The Shape of Fantasy",
    "discount": 80,
    "oldPrice": 550.0,
    "newPrice": 110.0,
    "currency": "RUB"
   },
   {
-   "id": 3902390,
-   "name": "Tokyo Hotel",
+   "id": 1193090,
+   "name": "Bus World",
    "discount": 80,
    "oldPrice": 599.0,
    "newPrice": 119.0,
    "currency": "RUB"
   },
   {
-   "id": 1193090,
-   "name": "Bus World",
+   "id": 3902390,
+   "name": "Tokyo Hotel",
    "discount": 80,
    "oldPrice": 599.0,
    "newPrice": 119.0,
@@ -8539,16 +8611,16 @@
    "currency": "RUB"
   },
   {
-   "id": 1517180,
-   "name": "Mindcop",
+   "id": 735290,
+   "name": "Genesis Noir",
    "discount": 80,
    "oldPrice": 690.0,
    "newPrice": 138.0,
    "currency": "RUB"
   },
   {
-   "id": 735290,
-   "name": "Genesis Noir",
+   "id": 1517180,
+   "name": "Mindcop",
    "discount": 80,
    "oldPrice": 690.0,
    "newPrice": 138.0,
@@ -8587,14 +8659,6 @@
    "currency": "RUB"
   },
   {
-   "id": 1865930,
-   "name": "Space Prison",
-   "discount": 80,
-   "oldPrice": 710.0,
-   "newPrice": 142.0,
-   "currency": "RUB"
-  },
-  {
    "id": 2315400,
    "name": "Knights in Tight Spaces",
    "discount": 80,
@@ -8605,14 +8669,6 @@
   {
    "id": 359510,
    "name": "Tangle Tower",
-   "discount": 80,
-   "oldPrice": 710.0,
-   "newPrice": 142.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 1016790,
-   "name": "West of Dead",
    "discount": 80,
    "oldPrice": 710.0,
    "newPrice": 142.0,
@@ -8635,24 +8691,32 @@
    "currency": "RUB"
   },
   {
+   "id": 1865930,
+   "name": "Space Prison",
+   "discount": 80,
+   "oldPrice": 710.0,
+   "newPrice": 142.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 1016790,
+   "name": "West of Dead",
+   "discount": 80,
+   "oldPrice": 710.0,
+   "newPrice": 142.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 522880,
+   "name": "PSYCHO-PASS: Mandatory Happiness",
+   "discount": 80,
+   "oldPrice": 710.0,
+   "newPrice": 142.0,
+   "currency": "RUB"
+  },
+  {
    "id": 517710,
    "name": "Redout: Enhanced Edition",
-   "discount": 80,
-   "oldPrice": 710.0,
-   "newPrice": 142.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 2005680,
-   "name": "Akka Arrh",
-   "discount": 80,
-   "oldPrice": 710.0,
-   "newPrice": 142.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 1581800,
-   "name": "Slow living with Princess",
    "discount": 80,
    "oldPrice": 710.0,
    "newPrice": 142.0,
@@ -8667,6 +8731,14 @@
    "currency": "RUB"
   },
   {
+   "id": 1581800,
+   "name": "Slow living with Princess",
+   "discount": 80,
+   "oldPrice": 710.0,
+   "newPrice": 142.0,
+   "currency": "RUB"
+  },
+  {
    "id": 548840,
    "name": "A Rose in the Twilight",
    "discount": 80,
@@ -8675,8 +8747,8 @@
    "currency": "RUB"
   },
   {
-   "id": 522880,
-   "name": "PSYCHO-PASS: Mandatory Happiness",
+   "id": 2005680,
+   "name": "Akka Arrh",
    "discount": 80,
    "oldPrice": 710.0,
    "newPrice": 142.0,
@@ -8693,14 +8765,6 @@
   {
    "id": 548810,
    "name": "Operation Babel: New Tokyo Legacy",
-   "discount": 80,
-   "oldPrice": 710.0,
-   "newPrice": 142.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 848030,
-   "name": "Roundguard",
    "discount": 80,
    "oldPrice": 710.0,
    "newPrice": 142.0,
@@ -8731,6 +8795,14 @@
    "currency": "RUB"
   },
   {
+   "id": 848030,
+   "name": "Roundguard",
+   "discount": 80,
+   "oldPrice": 710.0,
+   "newPrice": 142.0,
+   "currency": "RUB"
+  },
+  {
    "id": 289930,
    "name": "TransOcean: The Shipping Company",
    "discount": 80,
@@ -8749,14 +8821,6 @@
   {
    "id": 1105590,
    "name": "Dream Cycle",
-   "discount": 80,
-   "oldPrice": 710.0,
-   "newPrice": 142.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 2632660,
-   "name": "HORNY TEACHERS WANT TO FUCK",
    "discount": 80,
    "oldPrice": 710.0,
    "newPrice": 142.0,
@@ -8787,16 +8851,16 @@
    "currency": "RUB"
   },
   {
-   "id": 1082930,
-   "name": "The Signifier Director's Cut",
+   "id": 1891620,
+   "name": "Lempo",
    "discount": 80,
    "oldPrice": 710.0,
    "newPrice": 142.0,
    "currency": "RUB"
   },
   {
-   "id": 1891620,
-   "name": "Lempo",
+   "id": 1082930,
+   "name": "The Signifier Director's Cut",
    "discount": 80,
    "oldPrice": 710.0,
    "newPrice": 142.0,
@@ -8837,6 +8901,14 @@
   {
    "id": 1931730,
    "name": "Fort Solis",
+   "discount": 80,
+   "oldPrice": 880.0,
+   "newPrice": 176.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 1600,
+   "name": "Complete Naval Combat Pack",
    "discount": 80,
    "oldPrice": 880.0,
    "newPrice": 176.0,
@@ -8916,7 +8988,7 @@
   },
   {
    "id": 205610,
-   "name": "Port Royale 3 Gold",
+   "name": "Port Royale 3",
    "discount": 80,
    "oldPrice": 1099.0,
    "newPrice": 219.0,
@@ -9155,16 +9227,16 @@
    "currency": "RUB"
   },
   {
-   "id": 1230530,
-   "name": "Atlas Fallen: Reign Of Sand",
+   "id": 604540,
+   "name": "Empire of Sin",
    "discount": 80,
    "oldPrice": 2199.0,
    "newPrice": 439.0,
    "currency": "RUB"
   },
   {
-   "id": 604540,
-   "name": "Empire of Sin",
+   "id": 1230530,
+   "name": "Atlas Fallen: Reign Of Sand",
    "discount": 80,
    "oldPrice": 2199.0,
    "newPrice": 439.0,
@@ -9307,14 +9379,6 @@
    "currency": "RUB"
   },
   {
-   "id": 1819460,
-   "name": "Mika and The Witch's Mountain",
-   "discount": 78,
-   "oldPrice": 1145.0,
-   "newPrice": 253.4,
-   "currency": "RUB"
-  },
-  {
    "id": 251110,
    "name": "INFRA",
    "discount": 78,
@@ -9363,6 +9427,22 @@
    "currency": "RUB"
   },
   {
+   "id": 320690,
+   "name": "The Treasures of Montezuma 3",
+   "discount": 76,
+   "oldPrice": 99.0,
+   "newPrice": 24.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 311080,
+   "name": "Echelon",
+   "discount": 76,
+   "oldPrice": 99.0,
+   "newPrice": 24.0,
+   "currency": "RUB"
+  },
+  {
    "id": 311100,
    "name": "Echelon: Wind Warriors",
    "discount": 76,
@@ -9371,32 +9451,24 @@
    "currency": "RUB"
   },
   {
-   "id": 2987670,
-   "name": "FURRY ORGY",
-   "discount": 76,
-   "oldPrice": 125.0,
-   "newPrice": 30.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 1436390,
-   "name": "TEXT: Russia",
-   "discount": 76,
-   "oldPrice": 125.0,
-   "newPrice": 30.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 3226310,
-   "name": "FURRY WHORES",
-   "discount": 76,
-   "oldPrice": 125.0,
-   "newPrice": 30.0,
-   "currency": "RUB"
-  },
-  {
    "id": 2883050,
    "name": "Sex Maids",
+   "discount": 76,
+   "oldPrice": 125.0,
+   "newPrice": 30.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 2932560,
+   "name": "SEX SLAVES",
+   "discount": 76,
+   "oldPrice": 125.0,
+   "newPrice": 30.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 2987670,
+   "name": "FURRY ORGY",
    "discount": 76,
    "oldPrice": 125.0,
    "newPrice": 30.0,
@@ -9427,16 +9499,8 @@
    "currency": "RUB"
   },
   {
-   "id": 2932560,
-   "name": "SEX SLAVES",
-   "discount": 76,
-   "oldPrice": 125.0,
-   "newPrice": 30.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 3136230,
-   "name": "69 LOVE",
+   "id": 3226310,
+   "name": "FURRY WHORES",
    "discount": 76,
    "oldPrice": 125.0,
    "newPrice": 30.0,
@@ -9445,6 +9509,22 @@
   {
    "id": 2906220,
    "name": "SEX HELP",
+   "discount": 76,
+   "oldPrice": 125.0,
+   "newPrice": 30.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 1436390,
+   "name": "TEXT: Russia",
+   "discount": 76,
+   "oldPrice": 125.0,
+   "newPrice": 30.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 3136230,
+   "name": "69 LOVE",
    "discount": 76,
    "oldPrice": 125.0,
    "newPrice": 30.0,
@@ -9579,14 +9659,6 @@
    "currency": "RUB"
   },
   {
-   "id": 1270930,
-   "name": "Hentai vs Virus: I Am Waifu",
-   "discount": 75,
-   "oldPrice": 125.0,
-   "newPrice": 31.0,
-   "currency": "RUB"
-  },
-  {
    "id": 34810,
    "name": "Project Freedom",
    "discount": 75,
@@ -9603,14 +9675,6 @@
    "currency": "RUB"
   },
   {
-   "id": 1170340,
-   "name": "Hentai Jigsaw Puzzle 2",
-   "discount": 75,
-   "oldPrice": 125.0,
-   "newPrice": 31.0,
-   "currency": "RUB"
-  },
-  {
    "id": 273500,
    "name": "Over 9000 Zombies!",
    "discount": 75,
@@ -9619,8 +9683,24 @@
    "currency": "RUB"
   },
   {
-   "id": 399670,
-   "name": "Game Corp DX",
+   "id": 1270930,
+   "name": "Hentai vs Virus: I Am Waifu",
+   "discount": 75,
+   "oldPrice": 125.0,
+   "newPrice": 31.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 1071330,
+   "name": "Dark Fantasy 2: Jigsaw Puzzle",
+   "discount": 75,
+   "oldPrice": 125.0,
+   "newPrice": 31.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 1170340,
+   "name": "Hentai Jigsaw Puzzle 2",
    "discount": 75,
    "oldPrice": 125.0,
    "newPrice": 31.0,
@@ -9643,8 +9723,8 @@
    "currency": "RUB"
   },
   {
-   "id": 1677180,
-   "name": "Neko Hacker Plus",
+   "id": 2319370,
+   "name": "Ultimate Anime Jigsaw Puzzle",
    "discount": 75,
    "oldPrice": 125.0,
    "newPrice": 31.0,
@@ -9771,16 +9851,16 @@
    "currency": "RUB"
   },
   {
-   "id": 3947500,
-   "name": "ONLY SEX",
+   "id": 4023160,
+   "name": "JUICY LOVE",
    "discount": 75,
    "oldPrice": 165.0,
    "newPrice": 41.0,
    "currency": "RUB"
   },
   {
-   "id": 4023160,
-   "name": "JUICY LOVE",
+   "id": 3947500,
+   "name": "ONLY SEX",
    "discount": 75,
    "oldPrice": 165.0,
    "newPrice": 41.0,
@@ -9899,14 +9979,6 @@
    "currency": "RUB"
   },
   {
-   "id": 3002220,
-   "name": "VALDIS",
-   "discount": 75,
-   "oldPrice": 199.0,
-   "newPrice": 49.0,
-   "currency": "RUB"
-  },
-  {
    "id": 1046030,
    "name": "ISLANDERS",
    "discount": 75,
@@ -9923,16 +9995,16 @@
    "currency": "RUB"
   },
   {
-   "id": 597150,
-   "name": "Hyper Knights",
+   "id": 670750,
+   "name": "0°N 0°W",
    "discount": 75,
    "oldPrice": 200.0,
    "newPrice": 50.0,
    "currency": "RUB"
   },
   {
-   "id": 670750,
-   "name": "0°N 0°W",
+   "id": 597150,
+   "name": "Hyper Knights",
    "discount": 75,
    "oldPrice": 200.0,
    "newPrice": 50.0,
@@ -9957,14 +10029,6 @@
   {
    "id": 4079290,
    "name": "PUNISH ME",
-   "discount": 75,
-   "oldPrice": 200.0,
-   "newPrice": 50.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 318100,
-   "name": "AXYOS",
    "discount": 75,
    "oldPrice": 200.0,
    "newPrice": 50.0,
@@ -10003,14 +10067,6 @@
    "currency": "RUB"
   },
   {
-   "id": 1834960,
-   "name": "Neko Secret - Homecoming",
-   "discount": 75,
-   "oldPrice": 240.0,
-   "newPrice": 60.0,
-   "currency": "RUB"
-  },
-  {
    "id": 289600,
    "name": "Marauder",
    "discount": 75,
@@ -10035,6 +10091,14 @@
    "currency": "RUB"
   },
   {
+   "id": 102840,
+   "name": "Shank 2",
+   "discount": 75,
+   "oldPrice": 259.0,
+   "newPrice": 64.0,
+   "currency": "RUB"
+  },
+  {
    "id": 1259640,
    "name": "Tiny Room Stories: Town Mystery",
    "discount": 75,
@@ -10045,14 +10109,6 @@
   {
    "id": 491950,
    "name": "Orwell: Keeping an Eye On You",
-   "discount": 75,
-   "oldPrice": 259.0,
-   "newPrice": 64.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 102840,
-   "name": "Shank 2",
    "discount": 75,
    "oldPrice": 259.0,
    "newPrice": 64.0,
@@ -10107,14 +10163,6 @@
    "currency": "RUB"
   },
   {
-   "id": 1910610,
-   "name": "Pixel Artist",
-   "discount": 75,
-   "oldPrice": 299.0,
-   "newPrice": 74.0,
-   "currency": "RUB"
-  },
-  {
    "id": 2081420,
    "name": "Witch Amelia",
    "discount": 75,
@@ -10131,16 +10179,16 @@
    "currency": "RUB"
   },
   {
-   "id": 1048000,
-   "name": "Monster Girl Fantasy",
+   "id": 2436410,
+   "name": "Asfalia: Жуть в особняке",
    "discount": 75,
    "oldPrice": 320.0,
    "newPrice": 80.0,
    "currency": "RUB"
   },
   {
-   "id": 2436410,
-   "name": "Asfalia: Жуть в особняке",
+   "id": 1048000,
+   "name": "Monster Girl Fantasy",
    "discount": 75,
    "oldPrice": 320.0,
    "newPrice": 80.0,
@@ -10167,14 +10215,6 @@
    "name": "CRYPTARK",
    "discount": 75,
    "oldPrice": 349.0,
-   "newPrice": 87.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 2050260,
-   "name": "Balls of Steel",
-   "discount": 75,
-   "oldPrice": 350.0,
    "newPrice": 87.0,
    "currency": "RUB"
   },
@@ -10259,14 +10299,6 @@
    "currency": "RUB"
   },
   {
-   "id": 2479290,
-   "name": "Computer Repair Shop",
-   "discount": 75,
-   "oldPrice": 385.0,
-   "newPrice": 96.0,
-   "currency": "RUB"
-  },
-  {
    "id": 1200230,
    "name": "Ludus",
    "discount": 75,
@@ -10275,8 +10307,8 @@
    "currency": "RUB"
   },
   {
-   "id": 1057180,
-   "name": "Border Officer",
+   "id": 2479290,
+   "name": "Computer Repair Shop",
    "discount": 75,
    "oldPrice": 385.0,
    "newPrice": 96.0,
@@ -10285,6 +10317,14 @@
   {
    "id": 1408260,
    "name": "Hentai vs Evil: Back 4 Waifus",
+   "discount": 75,
+   "oldPrice": 385.0,
+   "newPrice": 96.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 1057180,
+   "name": "Border Officer",
    "discount": 75,
    "oldPrice": 385.0,
    "newPrice": 96.0,
@@ -10309,14 +10349,6 @@
   {
    "id": 2711320,
    "name": "CUM Queens 🔞💦",
-   "discount": 75,
-   "oldPrice": 385.0,
-   "newPrice": 96.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 851930,
-   "name": "Battle Royale Tycoon",
    "discount": 75,
    "oldPrice": 385.0,
    "newPrice": 96.0,
@@ -10371,14 +10403,6 @@
    "currency": "RUB"
   },
   {
-   "id": 635320,
-   "name": "Last Day of June",
-   "discount": 75,
-   "oldPrice": 419.0,
-   "newPrice": 104.0,
-   "currency": "RUB"
-  },
-  {
    "id": 312540,
    "name": "Ys VI: The Ark of Napishtim",
    "discount": 75,
@@ -10387,8 +10411,8 @@
    "currency": "RUB"
   },
   {
-   "id": 683900,
-   "name": "RollerCoaster Tycoon® Classic",
+   "id": 635320,
+   "name": "Last Day of June",
    "discount": 75,
    "oldPrice": 419.0,
    "newPrice": 104.0,
@@ -10397,6 +10421,14 @@
   {
    "id": 405710,
    "name": "Staxel",
+   "discount": 75,
+   "oldPrice": 419.0,
+   "newPrice": 104.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 683900,
+   "name": "RollerCoaster Tycoon® Classic",
    "discount": 75,
    "oldPrice": 419.0,
    "newPrice": 104.0,
@@ -10443,6 +10475,14 @@
    "currency": "RUB"
   },
   {
+   "id": 676500,
+   "name": "Time Warpers",
+   "discount": 75,
+   "oldPrice": 435.0,
+   "newPrice": 108.0,
+   "currency": "RUB"
+  },
+  {
    "id": 972010,
    "name": "Raiders! Forsaken Earth",
    "discount": 75,
@@ -10461,6 +10501,14 @@
   {
    "id": 689900,
    "name": "Darkestville Castle",
+   "discount": 75,
+   "oldPrice": 449.0,
+   "newPrice": 112.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 887450,
+   "name": "Tunche",
    "discount": 75,
    "oldPrice": 449.0,
    "newPrice": 112.0,
@@ -10491,6 +10539,14 @@
    "currency": "RUB"
   },
   {
+   "id": 247020,
+   "name": "Cook, Serve, Delicious!",
+   "discount": 75,
+   "oldPrice": 490.0,
+   "newPrice": 122.0,
+   "currency": "RUB"
+  },
+  {
    "id": 1365720,
    "name": "Кужлевка",
    "discount": 75,
@@ -10515,16 +10571,24 @@
    "currency": "RUB"
   },
   {
-   "id": 3159570,
-   "name": "Lynked: Banner of the Spark",
+   "id": 1016730,
+   "name": "Deck of Ashes",
    "discount": 75,
-   "oldPrice": 528.0,
-   "newPrice": 132.0,
+   "oldPrice": 499.0,
+   "newPrice": 124.0,
    "currency": "RUB"
   },
   {
    "id": 1158940,
    "name": "Blazing Sails",
+   "discount": 75,
+   "oldPrice": 550.0,
+   "newPrice": 137.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 208750,
+   "name": "Apotheon",
    "discount": 75,
    "oldPrice": 550.0,
    "newPrice": 137.0,
@@ -10547,14 +10611,6 @@
    "currency": "RUB"
   },
   {
-   "id": 208750,
-   "name": "Apotheon",
-   "discount": 75,
-   "oldPrice": 550.0,
-   "newPrice": 137.0,
-   "currency": "RUB"
-  },
-  {
    "id": 2243580,
    "name": "Food Fight: Culinary Combat",
    "discount": 75,
@@ -10563,16 +10619,16 @@
    "currency": "RUB"
   },
   {
-   "id": 1214670,
-   "name": "Mr. Sun's Hatbox",
+   "id": 1162700,
+   "name": "Midnight Protocol",
    "discount": 75,
    "oldPrice": 550.0,
    "newPrice": 137.0,
    "currency": "RUB"
   },
   {
-   "id": 1162700,
-   "name": "Midnight Protocol",
+   "id": 1214670,
+   "name": "Mr. Sun's Hatbox",
    "discount": 75,
    "oldPrice": 550.0,
    "newPrice": 137.0,
@@ -10597,6 +10653,14 @@
   {
    "id": 1992640,
    "name": "Anime vs Evil: Apocalypse",
+   "discount": 75,
+   "oldPrice": 550.0,
+   "newPrice": 137.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 1398910,
+   "name": "Jorel’s Brother and The Most Important Game of the Galaxy - Complete Edition",
    "discount": 75,
    "oldPrice": 550.0,
    "newPrice": 137.0,
@@ -10629,14 +10693,6 @@
   {
    "id": 922050,
    "name": "DOOMBLADE",
-   "discount": 75,
-   "oldPrice": 590.0,
-   "newPrice": 147.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 1643180,
-   "name": "Artist Life Simulator",
    "discount": 75,
    "oldPrice": 590.0,
    "newPrice": 147.0,
@@ -10811,16 +10867,16 @@
    "currency": "RUB"
   },
   {
-   "id": 1062960,
-   "name": "UNDER the SAND - a road trip simulator",
+   "id": 1160220,
+   "name": "Paradise Killer",
    "discount": 75,
    "oldPrice": 710.0,
    "newPrice": 177.0,
    "currency": "RUB"
   },
   {
-   "id": 1160220,
-   "name": "Paradise Killer",
+   "id": 1062960,
+   "name": "UNDER the SAND - a road trip simulator",
    "discount": 75,
    "oldPrice": 710.0,
    "newPrice": 177.0,
@@ -10837,14 +10893,6 @@
   {
    "id": 292760,
    "name": "Rise of Prussia Gold",
-   "discount": 75,
-   "oldPrice": 710.0,
-   "newPrice": 177.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 2636890,
-   "name": "COLD VR",
    "discount": 75,
    "oldPrice": 710.0,
    "newPrice": 177.0,
@@ -11083,16 +11131,16 @@
    "currency": "RUB"
   },
   {
-   "id": 3188340,
-   "name": "MudRunner VR",
+   "id": 3362660,
+   "name": "World War Z VR",
    "discount": 75,
    "oldPrice": 1099.0,
    "newPrice": 274.0,
    "currency": "RUB"
   },
   {
-   "id": 3362660,
-   "name": "World War Z VR",
+   "id": 3188340,
+   "name": "MudRunner VR",
    "discount": 75,
    "oldPrice": 1099.0,
    "newPrice": 274.0,
@@ -11123,16 +11171,16 @@
    "currency": "RUB"
   },
   {
-   "id": 1928980,
-   "name": "Nightingale",
+   "id": 1457320,
+   "name": "Techtonica",
    "discount": 75,
    "oldPrice": 1100.0,
    "newPrice": 275.0,
    "currency": "RUB"
   },
   {
-   "id": 1457320,
-   "name": "Techtonica",
+   "id": 1928980,
+   "name": "Nightingale",
    "discount": 75,
    "oldPrice": 1100.0,
    "newPrice": 275.0,
@@ -11179,8 +11227,8 @@
    "currency": "RUB"
   },
   {
-   "id": 2376270,
-   "name": "Lunar Lander Beyond",
+   "id": 2534370,
+   "name": "Yars Rising",
    "discount": 75,
    "oldPrice": 1100.0,
    "newPrice": 275.0,
@@ -11403,16 +11451,16 @@
    "currency": "RUB"
   },
   {
-   "id": 752590,
-   "name": "A Plague Tale Bundle",
+   "id": 1182900,
+   "name": "A Plague Tale: Requiem",
    "discount": 75,
    "oldPrice": 3799.0,
    "newPrice": 949.0,
    "currency": "RUB"
   },
   {
-   "id": 1182900,
-   "name": "A Plague Tale: Requiem",
+   "id": 752590,
+   "name": "A Plague Tale Bundle",
    "discount": 75,
    "oldPrice": 3799.0,
    "newPrice": 949.0,
@@ -11448,6 +11496,14 @@
    "discount": 74,
    "oldPrice": 385.0,
    "newPrice": 100.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 340570,
+   "name": "WolfWars",
+   "discount": 73,
+   "oldPrice": 82.0,
+   "newPrice": 22.0,
    "currency": "RUB"
   },
   {
@@ -11723,14 +11779,6 @@
    "currency": "RUB"
   },
   {
-   "id": 950700,
-   "name": "VICCP",
-   "discount": 70,
-   "oldPrice": 200.0,
-   "newPrice": 60.0,
-   "currency": "RUB"
-  },
-  {
    "id": 2271060,
    "name": "Last Memories",
    "discount": 70,
@@ -11795,24 +11843,16 @@
    "currency": "RUB"
   },
   {
-   "id": 1346400,
-   "name": "Battle Engine Aquila",
-   "discount": 70,
-   "oldPrice": 259.0,
-   "newPrice": 77.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 1009700,
-   "name": "Jewel Match Solitaire L'Amour",
-   "discount": 70,
-   "oldPrice": 259.0,
-   "newPrice": 77.0,
-   "currency": "RUB"
-  },
-  {
    "id": 2112680,
    "name": "Darkness Revenge",
+   "discount": 70,
+   "oldPrice": 259.0,
+   "newPrice": 77.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 1346400,
+   "name": "Battle Engine Aquila",
    "discount": 70,
    "oldPrice": 259.0,
    "newPrice": 77.0,
@@ -11835,16 +11875,8 @@
    "currency": "RUB"
   },
   {
-   "id": 1330790,
-   "name": "Hunting Unlimited 2",
-   "discount": 70,
-   "oldPrice": 259.0,
-   "newPrice": 77.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 1267940,
-   "name": "Hunting Unlimited 1",
+   "id": 1009700,
+   "name": "Jewel Match Solitaire L'Amour",
    "discount": 70,
    "oldPrice": 259.0,
    "newPrice": 77.0,
@@ -11883,14 +11915,6 @@
    "currency": "RUB"
   },
   {
-   "id": 223810,
-   "name": "Ys I & II Chronicles+",
-   "discount": 70,
-   "oldPrice": 299.0,
-   "newPrice": 89.0,
-   "currency": "RUB"
-  },
-  {
    "id": 207320,
    "name": "Ys: The Oath in Felghana",
    "discount": 70,
@@ -11899,16 +11923,8 @@
    "currency": "RUB"
   },
   {
-   "id": 2794610,
-   "name": "Massacre At The Mirage",
-   "discount": 70,
-   "oldPrice": 299.0,
-   "newPrice": 89.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 763250,
-   "name": "The Spectrum Retreat",
+   "id": 223810,
+   "name": "Ys I & II Chronicles+",
    "discount": 70,
    "oldPrice": 299.0,
    "newPrice": 89.0,
@@ -11995,22 +12011,6 @@
    "currency": "RUB"
   },
   {
-   "id": 629090,
-   "name": "Horace",
-   "discount": 70,
-   "oldPrice": 360.0,
-   "newPrice": 108.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 975020,
-   "name": "The Spirit Master of Retarnia -Conqueror of the Labyrinth-",
-   "discount": 70,
-   "oldPrice": 360.0,
-   "newPrice": 108.0,
-   "currency": "RUB"
-  },
-  {
    "id": 896750,
    "name": "Koral",
    "discount": 70,
@@ -12043,19 +12043,19 @@
    "currency": "RUB"
   },
   {
+   "id": 975020,
+   "name": "The Spirit Master of Retarnia -Conqueror of the Labyrinth-",
+   "discount": 70,
+   "oldPrice": 360.0,
+   "newPrice": 108.0,
+   "currency": "RUB"
+  },
+  {
    "id": 1522870,
    "name": "Supraland Six Inches Under",
    "discount": 70,
    "oldPrice": 380.0,
    "newPrice": 114.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 430960,
-   "name": "Люси -Вечность, Которую Она Желала-",
-   "discount": 70,
-   "oldPrice": 385.0,
-   "newPrice": 115.0,
    "currency": "RUB"
   },
   {
@@ -12067,8 +12067,8 @@
    "currency": "RUB"
   },
   {
-   "id": 2461430,
-   "name": "The Assistant Season 1",
+   "id": 430960,
+   "name": "Люси -Вечность, Которую Она Желала-",
    "discount": 70,
    "oldPrice": 385.0,
    "newPrice": 115.0,
@@ -12083,16 +12083,8 @@
    "currency": "RUB"
   },
   {
-   "id": 3238270,
-   "name": "SEX Hospital 💦",
-   "discount": 70,
-   "oldPrice": 385.0,
-   "newPrice": 115.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 3044560,
-   "name": "Lust 'n Dead 🔞",
+   "id": 2461430,
+   "name": "The Assistant Season 1",
    "discount": 70,
    "oldPrice": 385.0,
    "newPrice": 115.0,
@@ -12107,8 +12099,32 @@
    "currency": "RUB"
   },
   {
+   "id": 3238270,
+   "name": "SEX Hospital 💦",
+   "discount": 70,
+   "oldPrice": 385.0,
+   "newPrice": 115.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 2659250,
+   "name": "Arts & Hearts Academy",
+   "discount": 70,
+   "oldPrice": 385.0,
+   "newPrice": 115.0,
+   "currency": "RUB"
+  },
+  {
    "id": 1933190,
    "name": "Bahnsen Knights",
+   "discount": 70,
+   "oldPrice": 385.0,
+   "newPrice": 115.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 3044560,
+   "name": "Lust 'n Dead 🔞",
    "discount": 70,
    "oldPrice": 385.0,
    "newPrice": 115.0,
@@ -12187,16 +12203,16 @@
    "currency": "RUB"
   },
   {
-   "id": 674500,
-   "name": "Total Tank Simulator",
+   "id": 1172450,
+   "name": "Carto",
    "discount": 70,
    "oldPrice": 435.0,
    "newPrice": 130.0,
    "currency": "RUB"
   },
   {
-   "id": 1172450,
-   "name": "Carto",
+   "id": 674500,
+   "name": "Total Tank Simulator",
    "discount": 70,
    "oldPrice": 435.0,
    "newPrice": 130.0,
@@ -12211,8 +12227,8 @@
    "currency": "RUB"
   },
   {
-   "id": 1052440,
-   "name": "Croixleur Sigma - Deluxe Edition",
+   "id": 1015890,
+   "name": "TASOMACHI: Behind the Twilight",
    "discount": 70,
    "oldPrice": 435.0,
    "newPrice": 130.0,
@@ -12229,6 +12245,14 @@
   {
    "id": 826540,
    "name": "Audio Trip",
+   "discount": 70,
+   "oldPrice": 435.0,
+   "newPrice": 130.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 1052440,
+   "name": "Croixleur Sigma - Deluxe Edition",
    "discount": 70,
    "oldPrice": 435.0,
    "newPrice": 130.0,
@@ -12259,14 +12283,6 @@
    "currency": "RUB"
   },
   {
-   "id": 982270,
-   "name": "Dealer's Life",
-   "discount": 70,
-   "oldPrice": 449.0,
-   "newPrice": 134.0,
-   "currency": "RUB"
-  },
-  {
    "id": 1956040,
    "name": "Kingdom Eighties",
    "discount": 70,
@@ -12291,22 +12307,6 @@
    "currency": "RUB"
   },
   {
-   "id": 1158220,
-   "name": "Kraken Academy!!",
-   "discount": 70,
-   "oldPrice": 465.0,
-   "newPrice": 139.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 1093290,
-   "name": "The Wild at Heart",
-   "discount": 70,
-   "oldPrice": 465.0,
-   "newPrice": 139.0,
-   "currency": "RUB"
-  },
-  {
    "id": 728240,
    "name": "Adventure Time: Pirates of the Enchiridion",
    "discount": 70,
@@ -12315,8 +12315,24 @@
    "currency": "RUB"
   },
   {
+   "id": 1158220,
+   "name": "Kraken Academy!!",
+   "discount": 70,
+   "oldPrice": 465.0,
+   "newPrice": 139.0,
+   "currency": "RUB"
+  },
+  {
    "id": 811320,
    "name": "Jupiter Hell",
+   "discount": 70,
+   "oldPrice": 465.0,
+   "newPrice": 139.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 1093290,
+   "name": "The Wild at Heart",
    "discount": 70,
    "oldPrice": 465.0,
    "newPrice": 139.0,
@@ -12419,14 +12435,6 @@
    "currency": "RUB"
   },
   {
-   "id": 1638390,
-   "name": "Indies' Lies",
-   "discount": 70,
-   "oldPrice": 550.0,
-   "newPrice": 165.0,
-   "currency": "RUB"
-  },
-  {
    "id": 838410,
    "name": "Tabletop Playground",
    "discount": 70,
@@ -12445,6 +12453,14 @@
   {
    "id": 244710,
    "name": "Shelter",
+   "discount": 70,
+   "oldPrice": 550.0,
+   "newPrice": 165.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 1638390,
+   "name": "Indies' Lies",
    "discount": 70,
    "oldPrice": 550.0,
    "newPrice": 165.0,
@@ -12595,14 +12611,6 @@
    "currency": "RUB"
   },
   {
-   "id": 1427340,
-   "name": "Witchy Life Story",
-   "discount": 70,
-   "oldPrice": 710.0,
-   "newPrice": 213.0,
-   "currency": "RUB"
-  },
-  {
    "id": 1354830,
    "name": "Cat Cafe Manager",
    "discount": 70,
@@ -12627,8 +12635,8 @@
    "currency": "RUB"
   },
   {
-   "id": 1262040,
-   "name": "Super Mombo Quest",
+   "id": 1427340,
+   "name": "Witchy Life Story",
    "discount": 70,
    "oldPrice": 710.0,
    "newPrice": 213.0,
@@ -12645,14 +12653,6 @@
   {
    "id": 726630,
    "name": "Mare Nostrvm",
-   "discount": 70,
-   "oldPrice": 710.0,
-   "newPrice": 213.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 1607240,
-   "name": "Mail Time",
    "discount": 70,
    "oldPrice": 710.0,
    "newPrice": 213.0,
@@ -12709,14 +12709,6 @@
   {
    "id": 909320,
    "name": "Ruinarch",
-   "discount": 70,
-   "oldPrice": 880.0,
-   "newPrice": 264.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 2925690,
-   "name": "Hentai room: Deep galactic penetration",
    "discount": 70,
    "oldPrice": 880.0,
    "newPrice": 264.0,
@@ -12811,16 +12803,16 @@
    "currency": "RUB"
   },
   {
-   "id": 1128260,
-   "name": "The Princess, the Stray Cat, and Matters of the Heart 2",
+   "id": 1010600,
+   "name": "The Princess, the Stray Cat, and Matters of the Heart",
    "discount": 70,
    "oldPrice": 1000.0,
    "newPrice": 300.0,
    "currency": "RUB"
   },
   {
-   "id": 1010600,
-   "name": "The Princess, the Stray Cat, and Matters of the Heart",
+   "id": 1128260,
+   "name": "The Princess, the Stray Cat, and Matters of the Heart 2",
    "discount": 70,
    "oldPrice": 1000.0,
    "newPrice": 300.0,
@@ -13027,14 +13019,6 @@
    "currency": "RUB"
   },
   {
-   "id": 1505700,
-   "name": "Berzerk Flashback",
-   "discount": 69,
-   "oldPrice": 399.0,
-   "newPrice": 123.0,
-   "currency": "RUB"
-  },
-  {
    "id": 552590,
    "name": "The Sexy Brutale",
    "discount": 69,
@@ -13059,16 +13043,16 @@
    "currency": "RUB"
   },
   {
-   "id": 2749380,
-   "name": "Lust Theory Season 3",
+   "id": 1754860,
+   "name": "Inside Jennifer",
    "discount": 69,
    "oldPrice": 550.0,
    "newPrice": 170.0,
    "currency": "RUB"
   },
   {
-   "id": 1754860,
-   "name": "Inside Jennifer",
+   "id": 2749380,
+   "name": "Lust Theory Season 3",
    "discount": 69,
    "oldPrice": 550.0,
    "newPrice": 170.0,
@@ -13096,6 +13080,14 @@
    "discount": 69,
    "oldPrice": 1749.0,
    "newPrice": 542.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 206230,
+   "name": "Clan of Champions",
+   "discount": 68,
+   "oldPrice": 82.0,
+   "newPrice": 26.0,
    "currency": "RUB"
   },
   {
@@ -13147,16 +13139,16 @@
    "currency": "RUB"
   },
   {
-   "id": 1571990,
-   "name": "Galaxy Pass Station",
+   "id": 1087440,
+   "name": "Jay and Silent Bob: Mall Brawl",
    "discount": 67,
    "oldPrice": 360.0,
    "newPrice": 118.0,
    "currency": "RUB"
   },
   {
-   "id": 1087440,
-   "name": "Jay and Silent Bob: Mall Brawl",
+   "id": 1571990,
+   "name": "Galaxy Pass Station",
    "discount": 67,
    "oldPrice": 360.0,
    "newPrice": 118.0,
@@ -13347,16 +13339,16 @@
    "currency": "RUB"
   },
   {
-   "id": 1747670,
-   "name": "Jewel Match Twilight 3 Collector's Edition",
+   "id": 918670,
+   "name": "Jewel Match Twilight Solitaire",
    "discount": 66,
    "oldPrice": 259.0,
    "newPrice": 88.0,
    "currency": "RUB"
   },
   {
-   "id": 918670,
-   "name": "Jewel Match Twilight Solitaire",
+   "id": 1747670,
+   "name": "Jewel Match Twilight 3 Collector's Edition",
    "discount": 66,
    "oldPrice": 259.0,
    "newPrice": 88.0,
@@ -13443,14 +13435,6 @@
    "currency": "RUB"
   },
   {
-   "id": 1583570,
-   "name": "СИМУЛЯТОР ОДИНОЧЕСТВА В РУССКОЙ ДЕРЕВНЕ",
-   "discount": 65,
-   "oldPrice": 84.0,
-   "newPrice": 29.0,
-   "currency": "RUB"
-  },
-  {
    "id": 2327190,
    "name": "Я припрятал юрких пчел 15",
    "discount": 65,
@@ -13461,14 +13445,6 @@
   {
    "id": 3543890,
    "name": "Boat Together",
-   "discount": 65,
-   "oldPrice": 200.0,
-   "newPrice": 70.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 2407200,
-   "name": "OVERWHELMED",
    "discount": 65,
    "oldPrice": 200.0,
    "newPrice": 70.0,
@@ -13523,19 +13499,19 @@
    "currency": "RUB"
   },
   {
-   "id": 374030,
-   "name": "Virginia",
-   "discount": 65,
-   "oldPrice": 249.0,
-   "newPrice": 87.0,
-   "currency": "RUB"
-  },
-  {
    "id": 1999170,
    "name": "虫潮",
    "discount": 65,
    "oldPrice": 280.0,
    "newPrice": 98.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 3713000,
+   "name": "Whimsy Bake＆Craft",
+   "discount": 65,
+   "oldPrice": 320.0,
+   "newPrice": 112.0,
    "currency": "RUB"
   },
   {
@@ -13549,6 +13525,14 @@
   {
    "id": 2229560,
    "name": "Zet Zillions",
+   "discount": 65,
+   "oldPrice": 385.0,
+   "newPrice": 134.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 3393380,
+   "name": "The Sex Curse 💋",
    "discount": 65,
    "oldPrice": 385.0,
    "newPrice": 134.0,
@@ -13589,6 +13573,14 @@
   {
    "id": 2624740,
    "name": "Sex Lens: A Porn Story 🍓🎥",
+   "discount": 65,
+   "oldPrice": 385.0,
+   "newPrice": 134.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 3172860,
+   "name": "Lust Epidemic 18+",
    "discount": 65,
    "oldPrice": 385.0,
    "newPrice": 134.0,
@@ -13691,16 +13683,16 @@
    "currency": "RUB"
   },
   {
-   "id": 1135230,
-   "name": "Ember Knights",
+   "id": 1937500,
+   "name": "Let's School",
    "discount": 65,
    "oldPrice": 710.0,
    "newPrice": 248.0,
    "currency": "RUB"
   },
   {
-   "id": 1937500,
-   "name": "Let's School",
+   "id": 1135230,
+   "name": "Ember Knights",
    "discount": 65,
    "oldPrice": 710.0,
    "newPrice": 248.0,
@@ -13883,6 +13875,14 @@
    "currency": "RUB"
   },
   {
+   "id": 2004960,
+   "name": "Slam and Roll",
+   "discount": 64,
+   "oldPrice": 299.0,
+   "newPrice": 107.0,
+   "currency": "RUB"
+  },
+  {
    "id": 335620,
    "name": "Star Traders: Frontiers",
    "discount": 64,
@@ -13963,14 +13963,6 @@
    "currency": "RUB"
   },
   {
-   "id": 1505620,
-   "name": "Waifu Secret",
-   "discount": 62,
-   "oldPrice": 61.0,
-   "newPrice": 23.0,
-   "currency": "RUB"
-  },
-  {
    "id": 620940,
    "name": "Invisibox",
    "discount": 62,
@@ -14003,16 +13995,16 @@
    "currency": "RUB"
   },
   {
-   "id": 456430,
-   "name": "Christmas Adventure: Candy Storm",
+   "id": 1191210,
+   "name": "Seek Girl Ⅲ",
    "discount": 61,
    "oldPrice": 82.0,
    "newPrice": 32.0,
    "currency": "RUB"
   },
   {
-   "id": 1191210,
-   "name": "Seek Girl Ⅲ",
+   "id": 456430,
+   "name": "Christmas Adventure: Candy Storm",
    "discount": 61,
    "oldPrice": 82.0,
    "newPrice": 32.0,
@@ -14035,14 +14027,6 @@
    "currency": "RUB"
   },
   {
-   "id": 1804610,
-   "name": "Recollection",
-   "discount": 61,
-   "oldPrice": 82.0,
-   "newPrice": 32.0,
-   "currency": "RUB"
-  },
-  {
    "id": 603260,
    "name": "The Cat Games",
    "discount": 61,
@@ -14051,8 +14035,24 @@
    "currency": "RUB"
   },
   {
+   "id": 1804610,
+   "name": "Recollection",
+   "discount": 61,
+   "oldPrice": 82.0,
+   "newPrice": 32.0,
+   "currency": "RUB"
+  },
+  {
    "id": 2954460,
    "name": "100 Crime Cats",
+   "discount": 61,
+   "oldPrice": 99.0,
+   "newPrice": 39.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 3141080,
+   "name": "100 Fantasy Cats",
    "discount": 61,
    "oldPrice": 99.0,
    "newPrice": 39.0,
@@ -14069,14 +14069,6 @@
   {
    "id": 2954560,
    "name": "100 Forest Cats",
-   "discount": 61,
-   "oldPrice": 99.0,
-   "newPrice": 39.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 3141080,
-   "name": "100 Fantasy Cats",
    "discount": 61,
    "oldPrice": 99.0,
    "newPrice": 39.0,
@@ -14179,6 +14171,14 @@
    "currency": "RUB"
   },
   {
+   "id": 2073470,
+   "name": "Kanjozoku Game レーサー Online Street Racing & Drift",
+   "discount": 60,
+   "oldPrice": 200.0,
+   "newPrice": 80.0,
+   "currency": "RUB"
+  },
+  {
    "id": 2323980,
    "name": "Dungeons & Jewels",
    "discount": 60,
@@ -14187,8 +14187,8 @@
    "currency": "RUB"
   },
   {
-   "id": 2073470,
-   "name": "Kanjozoku Game レーサー Online Street Racing & Drift",
+   "id": 3406800,
+   "name": "Monmusu Paradise ~Visitors~",
    "discount": 60,
    "oldPrice": 200.0,
    "newPrice": 80.0,
@@ -14205,14 +14205,6 @@
   {
    "id": 1146170,
    "name": "KingSim",
-   "discount": 60,
-   "oldPrice": 240.0,
-   "newPrice": 96.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 3707550,
-   "name": "Kevin Toms Football Star Manager",
    "discount": 60,
    "oldPrice": 240.0,
    "newPrice": 96.0,
@@ -14251,16 +14243,16 @@
    "currency": "RUB"
   },
   {
-   "id": 993780,
-   "name": "Jewel Match Solitaire Winterscapes",
+   "id": 783180,
+   "name": "Fairune Collection",
    "discount": 60,
    "oldPrice": 259.0,
    "newPrice": 103.0,
    "currency": "RUB"
   },
   {
-   "id": 783180,
-   "name": "Fairune Collection",
+   "id": 993780,
+   "name": "Jewel Match Solitaire Winterscapes",
    "discount": 60,
    "oldPrice": 259.0,
    "newPrice": 103.0,
@@ -14363,14 +14355,6 @@
    "currency": "RUB"
   },
   {
-   "id": 3451440,
-   "name": "Train Valley Origins",
-   "discount": 60,
-   "oldPrice": 360.0,
-   "newPrice": 144.0,
-   "currency": "RUB"
-  },
-  {
    "id": 1296360,
    "name": "Archvale",
    "discount": 60,
@@ -14387,8 +14371,8 @@
    "currency": "RUB"
   },
   {
-   "id": 1421320,
-   "name": "Lust Vessel",
+   "id": 3451440,
+   "name": "Train Valley Origins",
    "discount": 60,
    "oldPrice": 360.0,
    "newPrice": 144.0,
@@ -14419,16 +14403,16 @@
    "currency": "RUB"
   },
   {
-   "id": 1826060,
-   "name": "Night Loops",
+   "id": 1317020,
+   "name": "77p egg: Eggwife",
    "discount": 60,
    "oldPrice": 385.0,
    "newPrice": 154.0,
    "currency": "RUB"
   },
   {
-   "id": 1317020,
-   "name": "77p egg: Eggwife",
+   "id": 1826060,
+   "name": "Night Loops",
    "discount": 60,
    "oldPrice": 385.0,
    "newPrice": 154.0,
@@ -14445,6 +14429,14 @@
   {
    "id": 1036440,
    "name": "Kingdom Wars 2: Definitive Edition",
+   "discount": 60,
+   "oldPrice": 385.0,
+   "newPrice": 154.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 2591410,
+   "name": "Moose Miners",
    "discount": 60,
    "oldPrice": 385.0,
    "newPrice": 154.0,
@@ -14499,14 +14491,6 @@
    "currency": "RUB"
   },
   {
-   "id": 960690,
-   "name": "One Step From Eden",
-   "discount": 60,
-   "oldPrice": 435.0,
-   "newPrice": 174.0,
-   "currency": "RUB"
-  },
-  {
    "id": 1062110,
    "name": "UNSIGHTED",
    "discount": 60,
@@ -14515,16 +14499,16 @@
    "currency": "RUB"
   },
   {
-   "id": 427700,
-   "name": "Zwei: The Ilvard Insurrection",
+   "id": 960690,
+   "name": "One Step From Eden",
    "discount": 60,
    "oldPrice": 435.0,
    "newPrice": 174.0,
    "currency": "RUB"
   },
   {
-   "id": 1582510,
-   "name": "Mercenaries Blaze",
+   "id": 427700,
+   "name": "Zwei: The Ilvard Insurrection",
    "discount": 60,
    "oldPrice": 435.0,
    "newPrice": 174.0,
@@ -14547,6 +14531,14 @@
    "currency": "RUB"
   },
   {
+   "id": 1582510,
+   "name": "Mercenaries Blaze",
+   "discount": 60,
+   "oldPrice": 435.0,
+   "newPrice": 174.0,
+   "currency": "RUB"
+  },
+  {
    "id": 1213750,
    "name": "Fight Crab",
    "discount": 60,
@@ -14555,16 +14547,16 @@
    "currency": "RUB"
   },
   {
-   "id": 1195560,
-   "name": "Alek - The Lost Kingdom",
+   "id": 1094730,
+   "name": "Black Legend",
    "discount": 60,
    "oldPrice": 435.0,
    "newPrice": 174.0,
    "currency": "RUB"
   },
   {
-   "id": 1094730,
-   "name": "Black Legend",
+   "id": 1195560,
+   "name": "Alek - The Lost Kingdom",
    "discount": 60,
    "oldPrice": 435.0,
    "newPrice": 174.0,
@@ -14595,14 +14587,6 @@
    "currency": "RUB"
   },
   {
-   "id": 1763030,
-   "name": "Master Key",
-   "discount": 60,
-   "oldPrice": 460.0,
-   "newPrice": 184.0,
-   "currency": "RUB"
-  },
-  {
    "id": 835430,
    "name": "La-Mulana 2",
    "discount": 60,
@@ -14611,24 +14595,16 @@
    "currency": "RUB"
   },
   {
-   "id": 1449330,
-   "name": "DRINK BAR MAID -REGRESSION-",
-   "discount": 60,
-   "oldPrice": 472.0,
-   "newPrice": 188.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 1301520,
-   "name": "Wrestledunk Sports",
+   "id": 3524750,
+   "name": "Tabletop Game Shop Simulator",
    "discount": 60,
    "oldPrice": 490.0,
    "newPrice": 196.0,
    "currency": "RUB"
   },
   {
-   "id": 3524750,
-   "name": "Tabletop Game Shop Simulator",
+   "id": 4070920,
+   "name": "FRESHMAN",
    "discount": 60,
    "oldPrice": 490.0,
    "newPrice": 196.0,
@@ -14643,8 +14619,8 @@
    "currency": "RUB"
   },
   {
-   "id": 4070920,
-   "name": "FRESHMAN",
+   "id": 1301520,
+   "name": "Wrestledunk Sports",
    "discount": 60,
    "oldPrice": 490.0,
    "newPrice": 196.0,
@@ -14707,16 +14683,16 @@
    "currency": "RUB"
   },
   {
-   "id": 610380,
-   "name": "Ratty Catty",
+   "id": 2843190,
+   "name": "Camper Van: Make it Home",
    "discount": 60,
    "oldPrice": 550.0,
    "newPrice": 220.0,
    "currency": "RUB"
   },
   {
-   "id": 2843190,
-   "name": "Camper Van: Make it Home",
+   "id": 610380,
+   "name": "Ratty Catty",
    "discount": 60,
    "oldPrice": 550.0,
    "newPrice": 220.0,
@@ -14733,6 +14709,14 @@
   {
    "id": 2646300,
    "name": "Princess Knight's Mission ~ Anna's Marvelous Adventures ~",
+   "discount": 60,
+   "oldPrice": 550.0,
+   "newPrice": 220.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 1016180,
+   "name": "Terror of Hemasaurus",
    "discount": 60,
    "oldPrice": 550.0,
    "newPrice": 220.0,
@@ -14915,6 +14899,14 @@
    "currency": "RUB"
   },
   {
+   "id": 2350270,
+   "name": "Primal Planet",
+   "discount": 60,
+   "oldPrice": 710.0,
+   "newPrice": 284.0,
+   "currency": "RUB"
+  },
+  {
    "id": 405900,
    "name": "Disgaea PC",
    "discount": 60,
@@ -14925,14 +14917,6 @@
   {
    "id": 1772830,
    "name": "Rusted Moss",
-   "discount": 60,
-   "oldPrice": 710.0,
-   "newPrice": 284.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 2350270,
-   "name": "Primal Planet",
    "discount": 60,
    "oldPrice": 710.0,
    "newPrice": 284.0,
@@ -14987,14 +14971,6 @@
    "currency": "RUB"
   },
   {
-   "id": 3632200,
-   "name": "Naughty MILF casting: Porn Star VR",
-   "discount": 60,
-   "oldPrice": 710.0,
-   "newPrice": 284.0,
-   "currency": "RUB"
-  },
-  {
    "id": 2546690,
    "name": "Tram Simulator Urban Transit",
    "discount": 60,
@@ -15011,16 +14987,16 @@
    "currency": "RUB"
   },
   {
-   "id": 1307560,
-   "name": "DEMON'S SWORD SNAKES ～呪い蛇の甘き夢～",
+   "id": 3632200,
+   "name": "Naughty MILF casting: Porn Star VR",
    "discount": 60,
-   "oldPrice": 726.0,
-   "newPrice": 290.0,
+   "oldPrice": 710.0,
+   "newPrice": 284.0,
    "currency": "RUB"
   },
   {
-   "id": 1500110,
-   "name": "KNIGHT SLAVE",
+   "id": 1307560,
+   "name": "DEMON'S SWORD SNAKES ～呪い蛇の甘き夢～",
    "discount": 60,
    "oldPrice": 726.0,
    "newPrice": 290.0,
@@ -15219,14 +15195,6 @@
    "currency": "RUB"
   },
   {
-   "id": 1965370,
-   "name": "MAGICAL ANGEL FAIRY HEART",
-   "discount": 60,
-   "oldPrice": 1063.33,
-   "newPrice": 425.33,
-   "currency": "RUB"
-  },
-  {
    "id": 2305840,
    "name": "Cat Quest III",
    "discount": 60,
@@ -15323,16 +15291,16 @@
    "currency": "RUB"
   },
   {
-   "id": 1623070,
-   "name": "Master of Magic",
+   "id": 306760,
+   "name": "Obduction",
    "discount": 60,
    "oldPrice": 1300.0,
    "newPrice": 520.0,
    "currency": "RUB"
   },
   {
-   "id": 306760,
-   "name": "Obduction",
+   "id": 1623070,
+   "name": "Master of Magic",
    "discount": 60,
    "oldPrice": 1300.0,
    "newPrice": 520.0,
@@ -15563,6 +15531,14 @@
    "currency": "RUB"
   },
   {
+   "id": 3266090,
+   "name": "IT Specialist Simulator",
+   "discount": 56,
+   "oldPrice": 880.0,
+   "newPrice": 383.4,
+   "currency": "RUB"
+  },
+  {
    "id": 705290,
    "name": "Strange Telephone",
    "discount": 55,
@@ -15587,16 +15563,16 @@
    "currency": "RUB"
   },
   {
-   "id": 3066910,
-   "name": "SEX Massage 2 🔞",
+   "id": 3094840,
+   "name": "Lust in Space 🔞🪐",
    "discount": 55,
    "oldPrice": 280.0,
    "newPrice": 126.0,
    "currency": "RUB"
   },
   {
-   "id": 3094840,
-   "name": "Lust in Space 🔞🪐",
+   "id": 3066910,
+   "name": "SEX Massage 2 🔞",
    "discount": 55,
    "oldPrice": 280.0,
    "newPrice": 126.0,
@@ -15619,6 +15595,14 @@
    "currency": "RUB"
   },
   {
+   "id": 2285630,
+   "name": "Survivors of the Dawn",
+   "discount": 55,
+   "oldPrice": 320.0,
+   "newPrice": 144.0,
+   "currency": "RUB"
+  },
+  {
    "id": 3133020,
    "name": "Козирама",
    "discount": 55,
@@ -15632,6 +15616,14 @@
    "discount": 55,
    "oldPrice": 350.0,
    "newPrice": 157.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 3504780,
+   "name": "Wildgate",
+   "discount": 55,
+   "oldPrice": 366.0,
+   "newPrice": 164.0,
    "currency": "RUB"
   },
   {
@@ -15707,14 +15699,6 @@
    "currency": "RUB"
   },
   {
-   "id": 1069160,
-   "name": "SKALD: Against the Black Priory",
-   "discount": 55,
-   "oldPrice": 550.0,
-   "newPrice": 247.0,
-   "currency": "RUB"
-  },
-  {
    "id": 3718550,
    "name": "Don’t Tell Mom: I Fed My Stepsister 💦😳",
    "discount": 55,
@@ -15723,8 +15707,8 @@
    "currency": "RUB"
   },
   {
-   "id": 1750030,
-   "name": "Post Trauma",
+   "id": 1069160,
+   "name": "SKALD: Against the Black Priory",
    "discount": 55,
    "oldPrice": 550.0,
    "newPrice": 247.0,
@@ -15733,6 +15717,14 @@
   {
    "id": 3172290,
    "name": "Milfy Way: Space Orgasm 🪐🔞",
+   "discount": 55,
+   "oldPrice": 550.0,
+   "newPrice": 247.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 1750030,
+   "name": "Post Trauma",
    "discount": 55,
    "oldPrice": 550.0,
    "newPrice": 247.0,
@@ -15907,8 +15899,8 @@
    "currency": "RUB"
   },
   {
-   "id": 5068360,
-   "name": "Chained Parkour Together",
+   "id": 4888720,
+   "name": "Zombie City Together",
    "discount": 51,
    "oldPrice": 51.0,
    "newPrice": 25.0,
@@ -15979,16 +15971,16 @@
    "currency": "RUB"
   },
   {
-   "id": 2356500,
-   "name": "Travellin Cats in Bali",
+   "id": 4104530,
+   "name": "No, I'm not a Femboy",
    "discount": 50,
    "oldPrice": 42.0,
    "newPrice": 21.0,
    "currency": "RUB"
   },
   {
-   "id": 1069740,
-   "name": "Seen",
+   "id": 2356500,
+   "name": "Travellin Cats in Bali",
    "discount": 50,
    "oldPrice": 42.0,
    "newPrice": 21.0,
@@ -16011,22 +16003,6 @@
    "currency": "RUB"
   },
   {
-   "id": 4104530,
-   "name": "No, I'm not a Femboy",
-   "discount": 50,
-   "oldPrice": 42.0,
-   "newPrice": 21.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 3836960,
-   "name": "Встреча Бар",
-   "discount": 50,
-   "oldPrice": 42.0,
-   "newPrice": 21.0,
-   "currency": "RUB"
-  },
-  {
    "id": 2776570,
    "name": "Travellin Cats in Germany",
    "discount": 50,
@@ -16043,24 +16019,8 @@
    "currency": "RUB"
   },
   {
-   "id": 2485180,
-   "name": "Travellin Cats in Georgia",
-   "discount": 50,
-   "oldPrice": 42.0,
-   "newPrice": 21.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 1031920,
-   "name": "Симулятор Сидения у Подъезда",
-   "discount": 50,
-   "oldPrice": 42.0,
-   "newPrice": 21.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 1206700,
-   "name": "ВЗЛОМ ЖОПЫ",
+   "id": 1069740,
+   "name": "Seen",
    "discount": 50,
    "oldPrice": 42.0,
    "newPrice": 21.0,
@@ -16075,16 +16035,40 @@
    "currency": "RUB"
   },
   {
-   "id": 1260390,
-   "name": "Hentai Furry",
+   "id": 2485180,
+   "name": "Travellin Cats in Georgia",
    "discount": 50,
    "oldPrice": 42.0,
    "newPrice": 21.0,
    "currency": "RUB"
   },
   {
-   "id": 1395560,
-   "name": "Kandidatos",
+   "id": 1206700,
+   "name": "ВЗЛОМ ЖОПЫ",
+   "discount": 50,
+   "oldPrice": 42.0,
+   "newPrice": 21.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 3836960,
+   "name": "Встреча Бар",
+   "discount": 50,
+   "oldPrice": 42.0,
+   "newPrice": 21.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 939620,
+   "name": "Pleasure Puzzle:Portrait 趣拼拼：肖像画",
+   "discount": 50,
+   "oldPrice": 42.0,
+   "newPrice": 21.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 1260390,
+   "name": "Hentai Furry",
    "discount": 50,
    "oldPrice": 42.0,
    "newPrice": 21.0,
@@ -16101,6 +16085,30 @@
   {
    "id": 873190,
    "name": "ЕСТЬ ДВА СТУЛА",
+   "discount": 50,
+   "oldPrice": 42.0,
+   "newPrice": 21.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 1190110,
+   "name": "H-SNIPER: Middle East",
+   "discount": 50,
+   "oldPrice": 42.0,
+   "newPrice": 21.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 1031920,
+   "name": "Симулятор Сидения у Подъезда",
+   "discount": 50,
+   "oldPrice": 42.0,
+   "newPrice": 21.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 630060,
+   "name": "寇莎梅特：困世迷情 Consummate:Missing World",
    "discount": 50,
    "oldPrice": 42.0,
    "newPrice": 21.0,
@@ -16163,6 +16171,22 @@
    "currency": "RUB"
   },
   {
+   "id": 2001570,
+   "name": "Yakiniku simulator",
+   "discount": 50,
+   "oldPrice": 133.0,
+   "newPrice": 66.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 1975670,
+   "name": "White Lavender",
+   "discount": 50,
+   "oldPrice": 133.0,
+   "newPrice": 66.0,
+   "currency": "RUB"
+  },
+  {
    "id": 2141770,
    "name": "URBO",
    "discount": 50,
@@ -16203,6 +16227,14 @@
    "currency": "RUB"
   },
   {
+   "id": 3682700,
+   "name": "Girls, I just want to get paid!",
+   "discount": 50,
+   "oldPrice": 165.0,
+   "newPrice": 82.0,
+   "currency": "RUB"
+  },
+  {
    "id": 259680,
    "name": "Tales of Maj'Eyal",
    "discount": 50,
@@ -16227,19 +16259,19 @@
    "currency": "RUB"
   },
   {
-   "id": 3488840,
-   "name": "Cats Are Money",
+   "id": 63710,
+   "name": "BIT.TRIP RUNNER",
    "discount": 50,
    "oldPrice": 199.0,
    "newPrice": 99.0,
    "currency": "RUB"
   },
   {
-   "id": 3421300,
-   "name": "Lyca",
+   "id": 3488840,
+   "name": "Cats Are Money",
    "discount": 50,
-   "oldPrice": 200.0,
-   "newPrice": 100.0,
+   "oldPrice": 199.0,
+   "newPrice": 99.0,
    "currency": "RUB"
   },
   {
@@ -16251,8 +16283,8 @@
    "currency": "RUB"
   },
   {
-   "id": 2372870,
-   "name": "The Black Within",
+   "id": 3421300,
+   "name": "Lyca",
    "discount": 50,
    "oldPrice": 200.0,
    "newPrice": 100.0,
@@ -16269,6 +16301,14 @@
   {
    "id": 2590410,
    "name": "Furry Necromancer 💀",
+   "discount": 50,
+   "oldPrice": 200.0,
+   "newPrice": 100.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 1290330,
+   "name": "Time Wasters",
    "discount": 50,
    "oldPrice": 200.0,
    "newPrice": 100.0,
@@ -16299,6 +16339,14 @@
    "currency": "RUB"
   },
   {
+   "id": 4567510,
+   "name": "Potato Simulato: Together Co-op",
+   "discount": 50,
+   "oldPrice": 240.0,
+   "newPrice": 120.0,
+   "currency": "RUB"
+  },
+  {
    "id": 4962010,
    "name": "Mall: Tidy Up Together",
    "discount": 50,
@@ -16307,8 +16355,16 @@
    "currency": "RUB"
   },
   {
-   "id": 634180,
-   "name": "Darkarta: A Broken Heart's Quest Standard Edition",
+   "id": 3988670,
+   "name": "Electronics Store Simulator",
+   "discount": 50,
+   "oldPrice": 240.0,
+   "newPrice": 120.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 4928470,
+   "name": "Love in Another World",
    "discount": 50,
    "oldPrice": 240.0,
    "newPrice": 120.0,
@@ -16323,24 +16379,16 @@
    "currency": "RUB"
   },
   {
-   "id": 4848340,
-   "name": "Смертоносный Воин",
-   "discount": 50,
-   "oldPrice": 245.0,
-   "newPrice": 122.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 965590,
-   "name": "Sagrada",
+   "id": 1851280,
+   "name": "Samurai Bringer",
    "discount": 50,
    "oldPrice": 259.0,
    "newPrice": 129.0,
    "currency": "RUB"
   },
   {
-   "id": 1851280,
-   "name": "Samurai Bringer",
+   "id": 965590,
+   "name": "Sagrada",
    "discount": 50,
    "oldPrice": 259.0,
    "newPrice": 129.0,
@@ -16427,14 +16475,6 @@
    "currency": "RUB"
   },
   {
-   "id": 386260,
-   "name": "Microcosmum: survival of cells",
-   "discount": 50,
-   "oldPrice": 320.0,
-   "newPrice": 160.0,
-   "currency": "RUB"
-  },
-  {
    "id": 1918040,
    "name": "Army of Ruin",
    "discount": 50,
@@ -16451,16 +16491,8 @@
    "currency": "RUB"
   },
   {
-   "id": 2225800,
-   "name": "3х9 Царство: Дорога приключений",
-   "discount": 50,
-   "oldPrice": 320.0,
-   "newPrice": 160.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 4335540,
-   "name": "Lepidarium",
+   "id": 386260,
+   "name": "Microcosmum: survival of cells",
    "discount": 50,
    "oldPrice": 320.0,
    "newPrice": 160.0,
@@ -16475,8 +16507,8 @@
    "currency": "RUB"
   },
   {
-   "id": 2951420,
-   "name": "Jin Ping Mei",
+   "id": 2225800,
+   "name": "3х9 Царство: Дорога приключений",
    "discount": 50,
    "oldPrice": 320.0,
    "newPrice": 160.0,
@@ -16523,14 +16555,6 @@
    "currency": "RUB"
   },
   {
-   "id": 778390,
-   "name": "Corpse Party: Book of Shadows",
-   "discount": 50,
-   "oldPrice": 360.0,
-   "newPrice": 180.0,
-   "currency": "RUB"
-  },
-  {
    "id": 1608640,
    "name": "OTXO",
    "discount": 50,
@@ -16547,8 +16571,8 @@
    "currency": "RUB"
   },
   {
-   "id": 1954160,
-   "name": "To Pixelia",
+   "id": 778390,
+   "name": "Corpse Party: Book of Shadows",
    "discount": 50,
    "oldPrice": 360.0,
    "newPrice": 180.0,
@@ -16603,6 +16627,14 @@
    "currency": "RUB"
   },
   {
+   "id": 994340,
+   "name": "Cat and Ghostly Road",
+   "discount": 50,
+   "oldPrice": 385.0,
+   "newPrice": 192.0,
+   "currency": "RUB"
+  },
+  {
    "id": 4024600,
    "name": "Pyramidion",
    "discount": 50,
@@ -16627,6 +16659,14 @@
    "currency": "RUB"
   },
   {
+   "id": 1804720,
+   "name": "Gates of Troy",
+   "discount": 50,
+   "oldPrice": 385.0,
+   "newPrice": 192.0,
+   "currency": "RUB"
+  },
+  {
    "id": 2401460,
    "name": "Tamas Awakening",
    "discount": 50,
@@ -16643,8 +16683,8 @@
    "currency": "RUB"
   },
   {
-   "id": 1804720,
-   "name": "Gates of Troy",
+   "id": 1692060,
+   "name": "Bad Dream: Stories",
    "discount": 50,
    "oldPrice": 385.0,
    "newPrice": 192.0,
@@ -16653,14 +16693,6 @@
   {
    "id": 1033450,
    "name": "Treasure chest Corps-結界を維持するため、魔物を退治した",
-   "discount": 50,
-   "oldPrice": 385.0,
-   "newPrice": 192.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 994340,
-   "name": "Cat and Ghostly Road",
    "discount": 50,
    "oldPrice": 385.0,
    "newPrice": 192.0,
@@ -16688,22 +16720,6 @@
    "discount": 50,
    "oldPrice": 399.0,
    "newPrice": 199.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 3391510,
-   "name": "Island Market Simulator",
-   "discount": 50,
-   "oldPrice": 399.0,
-   "newPrice": 199.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 594050,
-   "name": "Red Alliance",
-   "discount": 50,
-   "oldPrice": 400.0,
-   "newPrice": 200.0,
    "currency": "RUB"
   },
   {
@@ -16741,6 +16757,14 @@
   {
    "id": 1970980,
    "name": "Warlord: Britannia",
+   "discount": 50,
+   "oldPrice": 435.0,
+   "newPrice": 217.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 1066180,
+   "name": "Crisis Brigade 2 reloaded",
    "discount": 50,
    "oldPrice": 435.0,
    "newPrice": 217.0,
@@ -16789,14 +16813,6 @@
   {
    "id": 2901060,
    "name": "My Demon Family",
-   "discount": 50,
-   "oldPrice": 460.0,
-   "newPrice": 230.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 1108680,
-   "name": "Monster Girl Fantasy 2: Exposed",
    "discount": 50,
    "oldPrice": 460.0,
    "newPrice": 230.0,
@@ -16859,6 +16875,14 @@
    "currency": "RUB"
   },
   {
+   "id": 2865670,
+   "name": "JETRUNNER",
+   "discount": 50,
+   "oldPrice": 465.0,
+   "newPrice": 232.0,
+   "currency": "RUB"
+  },
+  {
    "id": 476420,
    "name": "Heart of Crown PC",
    "discount": 50,
@@ -16867,8 +16891,8 @@
    "currency": "RUB"
   },
   {
-   "id": 2865670,
-   "name": "JETRUNNER",
+   "id": 284050,
+   "name": "Sanitarium",
    "discount": 50,
    "oldPrice": 465.0,
    "newPrice": 232.0,
@@ -16883,14 +16907,6 @@
    "currency": "RUB"
   },
   {
-   "id": 570970,
-   "name": "ARENA an Age of Barbarians story",
-   "discount": 50,
-   "oldPrice": 465.0,
-   "newPrice": 232.0,
-   "currency": "RUB"
-  },
-  {
    "id": 1849820,
    "name": "Telepath Tactics Liberated",
    "discount": 50,
@@ -16899,16 +16915,16 @@
    "currency": "RUB"
   },
   {
-   "id": 2845090,
-   "name": "The Last FARMER",
+   "id": 3126470,
+   "name": "Ice World",
    "discount": 50,
    "oldPrice": 490.0,
    "newPrice": 245.0,
    "currency": "RUB"
   },
   {
-   "id": 3126470,
-   "name": "Ice World",
+   "id": 2845090,
+   "name": "The Last FARMER",
    "discount": 50,
    "oldPrice": 490.0,
    "newPrice": 245.0,
@@ -16963,16 +16979,8 @@
    "currency": "RUB"
   },
   {
-   "id": 1342690,
-   "name": "Radiolight",
-   "discount": 50,
-   "oldPrice": 550.0,
-   "newPrice": 275.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 1668290,
-   "name": "Dungeons of Aether",
+   "id": 1705140,
+   "name": "Final Profit: A Shop RPG",
    "discount": 50,
    "oldPrice": 550.0,
    "newPrice": 275.0,
@@ -17003,6 +17011,22 @@
    "currency": "RUB"
   },
   {
+   "id": 2950120,
+   "name": "Sex Wishes 🔮",
+   "discount": 50,
+   "oldPrice": 550.0,
+   "newPrice": 275.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 1342690,
+   "name": "Radiolight",
+   "discount": 50,
+   "oldPrice": 550.0,
+   "newPrice": 275.0,
+   "currency": "RUB"
+  },
+  {
    "id": 427250,
    "name": "8-Bit Armies",
    "discount": 50,
@@ -17013,6 +17037,14 @@
   {
    "id": 2315430,
    "name": "The Executive - Movie Industry Tycoon",
+   "discount": 50,
+   "oldPrice": 550.0,
+   "newPrice": 275.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 1668290,
+   "name": "Dungeons of Aether",
    "discount": 50,
    "oldPrice": 550.0,
    "newPrice": 275.0,
@@ -17043,11 +17075,27 @@
    "currency": "RUB"
   },
   {
+   "id": 3613050,
+   "name": "Gravebound",
+   "discount": 50,
+   "oldPrice": 550.0,
+   "newPrice": 275.0,
+   "currency": "RUB"
+  },
+  {
    "id": 1452250,
    "name": "Underground Garage",
    "discount": 50,
    "oldPrice": 550.0,
    "newPrice": 275.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 2203590,
+   "name": "Tune in to the show Part 1",
+   "discount": 50,
+   "oldPrice": 555.0,
+   "newPrice": 277.0,
    "currency": "RUB"
   },
   {
@@ -17163,6 +17211,14 @@
    "currency": "RUB"
   },
   {
+   "id": 2109270,
+   "name": "Preserve",
+   "discount": 50,
+   "oldPrice": 600.0,
+   "newPrice": 300.0,
+   "currency": "RUB"
+  },
+  {
    "id": 2680330,
    "name": "HunterX: code name T",
    "discount": 50,
@@ -17267,16 +17323,16 @@
    "currency": "RUB"
   },
   {
-   "id": 538680,
-   "name": "The Legend of Heroes: Trails of Cold Steel",
+   "id": 748490,
+   "name": "The Legend of Heroes: Trails of Cold Steel II",
    "discount": 50,
    "oldPrice": 699.0,
    "newPrice": 349.0,
    "currency": "RUB"
   },
   {
-   "id": 748490,
-   "name": "The Legend of Heroes: Trails of Cold Steel II",
+   "id": 538680,
+   "name": "The Legend of Heroes: Trails of Cold Steel",
    "discount": 50,
    "oldPrice": 699.0,
    "newPrice": 349.0,
@@ -17315,22 +17371,6 @@
    "currency": "RUB"
   },
   {
-   "id": 2533600,
-   "name": "Bloodthief",
-   "discount": 50,
-   "oldPrice": 710.0,
-   "newPrice": 355.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 418340,
-   "name": "RWBY: Grimm Eclipse",
-   "discount": 50,
-   "oldPrice": 710.0,
-   "newPrice": 355.0,
-   "currency": "RUB"
-  },
-  {
    "id": 1675830,
    "name": "1000xRESIST",
    "discount": 50,
@@ -17339,8 +17379,8 @@
    "currency": "RUB"
   },
   {
-   "id": 1614440,
-   "name": "Bō: Path of the Teal Lotus",
+   "id": 2533600,
+   "name": "Bloodthief",
    "discount": 50,
    "oldPrice": 710.0,
    "newPrice": 355.0,
@@ -17349,6 +17389,14 @@
   {
    "id": 2059670,
    "name": "Moss II VR",
+   "discount": 50,
+   "oldPrice": 710.0,
+   "newPrice": 355.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 1614440,
+   "name": "Bō: Path of the Teal Lotus",
    "discount": 50,
    "oldPrice": 710.0,
    "newPrice": 355.0,
@@ -17371,8 +17419,8 @@
    "currency": "RUB"
   },
   {
-   "id": 1546310,
-   "name": "El Paso, Elsewhere",
+   "id": 418340,
+   "name": "RWBY: Grimm Eclipse",
    "discount": 50,
    "oldPrice": 710.0,
    "newPrice": 355.0,
@@ -17387,16 +17435,8 @@
    "currency": "RUB"
   },
   {
-   "id": 1984790,
-   "name": "Drago Noka",
-   "discount": 50,
-   "oldPrice": 710.0,
-   "newPrice": 355.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 868520,
-   "name": "killer7",
+   "id": 1911940,
+   "name": "Twilight Monk",
    "discount": 50,
    "oldPrice": 710.0,
    "newPrice": 355.0,
@@ -17411,8 +17451,8 @@
    "currency": "RUB"
   },
   {
-   "id": 1911940,
-   "name": "Twilight Monk",
+   "id": 868520,
+   "name": "killer7",
    "discount": 50,
    "oldPrice": 710.0,
    "newPrice": 355.0,
@@ -17451,14 +17491,6 @@
    "currency": "RUB"
   },
   {
-   "id": 409870,
-   "name": "Phantom Brave PC",
-   "discount": 50,
-   "oldPrice": 710.0,
-   "newPrice": 355.0,
-   "currency": "RUB"
-  },
-  {
    "id": 2281940,
    "name": "The Mobius Machine",
    "discount": 50,
@@ -17467,8 +17499,16 @@
    "currency": "RUB"
   },
   {
-   "id": 2914050,
-   "name": "Jugs Bay",
+   "id": 1546310,
+   "name": "El Paso, Elsewhere",
+   "discount": 50,
+   "oldPrice": 710.0,
+   "newPrice": 355.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 409870,
+   "name": "Phantom Brave PC",
    "discount": 50,
    "oldPrice": 710.0,
    "newPrice": 355.0,
@@ -17491,8 +17531,8 @@
    "currency": "RUB"
   },
   {
-   "id": 1981160,
-   "name": "BANCHOU TACTICS",
+   "id": 2914050,
+   "name": "Jugs Bay",
    "discount": 50,
    "oldPrice": 710.0,
    "newPrice": 355.0,
@@ -17501,6 +17541,22 @@
   {
    "id": 2336760,
    "name": "Immortal Hunters",
+   "discount": 50,
+   "oldPrice": 710.0,
+   "newPrice": 355.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 1981160,
+   "name": "BANCHOU TACTICS",
+   "discount": 50,
+   "oldPrice": 710.0,
+   "newPrice": 355.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 1984790,
+   "name": "Drago Noka",
    "discount": 50,
    "oldPrice": 710.0,
    "newPrice": 355.0,
@@ -17525,14 +17581,6 @@
   {
    "id": 2735580,
    "name": "Netherworld Covenant",
-   "discount": 50,
-   "oldPrice": 749.0,
-   "newPrice": 374.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 347800,
-   "name": "Ghost Song",
    "discount": 50,
    "oldPrice": 749.0,
    "newPrice": 374.0,
@@ -17619,16 +17667,16 @@
    "currency": "RUB"
   },
   {
-   "id": 1497460,
-   "name": "Wheel World",
+   "id": 1174460,
+   "name": "Poker Club",
    "discount": 50,
    "oldPrice": 849.0,
    "newPrice": 424.0,
    "currency": "RUB"
   },
   {
-   "id": 1174460,
-   "name": "Poker Club",
+   "id": 1497460,
+   "name": "Wheel World",
    "discount": 50,
    "oldPrice": 849.0,
    "newPrice": 424.0,
@@ -17683,14 +17731,6 @@
    "currency": "RUB"
   },
   {
-   "id": 342940,
-   "name": "Project: Gorgon",
-   "discount": 50,
-   "oldPrice": 880.0,
-   "newPrice": 440.0,
-   "currency": "RUB"
-  },
-  {
    "id": 2168260,
    "name": "Forgotten Seas",
    "discount": 50,
@@ -17699,8 +17739,8 @@
    "currency": "RUB"
   },
   {
-   "id": 3340330,
-   "name": "Lazy Angel Mika",
+   "id": 342940,
+   "name": "Project: Gorgon",
    "discount": 50,
    "oldPrice": 880.0,
    "newPrice": 440.0,
@@ -17709,6 +17749,14 @@
   {
    "id": 2374590,
    "name": "Sugar Sweet Temptation",
+   "discount": 50,
+   "oldPrice": 880.0,
+   "newPrice": 440.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 3340330,
+   "name": "Lazy Angel Mika",
    "discount": 50,
    "oldPrice": 880.0,
    "newPrice": 440.0,
@@ -17741,14 +17789,6 @@
   {
    "id": 2507820,
    "name": "Bloodgrounds",
-   "discount": 50,
-   "oldPrice": 899.0,
-   "newPrice": 449.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 743940,
-   "name": "Together We Live",
    "discount": 50,
    "oldPrice": 899.0,
    "newPrice": 449.0,
@@ -17795,16 +17835,16 @@
    "currency": "RUB"
   },
   {
-   "id": 1857090,
-   "name": "Norland",
+   "id": 2489330,
+   "name": "Whiskerwood",
    "discount": 50,
    "oldPrice": 999.0,
    "newPrice": 499.0,
    "currency": "RUB"
   },
   {
-   "id": 2489330,
-   "name": "Whiskerwood",
+   "id": 1857090,
+   "name": "Norland",
    "discount": 50,
    "oldPrice": 999.0,
    "newPrice": 499.0,
@@ -17819,16 +17859,16 @@
    "currency": "RUB"
   },
   {
-   "id": 1700870,
-   "name": "Clanfolk",
+   "id": 1498130,
+   "name": "Tank Squad",
    "discount": 50,
    "oldPrice": 999.0,
    "newPrice": 499.0,
    "currency": "RUB"
   },
   {
-   "id": 1498130,
-   "name": "Tank Squad",
+   "id": 1700870,
+   "name": "Clanfolk",
    "discount": 50,
    "oldPrice": 999.0,
    "newPrice": 499.0,
@@ -17915,16 +17955,16 @@
    "currency": "RUB"
   },
   {
-   "id": 383980,
-   "name": "Rivals of Aether",
+   "id": 1920780,
+   "name": "Stray Gods: The Roleplaying Musical",
    "discount": 50,
    "oldPrice": 1100.0,
    "newPrice": 550.0,
    "currency": "RUB"
   },
   {
-   "id": 1920780,
-   "name": "Stray Gods: The Roleplaying Musical",
+   "id": 383980,
+   "name": "Rivals of Aether",
    "discount": 50,
    "oldPrice": 1100.0,
    "newPrice": 550.0,
@@ -17979,14 +18019,6 @@
    "currency": "RUB"
   },
   {
-   "id": 1617220,
-   "name": "Thirsty Suitors",
-   "discount": 50,
-   "oldPrice": 1269.0,
-   "newPrice": 634.0,
-   "currency": "RUB"
-  },
-  {
    "id": 2495100,
    "name": "Hello Kitty Island Adventure",
    "discount": 50,
@@ -17995,16 +18027,16 @@
    "currency": "RUB"
   },
   {
-   "id": 803600,
-   "name": "Disgaea 5 Complete",
+   "id": 579180,
+   "name": "Ys VIII: Lacrimosa of DANA",
    "discount": 50,
    "oldPrice": 1300.0,
    "newPrice": 650.0,
    "currency": "RUB"
   },
   {
-   "id": 579180,
-   "name": "Ys VIII: Lacrimosa of DANA",
+   "id": 803600,
+   "name": "Disgaea 5 Complete",
    "discount": 50,
    "oldPrice": 1300.0,
    "newPrice": 650.0,
@@ -18291,6 +18323,14 @@
    "currency": "RUB"
   },
   {
+   "id": 1383570,
+   "name": "Ballex²: The Hanging Gardens",
+   "discount": 45,
+   "oldPrice": 360.0,
+   "newPrice": 198.0,
+   "currency": "RUB"
+  },
+  {
    "id": 4242290,
    "name": "SPITE: Отнять у босса жену, сестру и мать",
    "discount": 45,
@@ -18357,14 +18397,6 @@
   {
    "id": 2163330,
    "name": "Yet Another Zombie Survivors",
-   "discount": 45,
-   "oldPrice": 550.0,
-   "newPrice": 302.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 3339330,
-   "name": "Junkyard Builder",
    "discount": 45,
    "oldPrice": 550.0,
    "newPrice": 302.0,
@@ -18563,14 +18595,6 @@
    "currency": "RUB"
   },
   {
-   "id": 3761580,
-   "name": "YGGDRA REFRAIN",
-   "discount": 42,
-   "oldPrice": 510.0,
-   "newPrice": 294.0,
-   "currency": "RUB"
-  },
-  {
    "id": 3636060,
    "name": "RogueDiceR",
    "discount": 42,
@@ -18619,6 +18643,14 @@
    "currency": "RUB"
   },
   {
+   "id": 4807960,
+   "name": "Square Dungeon 2: Обновленная версия",
+   "discount": 41,
+   "oldPrice": 200.0,
+   "newPrice": 118.0,
+   "currency": "RUB"
+  },
+  {
    "id": 1845670,
    "name": "Islands of the Caliph",
    "discount": 41,
@@ -18659,16 +18691,16 @@
    "currency": "RUB"
   },
   {
-   "id": 3799100,
-   "name": "SIDE EFFECTS",
+   "id": 3769130,
+   "name": "Keep on Mining!",
    "discount": 40,
    "oldPrice": 200.0,
    "newPrice": 120.0,
    "currency": "RUB"
   },
   {
-   "id": 3769130,
-   "name": "Keep on Mining!",
+   "id": 3799100,
+   "name": "SIDE EFFECTS",
    "discount": 40,
    "oldPrice": 200.0,
    "newPrice": 120.0,
@@ -18725,14 +18757,6 @@
   {
    "id": 5271830,
    "name": "The Lost Tapes 18+",
-   "discount": 40,
-   "oldPrice": 240.0,
-   "newPrice": 144.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 3358360,
-   "name": "Motorcycle Night Ride",
    "discount": 40,
    "oldPrice": 240.0,
    "newPrice": 144.0,
@@ -18835,6 +18859,14 @@
    "currency": "RUB"
   },
   {
+   "id": 5595710,
+   "name": "Charmbound",
+   "discount": 40,
+   "oldPrice": 320.0,
+   "newPrice": 192.0,
+   "currency": "RUB"
+  },
+  {
    "id": 5550300,
    "name": "Shear Debt",
    "discount": 40,
@@ -18875,6 +18907,14 @@
    "currency": "RUB"
   },
   {
+   "id": 5487290,
+   "name": "Sort the Creatures",
+   "discount": 40,
+   "oldPrice": 360.0,
+   "newPrice": 216.0,
+   "currency": "RUB"
+  },
+  {
    "id": 1522930,
    "name": "Transiruby",
    "discount": 40,
@@ -18885,6 +18925,14 @@
   {
    "id": 1390350,
    "name": "Webbed",
+   "discount": 40,
+   "oldPrice": 385.0,
+   "newPrice": 231.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 4713810,
+   "name": "イライザの秘薬",
    "discount": 40,
    "oldPrice": 385.0,
    "newPrice": 231.0,
@@ -18963,16 +19011,16 @@
    "currency": "RUB"
   },
   {
-   "id": 3098070,
-   "name": "Cinema Simulator 2027",
+   "id": 3213850,
+   "name": "gogh: Focus with Your Avatar",
    "discount": 40,
    "oldPrice": 460.0,
    "newPrice": 276.0,
    "currency": "RUB"
   },
   {
-   "id": 3213850,
-   "name": "gogh: Focus with Your Avatar",
+   "id": 3098070,
+   "name": "Cinema Simulator 2027",
    "discount": 40,
    "oldPrice": 460.0,
    "newPrice": 276.0,
@@ -18995,16 +19043,16 @@
    "currency": "RUB"
   },
   {
-   "id": 2413950,
-   "name": "Final Sentence",
+   "id": 587110,
+   "name": "Ys: Memories of Celceta",
    "discount": 40,
    "oldPrice": 465.0,
    "newPrice": 279.0,
    "currency": "RUB"
   },
   {
-   "id": 587110,
-   "name": "Ys: Memories of Celceta",
+   "id": 2413950,
+   "name": "Final Sentence",
    "discount": 40,
    "oldPrice": 465.0,
    "newPrice": 279.0,
@@ -19235,14 +19283,6 @@
    "currency": "RUB"
   },
   {
-   "id": 2749950,
-   "name": "Esports Manager 2026",
-   "discount": 40,
-   "oldPrice": 710.0,
-   "newPrice": 426.0,
-   "currency": "RUB"
-  },
-  {
    "id": 2273430,
    "name": "BlazBlue Entropy Effect",
    "discount": 40,
@@ -19251,16 +19291,16 @@
    "currency": "RUB"
   },
   {
-   "id": 2570210,
-   "name": "Eden Crafters",
+   "id": 2749950,
+   "name": "Esports Manager 2026",
    "discount": 40,
    "oldPrice": 710.0,
    "newPrice": 426.0,
    "currency": "RUB"
   },
   {
-   "id": 1599780,
-   "name": "Afterlove EP",
+   "id": 2570210,
+   "name": "Eden Crafters",
    "discount": 40,
    "oldPrice": 710.0,
    "newPrice": 426.0,
@@ -19277,6 +19317,14 @@
   {
    "id": 3067920,
    "name": "Глубокий Периферийный",
+   "discount": 40,
+   "oldPrice": 710.0,
+   "newPrice": 426.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 1599780,
+   "name": "Afterlove EP",
    "discount": 40,
    "oldPrice": 710.0,
    "newPrice": 426.0,
@@ -19483,14 +19531,6 @@
    "currency": "RUB"
   },
   {
-   "id": 2738750,
-   "name": "REYNATIS",
-   "discount": 40,
-   "oldPrice": 3900.0,
-   "newPrice": 2340.0,
-   "currency": "RUB"
-  },
-  {
    "id": 2362050,
    "name": "MY HERO ACADEMIA: All’s Justice",
    "discount": 40,
@@ -19541,6 +19581,14 @@
   {
    "id": 4183130,
    "name": "WE'RE ALL IN!",
+   "discount": 38,
+   "oldPrice": 360.0,
+   "newPrice": 223.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 5207980,
+   "name": "OUTLIER",
    "discount": 38,
    "oldPrice": 360.0,
    "newPrice": 223.0,
@@ -19659,6 +19707,14 @@
    "currency": "RUB"
   },
   {
+   "id": 3819310,
+   "name": "The Scarlet Harvest",
+   "discount": 35,
+   "oldPrice": 320.0,
+   "newPrice": 208.0,
+   "currency": "RUB"
+  },
+  {
    "id": 2708450,
    "name": "Oh Deer",
    "discount": 35,
@@ -19675,16 +19731,16 @@
    "currency": "RUB"
   },
   {
-   "id": 3809410,
-   "name": "Beer Manufacture Simulator",
+   "id": 2438330,
+   "name": "Pale Coins",
    "discount": 35,
    "oldPrice": 385.0,
    "newPrice": 250.0,
    "currency": "RUB"
   },
   {
-   "id": 2438330,
-   "name": "Pale Coins",
+   "id": 3809410,
+   "name": "Beer Manufacture Simulator",
    "discount": 35,
    "oldPrice": 385.0,
    "newPrice": 250.0,
@@ -19787,14 +19843,6 @@
    "currency": "RUB"
   },
   {
-   "id": 1284090,
-   "name": "Chariots of War",
-   "discount": 35,
-   "oldPrice": 550.0,
-   "newPrice": 357.0,
-   "currency": "RUB"
-  },
-  {
    "id": 1839060,
    "name": "Polylithic",
    "discount": 35,
@@ -19803,8 +19851,16 @@
    "currency": "RUB"
   },
   {
-   "id": 1480830,
-   "name": "Evil Tonight",
+   "id": 1604630,
+   "name": "Kriophobia",
+   "discount": 35,
+   "oldPrice": 550.0,
+   "newPrice": 357.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 1284090,
+   "name": "Chariots of War",
    "discount": 35,
    "oldPrice": 550.0,
    "newPrice": 357.0,
@@ -19829,6 +19885,14 @@
   {
    "id": 2100150,
    "name": "Shadow of the Depth",
+   "discount": 35,
+   "oldPrice": 550.0,
+   "newPrice": 357.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 1480830,
+   "name": "Evil Tonight",
    "discount": 35,
    "oldPrice": 550.0,
    "newPrice": 357.0,
@@ -20283,22 +20347,6 @@
    "currency": "RUB"
   },
   {
-   "id": 963690,
-   "name": "Hentai Girl Hime",
-   "discount": 31,
-   "oldPrice": 51.0,
-   "newPrice": 35.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 2946030,
-   "name": "Choo-Choose",
-   "discount": 31,
-   "oldPrice": 52.0,
-   "newPrice": 36.0,
-   "currency": "RUB"
-  },
-  {
    "id": 3194140,
    "name": "Cozy Sudoku",
    "discount": 30,
@@ -20317,38 +20365,6 @@
   {
    "id": 3559840,
    "name": "Sakura Hime 6",
-   "discount": 30,
-   "oldPrice": 200.0,
-   "newPrice": 140.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 1425980,
-   "name": "Stone Simulator – Just Be a Rock",
-   "discount": 30,
-   "oldPrice": 200.0,
-   "newPrice": 140.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 1223870,
-   "name": "Sakura Hime 2",
-   "discount": 30,
-   "oldPrice": 200.0,
-   "newPrice": 140.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 1996210,
-   "name": "Sakura Hime 3",
-   "discount": 30,
-   "oldPrice": 200.0,
-   "newPrice": 140.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 1732740,
-   "name": "Sakura Hime",
    "discount": 30,
    "oldPrice": 200.0,
    "newPrice": 140.0,
@@ -20379,14 +20395,6 @@
    "currency": "RUB"
   },
   {
-   "id": 3345950,
-   "name": "Capote",
-   "discount": 30,
-   "oldPrice": 240.0,
-   "newPrice": 168.0,
-   "currency": "RUB"
-  },
-  {
    "id": 3296990,
    "name": "Fearwoods",
    "discount": 30,
@@ -20397,14 +20405,6 @@
   {
    "id": 2473890,
    "name": "DDinosaur with Double D's",
-   "discount": 30,
-   "oldPrice": 280.0,
-   "newPrice": 196.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 1934870,
-   "name": "Wirm",
    "discount": 30,
    "oldPrice": 280.0,
    "newPrice": 196.0,
@@ -20451,6 +20451,14 @@
    "currency": "RUB"
   },
   {
+   "id": 5191120,
+   "name": "PERI.CO",
+   "discount": 30,
+   "oldPrice": 320.0,
+   "newPrice": 224.0,
+   "currency": "RUB"
+  },
+  {
    "id": 2731300,
    "name": "Ведьма 4 Отель",
    "discount": 30,
@@ -20475,16 +20483,16 @@
    "currency": "RUB"
   },
   {
-   "id": 2464880,
-   "name": "Terracards",
+   "id": 4925300,
+   "name": "Unnamed Pogo Game",
    "discount": 30,
-   "oldPrice": 350.0,
-   "newPrice": 245.0,
+   "oldPrice": 335.0,
+   "newPrice": 234.0,
    "currency": "RUB"
   },
   {
-   "id": 3670880,
-   "name": "Fallen Kunoichi ~Netorare Hidden Village~",
+   "id": 2464880,
+   "name": "Terracards",
    "discount": 30,
    "oldPrice": 350.0,
    "newPrice": 245.0,
@@ -20499,14 +20507,6 @@
    "currency": "RUB"
   },
   {
-   "id": 3111080,
-   "name": "Secret Agent Wizard Boy",
-   "discount": 30,
-   "oldPrice": 385.0,
-   "newPrice": 269.0,
-   "currency": "RUB"
-  },
-  {
    "id": 3744430,
    "name": "Together: Moon Escape",
    "discount": 30,
@@ -20515,16 +20515,16 @@
    "currency": "RUB"
   },
   {
-   "id": 3707400,
-   "name": "On-Together: Virtual Co-Working",
+   "id": 3111080,
+   "name": "Secret Agent Wizard Boy",
    "discount": 30,
    "oldPrice": 385.0,
    "newPrice": 269.0,
    "currency": "RUB"
   },
   {
-   "id": 3231630,
-   "name": "Princess Burst",
+   "id": 3707400,
+   "name": "On-Together: Virtual Co-Working",
    "discount": 30,
    "oldPrice": 385.0,
    "newPrice": 269.0,
@@ -20611,6 +20611,14 @@
    "currency": "RUB"
   },
   {
+   "id": 1347550,
+   "name": "Tiny Combat Arena",
+   "discount": 30,
+   "oldPrice": 435.0,
+   "newPrice": 304.0,
+   "currency": "RUB"
+  },
+  {
    "id": 2698420,
    "name": "Restore Your Island",
    "discount": 30,
@@ -20643,16 +20651,16 @@
    "currency": "RUB"
   },
   {
-   "id": 1285360,
-   "name": "Alien Hominid HD",
+   "id": 1534340,
+   "name": "Fida Puti Samurai",
    "discount": 30,
    "oldPrice": 460.0,
    "newPrice": 322.0,
    "currency": "RUB"
   },
   {
-   "id": 1534340,
-   "name": "Fida Puti Samurai",
+   "id": 1285360,
+   "name": "Alien Hominid HD",
    "discount": 30,
    "oldPrice": 460.0,
    "newPrice": 322.0,
@@ -20731,14 +20739,6 @@
    "currency": "RUB"
   },
   {
-   "id": 3201070,
-   "name": "Gigantes Ex Machina",
-   "discount": 30,
-   "oldPrice": 550.0,
-   "newPrice": 385.0,
-   "currency": "RUB"
-  },
-  {
    "id": 3721890,
    "name": "Maid of Salvation",
    "discount": 30,
@@ -20747,8 +20747,8 @@
    "currency": "RUB"
   },
   {
-   "id": 2350220,
-   "name": "Outside the Blocks",
+   "id": 3201070,
+   "name": "Gigantes Ex Machina",
    "discount": 30,
    "oldPrice": 550.0,
    "newPrice": 385.0,
@@ -20765,6 +20765,22 @@
   {
    "id": 3205380,
    "name": "Omelet You Cook",
+   "discount": 30,
+   "oldPrice": 550.0,
+   "newPrice": 385.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 3187010,
+   "name": "Dinocop",
+   "discount": 30,
+   "oldPrice": 550.0,
+   "newPrice": 385.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 3442040,
+   "name": "Dream Life in the Country Side",
    "discount": 30,
    "oldPrice": 550.0,
    "newPrice": 385.0,
@@ -20899,11 +20915,11 @@
    "currency": "RUB"
   },
   {
-   "id": 3430260,
-   "name": "WRATH: Aeon of Ruin VR - Brutal Edition",
+   "id": 4380120,
+   "name": "Horn of the Warlord",
    "discount": 30,
-   "oldPrice": 673.0,
-   "newPrice": 471.0,
+   "oldPrice": 660.0,
+   "newPrice": 462.0,
    "currency": "RUB"
   },
   {
@@ -20917,22 +20933,6 @@
   {
    "id": 448280,
    "name": "Job Simulator",
-   "discount": 30,
-   "oldPrice": 710.0,
-   "newPrice": 497.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 1290760,
-   "name": "Gecko Gods",
-   "discount": 30,
-   "oldPrice": 710.0,
-   "newPrice": 497.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 2334170,
-   "name": "Metal Bringer",
    "discount": 30,
    "oldPrice": 710.0,
    "newPrice": 497.0,
@@ -20955,6 +20955,22 @@
    "currency": "RUB"
   },
   {
+   "id": 2334170,
+   "name": "Metal Bringer",
+   "discount": 30,
+   "oldPrice": 710.0,
+   "newPrice": 497.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 1290760,
+   "name": "Gecko Gods",
+   "discount": 30,
+   "oldPrice": 710.0,
+   "newPrice": 497.0,
+   "currency": "RUB"
+  },
+  {
    "id": 2074750,
    "name": "All-In-One Summer Sports VR / Все-в-одном Лето Спорт VR",
    "discount": 30,
@@ -20971,16 +20987,16 @@
    "currency": "RUB"
   },
   {
-   "id": 3281520,
-   "name": "Sigma Star Saga DX",
+   "id": 1491490,
+   "name": "Cosmonious High",
    "discount": 30,
    "oldPrice": 710.0,
    "newPrice": 497.0,
    "currency": "RUB"
   },
   {
-   "id": 1491490,
-   "name": "Cosmonious High",
+   "id": 3281520,
+   "name": "Sigma Star Saga DX",
    "discount": 30,
    "oldPrice": 710.0,
    "newPrice": 497.0,
@@ -21259,14 +21275,6 @@
    "currency": "RUB"
   },
   {
-   "id": 1281640,
-   "name": "Medic: Pacific War",
-   "discount": 25,
-   "oldPrice": 260.0,
-   "newPrice": 195.0,
-   "currency": "RUB"
-  },
-  {
    "id": 4163030,
    "name": "Cat Chess",
    "discount": 25,
@@ -21301,6 +21309,14 @@
   {
    "id": 2627280,
    "name": "Гарем Богов",
+   "discount": 25,
+   "oldPrice": 385.0,
+   "newPrice": 288.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 3734290,
+   "name": "Goblin Sushi",
    "discount": 25,
    "oldPrice": 385.0,
    "newPrice": 288.0,
@@ -21363,8 +21379,8 @@
    "currency": "RUB"
   },
   {
-   "id": 3418990,
-   "name": "神陨之地",
+   "id": 1045520,
+   "name": "Acting Lessons",
    "discount": 25,
    "oldPrice": 465.0,
    "newPrice": 348.0,
@@ -21373,14 +21389,6 @@
   {
    "id": 5364230,
    "name": "Winky!: Find the Golden Ticket",
-   "discount": 25,
-   "oldPrice": 465.0,
-   "newPrice": 348.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 1045520,
-   "name": "Acting Lessons",
    "discount": 25,
    "oldPrice": 465.0,
    "newPrice": 348.0,
@@ -21475,16 +21483,16 @@
    "currency": "RUB"
   },
   {
-   "id": 2892310,
-   "name": "Девушки-дайверы",
+   "id": 1428420,
+   "name": "Nucleares",
    "discount": 25,
    "oldPrice": 550.0,
    "newPrice": 412.0,
    "currency": "RUB"
   },
   {
-   "id": 1428420,
-   "name": "Nucleares",
+   "id": 2892310,
+   "name": "Девушки-дайверы",
    "discount": 25,
    "oldPrice": 550.0,
    "newPrice": 412.0,
@@ -21496,14 +21504,6 @@
    "discount": 25,
    "oldPrice": 550.0,
    "newPrice": 412.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 4851120,
-   "name": "King Alone",
-   "discount": 25,
-   "oldPrice": 575.0,
-   "newPrice": 431.0,
    "currency": "RUB"
   },
   {
@@ -21667,14 +21667,6 @@
    "currency": "RUB"
   },
   {
-   "id": 2827750,
-   "name": "Fatal Claw",
-   "discount": 25,
-   "oldPrice": 880.0,
-   "newPrice": 660.0,
-   "currency": "RUB"
-  },
-  {
    "id": 3591500,
    "name": "No-good Streamer Mirai-chan! (Now accepting lewd comments)",
    "discount": 25,
@@ -21683,8 +21675,8 @@
    "currency": "RUB"
   },
   {
-   "id": 1633370,
-   "name": "Boat Crew",
+   "id": 2827750,
+   "name": "Fatal Claw",
    "discount": 25,
    "oldPrice": 880.0,
    "newPrice": 660.0,
@@ -21693,6 +21685,14 @@
   {
    "id": 4251370,
    "name": "D.E.C.A.Y.",
+   "discount": 25,
+   "oldPrice": 880.0,
+   "newPrice": 660.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 1633370,
+   "name": "Boat Crew",
    "discount": 25,
    "oldPrice": 880.0,
    "newPrice": 660.0,
@@ -21752,6 +21752,14 @@
    "discount": 25,
    "oldPrice": 1007.99,
    "newPrice": 755.99,
+   "currency": "RUB"
+  },
+  {
+   "id": 1647220,
+   "name": "隐藏真探",
+   "discount": 25,
+   "oldPrice": 1099.0,
+   "newPrice": 824.0,
    "currency": "RUB"
   },
   {
@@ -21875,11 +21883,11 @@
    "currency": "RUB"
   },
   {
-   "id": 4565980,
-   "name": "Fall Again",
+   "id": 4211860,
+   "name": "Mushroom Nook",
    "discount": 21,
-   "oldPrice": 240.0,
-   "newPrice": 189.0,
+   "oldPrice": 200.0,
+   "newPrice": 158.0,
    "currency": "RUB"
   },
   {
@@ -21979,8 +21987,8 @@
    "currency": "RUB"
   },
   {
-   "id": 3292980,
-   "name": "Hacky",
+   "id": 3584920,
+   "name": "Легенда китайского стритфуда (Chinese Street Food Legend)",
    "discount": 20,
    "oldPrice": 200.0,
    "newPrice": 160.0,
@@ -22003,16 +22011,16 @@
    "currency": "RUB"
   },
   {
-   "id": 4332910,
-   "name": "Twisted Party",
+   "id": 4699770,
+   "name": "Babel Legacy",
    "discount": 20,
    "oldPrice": 240.0,
    "newPrice": 192.0,
    "currency": "RUB"
   },
   {
-   "id": 4699770,
-   "name": "Babel Legacy",
+   "id": 4332910,
+   "name": "Twisted Party",
    "discount": 20,
    "oldPrice": 240.0,
    "newPrice": 192.0,
@@ -22045,14 +22053,6 @@
   {
    "id": 5583410,
    "name": "The Longest Sword",
-   "discount": 20,
-   "oldPrice": 245.0,
-   "newPrice": 196.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 4973950,
-   "name": "Impersonal",
    "discount": 20,
    "oldPrice": 245.0,
    "newPrice": 196.0,
@@ -22107,14 +22107,6 @@
    "currency": "RUB"
   },
   {
-   "id": 5497040,
-   "name": "挂机伏魔录",
-   "discount": 20,
-   "oldPrice": 280.0,
-   "newPrice": 224.0,
-   "currency": "RUB"
-  },
-  {
    "id": 4197610,
    "name": "Librarian: Tidy Up the Arcane Library!",
    "discount": 20,
@@ -22131,6 +22123,14 @@
    "currency": "RUB"
   },
   {
+   "id": 4714820,
+   "name": "SuperReap",
+   "discount": 20,
+   "oldPrice": 290.0,
+   "newPrice": 232.0,
+   "currency": "RUB"
+  },
+  {
    "id": 4951190,
    "name": "Konbini Cleanup",
    "discount": 20,
@@ -22139,16 +22139,16 @@
    "currency": "RUB"
   },
   {
-   "id": 4554440,
-   "name": "Провинциальный игрок",
+   "id": 5028390,
+   "name": "Too Many Toys!",
    "discount": 20,
    "oldPrice": 290.0,
    "newPrice": 232.0,
    "currency": "RUB"
   },
   {
-   "id": 5028390,
-   "name": "Too Many Toys!",
+   "id": 5000170,
+   "name": "BORE",
    "discount": 20,
    "oldPrice": 290.0,
    "newPrice": 232.0,
@@ -22243,14 +22243,6 @@
    "currency": "RUB"
   },
   {
-   "id": 4194800,
-   "name": "Starvester",
-   "discount": 20,
-   "oldPrice": 335.0,
-   "newPrice": 268.0,
-   "currency": "RUB"
-  },
-  {
    "id": 5267090,
    "name": "Idle Raiders: Second Run",
    "discount": 20,
@@ -22272,6 +22264,14 @@
    "discount": 20,
    "oldPrice": 349.0,
    "newPrice": 279.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 4010900,
+   "name": "Retro Arcade Shop Simulator",
+   "discount": 20,
+   "oldPrice": 359.0,
+   "newPrice": 287.0,
    "currency": "RUB"
   },
   {
@@ -22331,14 +22331,6 @@
    "currency": "RUB"
   },
   {
-   "id": 5477420,
-   "name": "ZX Allstar Холдем",
-   "discount": 20,
-   "oldPrice": 360.0,
-   "newPrice": 288.0,
-   "currency": "RUB"
-  },
-  {
    "id": 3897080,
    "name": "Dimenshot",
    "discount": 20,
@@ -22347,16 +22339,16 @@
    "currency": "RUB"
   },
   {
-   "id": 4066520,
-   "name": "Trust Your Gut",
+   "id": 2548910,
+   "name": "Peacemaker: Bloody Emperor",
    "discount": 20,
-   "oldPrice": 385.0,
-   "newPrice": 308.0,
+   "oldPrice": 365.0,
+   "newPrice": 292.0,
    "currency": "RUB"
   },
   {
-   "id": 2842800,
-   "name": "尸姬之梦",
+   "id": 4066520,
+   "name": "Trust Your Gut",
    "discount": 20,
    "oldPrice": 385.0,
    "newPrice": 308.0,
@@ -22379,19 +22371,19 @@
    "currency": "RUB"
   },
   {
+   "id": 2842800,
+   "name": "尸姬之梦",
+   "discount": 20,
+   "oldPrice": 385.0,
+   "newPrice": 308.0,
+   "currency": "RUB"
+  },
+  {
    "id": 3534790,
    "name": "Mesmalie",
    "discount": 20,
    "oldPrice": 390.0,
    "newPrice": 312.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 4237900,
-   "name": "生于午夜",
-   "discount": 20,
-   "oldPrice": 395.0,
-   "newPrice": 316.0,
    "currency": "RUB"
   },
   {
@@ -22555,16 +22547,16 @@
    "currency": "RUB"
   },
   {
-   "id": 5169710,
-   "name": "Witchkeeping",
+   "id": 4339280,
+   "name": "ShipShaper",
    "discount": 20,
    "oldPrice": 535.0,
    "newPrice": 428.0,
    "currency": "RUB"
   },
   {
-   "id": 4339280,
-   "name": "ShipShaper",
+   "id": 5052710,
+   "name": "lucky me",
    "discount": 20,
    "oldPrice": 535.0,
    "newPrice": 428.0,
@@ -22579,8 +22571,8 @@
    "currency": "RUB"
   },
   {
-   "id": 5052710,
-   "name": "lucky me",
+   "id": 5169710,
+   "name": "Witchkeeping",
    "discount": 20,
    "oldPrice": 535.0,
    "newPrice": 428.0,
@@ -22843,24 +22835,16 @@
    "currency": "RUB"
   },
   {
-   "id": 3236710,
-   "name": "Puzzle Quest: Immortal Edition",
-   "discount": 20,
-   "oldPrice": 850.0,
-   "newPrice": 680.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 1553260,
-   "name": "Scarlet Deer Inn",
+   "id": 979640,
+   "name": "Cepheus Protocol",
    "discount": 20,
    "oldPrice": 855.0,
    "newPrice": 684.0,
    "currency": "RUB"
   },
   {
-   "id": 979640,
-   "name": "Cepheus Protocol",
+   "id": 1553260,
+   "name": "Scarlet Deer Inn",
    "discount": 20,
    "oldPrice": 855.0,
    "newPrice": 684.0,
@@ -22963,16 +22947,24 @@
    "currency": "RUB"
   },
   {
-   "id": 4013270,
-   "name": "The False Alice -Retold Tale-",
+   "id": 2486740,
+   "name": "Sledders",
+   "discount": 20,
+   "oldPrice": 1100.0,
+   "newPrice": 880.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 4653750,
+   "name": "The Brave Few",
    "discount": 20,
    "oldPrice": 1150.0,
    "newPrice": 920.0,
    "currency": "RUB"
   },
   {
-   "id": 4653750,
-   "name": "The Brave Few",
+   "id": 4013270,
+   "name": "The False Alice -Retold Tale-",
    "discount": 20,
    "oldPrice": 1150.0,
    "newPrice": 920.0,
@@ -22987,16 +22979,16 @@
    "currency": "RUB"
   },
   {
-   "id": 1876460,
-   "name": "Salty Hounds",
+   "id": 2183670,
+   "name": "Hotel Galactic",
    "discount": 20,
    "oldPrice": 1200.0,
    "newPrice": 960.0,
    "currency": "RUB"
   },
   {
-   "id": 2183670,
-   "name": "Hotel Galactic",
+   "id": 1876460,
+   "name": "Salty Hounds",
    "discount": 20,
    "oldPrice": 1200.0,
    "newPrice": 960.0,
@@ -23091,6 +23083,14 @@
    "currency": "RUB"
   },
   {
+   "id": 5292590,
+   "name": "PW7A",
+   "discount": 15,
+   "oldPrice": 150.0,
+   "newPrice": 127.0,
+   "currency": "RUB"
+  },
+  {
    "id": 4416070,
    "name": "Naishitai: The parts I'm missing.",
    "discount": 15,
@@ -23163,6 +23163,14 @@
    "currency": "RUB"
   },
   {
+   "id": 4561890,
+   "name": "Pastry Pile Up",
+   "discount": 15,
+   "oldPrice": 360.0,
+   "newPrice": 306.0,
+   "currency": "RUB"
+  },
+  {
    "id": 3894300,
    "name": "Heroes Saga",
    "discount": 15,
@@ -23211,14 +23219,6 @@
    "currency": "RUB"
   },
   {
-   "id": 4928450,
-   "name": "Grand Theft Timeline",
-   "discount": 15,
-   "oldPrice": 445.0,
-   "newPrice": 378.0,
-   "currency": "RUB"
-  },
-  {
    "id": 3492120,
    "name": "Legion Was Here",
    "discount": 15,
@@ -23229,14 +23229,6 @@
   {
    "id": 4303930,
    "name": "Ashen Swarm",
-   "discount": 15,
-   "oldPrice": 465.0,
-   "newPrice": 395.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 3726730,
-   "name": "Dreamcards",
    "discount": 15,
    "oldPrice": 465.0,
    "newPrice": 395.0,
@@ -23312,6 +23304,22 @@
    "discount": 15,
    "oldPrice": 680.0,
    "newPrice": 578.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 2431590,
+   "name": "Starship Crafter",
+   "discount": 15,
+   "oldPrice": 690.0,
+   "newPrice": 586.0,
+   "currency": "RUB"
+  },
+  {
+   "id": 1864690,
+   "name": "Veterum",
+   "discount": 15,
+   "oldPrice": 710.0,
+   "newPrice": 603.0,
    "currency": "RUB"
   },
   {
@@ -23459,6 +23467,14 @@
    "currency": "RUB"
   },
   {
+   "id": 5404590,
+   "name": "Toast Flipper",
+   "discount": 10,
+   "oldPrice": 200.0,
+   "newPrice": 180.0,
+   "currency": "RUB"
+  },
+  {
    "id": 5178240,
    "name": "Just Weeding",
    "discount": 10,
@@ -23547,8 +23563,8 @@
    "currency": "RUB"
   },
   {
-   "id": 4568320,
-   "name": "Flesh Grinding",
+   "id": 5198670,
+   "name": "No Murders in Grimwick",
    "discount": 10,
    "oldPrice": 335.0,
    "newPrice": 301.0,
@@ -23587,8 +23603,8 @@
    "currency": "RUB"
   },
   {
-   "id": 4972050,
-   "name": "Resettle",
+   "id": 4476390,
+   "name": "Lost Camp",
    "discount": 10,
    "oldPrice": 385.0,
    "newPrice": 346.0,
@@ -23640,6 +23656,14 @@
    "discount": 10,
    "oldPrice": 467.43,
    "newPrice": 420.43,
+   "currency": "RUB"
+  },
+  {
+   "id": 2262120,
+   "name": "Merchant Legends: The Founding",
+   "discount": 10,
+   "oldPrice": 490.0,
+   "newPrice": 441.0,
    "currency": "RUB"
   },
   {
@@ -23712,14 +23736,6 @@
    "discount": 10,
    "oldPrice": 625.0,
    "newPrice": 562.0,
-   "currency": "RUB"
-  },
-  {
-   "id": 2732480,
-   "name": "Emery Hearts",
-   "discount": 10,
-   "oldPrice": 688.0,
-   "newPrice": 619.0,
    "currency": "RUB"
   },
   {
