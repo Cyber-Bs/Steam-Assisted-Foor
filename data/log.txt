@@ -1,6 +1,6 @@
 retry 1 [HTTP Error 429: Too Many Requests]: https://store.steampowered.com/search/results/?query&start=3
 retry 2 [HTTP Error 429: Too Many Requests]: https://store.steampowered.com/search/results/?query&start=3
-retry 1 [HTTP Error 429: Too Many Requests]: https://store.steampowered.com/search/results/?query&start=6
-retry 2 [HTTP Error 429: Too Many Requests]: https://store.steampowered.com/search/results/?query&start=6
-Steam: 7671 игр
-Сохранено 7671 игр (источник: steam)
+retry 3 [HTTP Error 429: Too Many Requests]: https://store.steampowered.com/search/results/?query&start=3
+Steam: пустой ответ
+Steam: 2974 игр
+Сохранено 2974 игр (источник: steam)
