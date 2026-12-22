@@ -1,16 +1,6 @@
-retry 1 [HTTP Error 403: Forbidden]: https://store.steampowered.com/search/results/?query&start=0
-retry 2 [HTTP Error 403: Forbidden]: https://store.steampowered.com/search/results/?query&start=0
-retry 3 [HTTP Error 403: Forbidden]: https://store.steampowered.com/search/results/?query&start=0
-retry 1 [HTTP Error 403: Forbidden]: https://store.steampowered.com/api/featuredcategories?cc=ru&
-retry 2 [HTTP Error 403: Forbidden]: https://store.steampowered.com/api/featuredcategories?cc=ru&
-retry 3 [HTTP Error 403: Forbidden]: https://store.steampowered.com/api/featuredcategories?cc=ru&
-retry 1 [HTTP Error 400: Bad Request]: https://www.cheapshark.com/api/1.0/deals?storeID=1&onSale=1&
-retry 2 [HTTP Error 400: Bad Request]: https://www.cheapshark.com/api/1.0/deals?storeID=1&onSale=1&
-retry 3 [HTTP Error 400: Bad Request]: https://www.cheapshark.com/api/1.0/deals?storeID=1&onSale=1&
-Слишком мало данных, старый файл не трогаю.
+retry 1 [HTTP Error 429: Too Many Requests]: https://store.steampowered.com/search/results/?query&start=3
+retry 2 [HTTP Error 429: Too Many Requests]: https://store.steampowered.com/search/results/?query&start=3
+retry 3 [HTTP Error 429: Too Many Requests]: https://store.steampowered.com/search/results/?query&start=3
 Steam: пустой ответ
-Steam: 0 игр
-Featured: пустой ответ
-Steam featured: 0 игр
-CheapShark: 0 игр
-EXIT CODE: 1
+Steam: 2987 игр
+Сохранено 2987 игр (источник: steam)
